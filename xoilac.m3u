@@ -17,8 +17,20 @@
 ## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
 ########################################################
 
-#EXTINF:-1 tvg-id="8yomo4hykkynq0j" tvg-name="Waves FC vs Mumbai Ultras FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhx26qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhx26qvy9/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Waves FC vs Mumbai Ultras FC (LIVE - Babak 2)
+#EXTINF:-1 tvg-id="1l4rjnh9p67wm7v" tvg-name="Cagliari vs AC Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Cagliari vs AC Milan (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
+
+#EXTINF:-1 tvg-id="3glrw7hn8jzgqdy" tvg-name="Carshalton Athletic FC vs Whyteleafe" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeh4wr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeh4wr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Carshalton Athletic FC vs Whyteleafe (LIVE - Babak 2)
 https://live2.jorvakstreamcache.com/live/channel16.m3u8
+
+#EXTINF:-1 tvg-id="y0or5jh8k1owqwz" tvg-name="Espanyol vs Getafe" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Espanyol vs Getafe (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
+
+#EXTINF:-1 tvg-id="6ypq3nhvywg3md7" tvg-name="Casa Pia AC vs Sporting Braga" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Casa Pia AC vs Sporting Braga (LIVE - Turun Minum)
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
+
+#EXTINF:-1 tvg-id="8yomo4h1lv9gq0j" tvg-name="Benfica vs FC Famalicao" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Benfica vs FC Famalicao (LIVE - Turun Minum)
+https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
 ########################################################
 ## [LIVESPORTS808] SEPAK BOLA & BADMINTON LIVE
@@ -53,38 +65,56 @@ https://ddy2-cf.sbbol1011play.sbs/auth%3D0ad70f61ad56353e1b62b103a7722a468edcc2c
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="dj2ryohl83pgq1z" tvg-name="Persiku Kudus vs PSMS Medan" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 15:30 WIB] [Liga 2 Indonesia] Persiku Kudus vs PSMS Medan
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=86ca58fe44a664810f40eae730249524&wsABSTime=1796069269
+#EXTINF:-1 tvg-id="k82rekh29vdgrep" tvg-name="Waterhouse FC vs Molynes United" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 05:05 WIB] [Premier League] Waterhouse FC vs Molynes United
+https://live1.quickscoreboardz.com/live/channel35.m3u8?wsSecret=9999f320b4c413a3245a1930c9a9e292&wsABSTime=1796116940
 
-#EXTINF:-1 tvg-id="2y8m4zh5ld7zql0" tvg-name="Putra Sinar Giri vs Semen Padang" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:00 WIB] [Liga 2 Indonesia] Putra Sinar Giri vs Semen Padang
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=595b03e3bd93148f8a7dcd38a0937480&wsABSTime=1796069272
+#EXTINF:-1 tvg-id="dn1m1gh9e4dxmoe" tvg-name="Arnett Gardens vs Chapelton" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 08:00 WIB] [Premier League] Arnett Gardens vs Chapelton
+https://live1.quickscoreboardz.com/live/channel38.m3u8?wsSecret=3117bd916453893b51274808bbe7a76c&wsABSTime=1796116941
 
-#EXTINF:-1 tvg-id="3glrw7h4klewqdy" tvg-name="Welwalo Adigrat vs Ethiopia Nigd Bank" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhexdqwzv/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhexdqwzv/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:00 WIB] [Premier League] Welwalo Adigrat vs Ethiopia Nigd Bank
-https://live1.quickscoreboardz.com/live/channel9.m3u8?wsSecret=526f6e00015756f28ae40ce9b5c41362&wsABSTime=1796069273
+#EXTINF:-1 tvg-id="dj2ryohlwd4lq1z" tvg-name="Pohang Steelers vs Shanghai Port" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] [AFC Champions League Elite] Pohang Steelers vs Shanghai Port
+https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
-#EXTINF:-1 tvg-id="x7lm7phxok20m2w" tvg-name="Kroasia U17 vs Uruguay U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:30 WIB] [Piala Dunia U-17] Kroasia U17 vs Uruguay U17
-https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
+#EXTINF:-1 tvg-id="dj2ryohlwdelq1z" tvg-name="Vissel Kobe vs Newcastle Jets" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] [AFC Champions League Elite] Vissel Kobe vs Newcastle Jets
+https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
 
-#EXTINF:-1 tvg-id="y0or5jh94l57qwz" tvg-name="Italia U17 vs Tajikistan U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:30 WIB] [Piala Dunia U-17] Italia U17 vs Tajikistan U17
-https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
+#EXTINF:-1 tvg-id="dn1m1ghl5o2kmoe" tvg-name="Kashiwa Reysol vs Công An Hà Nội" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] [AFC Champions League Elite] Kashiwa Reysol vs Công An Hà Nội
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
-#EXTINF:-1 tvg-id="ednm9wh59kp0ryo" tvg-name="Brasil U17 vs Mozambique U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 20:00 WIB] [Piala Dunia U-17] Brasil U17 vs Mozambique U17
+#EXTINF:-1 tvg-id="965mkyhkjgoer1g" tvg-name="Beijing Guoan vs Ratchaburi" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:15 WIB] [AFC Champions League Elite] Beijing Guoan vs Ratchaburi
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
 
-#EXTINF:-1 tvg-id="4jwq2ghgk45pm0v" tvg-name="Belgia U17 vs Arab Saudi U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 20:30 WIB] [Piala Dunia U-17] Belgia U17 vs Arab Saudi U17
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
-
-#EXTINF:-1 tvg-id="vjxm8ghkg47gr6o" tvg-name="Irlandia U17 vs Pantai Gading U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 21:30 WIB] [Piala Dunia U-17] Irlandia U17 vs Pantai Gading U17
-https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
-
-#EXTINF:-1 tvg-id="y0or5jh94lw3qwz" tvg-name="Meksiko U17 vs Argentina U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 22:00 WIB] [Piala Dunia U-17] Meksiko U17 vs Argentina U17
-https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
-
-#EXTINF:-1 tvg-id="l7oqdehj6nxjr51" tvg-name="Chili U17 vs Maroko U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 22:30 WIB] [Piala Dunia U-17] Chili U17 vs Maroko U17
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
-
-#EXTINF:-1 tvg-id="pxwrxlhl1g0pryk" tvg-name="Spanyol U17 vs Uzbekistan U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 22:30 WIB] [Piala Dunia U-17] Spanyol U17 vs Uzbekistan U17
+#EXTINF:-1 tvg-id="jw2r09hkep66rz8" tvg-name="Johor Darul Takzim vs Daejeon Hana Citizen" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:15 WIB] [AFC Champions League Elite] Johor Darul Takzim vs Daejeon Hana Citizen
 https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
 
-#EXTINF:-1 tvg-id="dn1m1ghld463moe" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] [Serie A Italia] Lecce vs Atalanta
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=a9b56a279dadbe103629e366e94ed399&wsABSTime=1796069270
+#EXTINF:-1 tvg-id="l5ergph4z588r8k" tvg-name="Buriram United vs Kyoto Sanga" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:15 WIB] [AFC Champions League Elite] Buriram United vs Kyoto Sanga
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
+
+#EXTINF:-1 tvg-id="l5ergphk3odwr8k" tvg-name="Australia U17 vs Senegal U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:30 WIB] [Piala Dunia U-17] Australia U17 vs Senegal U17
+https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
+
+#EXTINF:-1 tvg-id="n54qllh4e2wjqvy" tvg-name="Mali U17 vs Dominican U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:30 WIB] [Piala Dunia U-17] Mali U17 vs Dominican U17
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
+
+#EXTINF:-1 tvg-id="x7lm7phxokvlm2w" tvg-name="Korea Selatan U17 vs Jepang U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 20:00 WIB] [Piala Dunia U-17] Korea Selatan U17 vs Jepang U17
+https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
+
+#EXTINF:-1 tvg-id="3glrw7h41wgwqdy" tvg-name="Serbia U17 vs China U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 20:30 WIB] [Piala Dunia U-17] Serbia U17 vs China U17
+https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
+
+#EXTINF:-1 tvg-id="l7oqdehjngnwr51" tvg-name="Nữ Papua New Guinea vs Nữ Taiwan" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh160md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh160md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 21:00 WIB] [FIFA World Cup] Nữ Papua New Guinea vs Nữ Taiwan
+https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
+
+#EXTINF:-1 tvg-id="zp5rzgh37jd2q82" tvg-name="Yunani U17 vs Ekuador U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 21:30 WIB] [Piala Dunia U-17] Yunani U17 vs Ekuador U17
+https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
+
+#EXTINF:-1 tvg-id="1l4rjnhn16d2m7v" tvg-name="Mesir U17 vs Kolombia U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 22:00 WIB] [Piala Dunia U-17] Mesir U17 vs Kolombia U17
+https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
+
+#EXTINF:-1 tvg-id="23xmvkhyo3lxqg8" tvg-name="Venezuela U17 vs Aljazair U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 22:30 WIB] [Piala Dunia U-17] Venezuela U17 vs Aljazair U17
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
+
+#EXTINF:-1 tvg-id="2y8m4zhvj37eql0" tvg-name="Prancis U17 vs Uganda U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 22:30 WIB] [Piala Dunia U-17] Prancis U17 vs Uganda U17
+https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
+
+#EXTINF:-1 tvg-id="dj2ryoh7klkoq1z" tvg-name="Nữ Uzbekistan vs Nữ Ghana" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh160md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh160md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 23:30 WIB] [FIFA World Cup] Nữ Uzbekistan vs Nữ Ghana
+https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
