@@ -14,25 +14,6 @@
 # ==============================================================================
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="l7oqdehgz0v5r51" tvg-name="Toulouse FC vs Rennes" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Toulouse FC vs Rennes (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
-
-#EXTINF:-1 tvg-id="6ypq3nhvdo5pmd7" tvg-name="Arsenal vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Arsenal vs Manchester City (LIVE - Babak 2)
-https://live2.streamhaulcdn.com/livecdn/channel-1.flv?auth_key=3000001795975449-0-0-56d3420c70f6602fb1bb9c5ad462a31e
-
-#EXTINF:-1 tvg-id="y39mp1h6nkgemoj" tvg-name="TSG Hoffenheim vs Augsburg" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",TSG Hoffenheim vs Augsburg (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
-
-#EXTINF:-1 tvg-id="jw2r09hkdl8prz8" tvg-name="AS Roma vs Monza" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",AS Roma vs Monza (LIVE - Turun Minum)
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
-
-#EXTINF:-1 tvg-id="6ypq3nhvo1n7md7" tvg-name="RC Celta vs Villarreal" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",RC Celta vs Villarreal (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
-
-########################################################
 ## [LIVESPORTS808] SEPAK BOLA & BADMINTON LIVE
 ########################################################
 
@@ -65,32 +46,38 @@ https://ddy2-cf.sbbol1011play.sbs/auth%3D0ad70f61ad56353e1b62b103a7722a468edcc2c
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="3glrw7hn2y04qdy" tvg-name="Gil Vicente vs Estoril" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 01:00 WIB] [Primeira Liga Portugal] Gil Vicente vs Estoril
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
-
-#EXTINF:-1 tvg-id="1l4rjnh903o4m7v" tvg-name="Dortmund vs Bayer Leverkusen" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 01:30 WIB] [Bundesliga] Dortmund vs Bayer Leverkusen
-https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=9ff8d882bc3fac88a448e387fd737d0f&wsABSTime=1796018671
-
-#EXTINF:-1 tvg-id="vjxm8gheo2pzr6o" tvg-name="NEC Nijmegen vs Twente FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeheyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeheyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 02:00 WIB] [Eredivisie] NEC Nijmegen vs Twente FC
-https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
-
-#EXTINF:-1 tvg-id="4wyrn4h614jnq86" tvg-name="Lyon vs AS Monaco" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 02:45 WIB] [Ligue 1] Lyon vs AS Monaco
-https://live1.quickscoreboardz.com/live/channel12.m3u8?wsSecret=7bf04c1003420ab6648fa2630cbf5532&wsABSTime=1796018674
-
-#EXTINF:-1 tvg-id="3glrw7hnewd4qdy" tvg-name="Como vs Juventus" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 02:45 WIB] [Serie A Italia] Como vs Juventus
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
-
-#EXTINF:-1 tvg-id="k82rekhg410vrep" tvg-name="Real Sociedad vs Sevilla" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 03:00 WIB] [La Liga] Real Sociedad vs Sevilla
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=c90498df174ea60885a8a46007ddab53&wsABSTime=1796018676
-
-#EXTINF:-1 tvg-id="pxwrxlhy8j7yryk" tvg-name="FC Porto vs Sporting CP" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 03:30 WIB] [Primeira Liga Portugal] FC Porto vs Sporting CP
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
-
 #EXTINF:-1 tvg-id="dj2ryohl83pgq1z" tvg-name="Persiku Kudus vs PSMS Medan" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 15:30 WIB] [Liga 2 Indonesia] Persiku Kudus vs PSMS Medan
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=d7f6fcbe21664084942310b8e73740ed&wsABSTime=1796018678
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=99eb8289c98f146f52b7d11bbfe02bdd&wsABSTime=1796040388
 
 #EXTINF:-1 tvg-id="2y8m4zh5ld7zql0" tvg-name="Putra Sinar Giri vs Semen Padang" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:00 WIB] [Liga 2 Indonesia] Putra Sinar Giri vs Semen Padang
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=44f8433c7db73c80952b6d4c3054c05e&wsABSTime=1796018679
+https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=be6563d62f55c04b18c3c676fc72da22&wsABSTime=1796040389
 
 #EXTINF:-1 tvg-id="3glrw7h4klewqdy" tvg-name="Welwalo Adigrat vs Ethiopia Nigd Bank" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhexdqwzv/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhexdqwzv/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:00 WIB] [Premier League] Welwalo Adigrat vs Ethiopia Nigd Bank
-https://live1.quickscoreboardz.com/live/channel9.m3u8?wsSecret=d319f63d7a0bf912adc80ad0e5574f6e&wsABSTime=1796018680
+https://live1.quickscoreboardz.com/live/channel9.m3u8?wsSecret=a1daf54244bbd770df753638bbcd8961&wsABSTime=1796040390
+
+#EXTINF:-1 tvg-id="x7lm7phxok20m2w" tvg-name="Kroasia U17 vs Uruguay U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:30 WIB] [Piala Dunia U-17] Kroasia U17 vs Uruguay U17
+https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
+
+#EXTINF:-1 tvg-id="y0or5jh94l57qwz" tvg-name="Italia U17 vs Tajikistan U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 19:30 WIB] [Piala Dunia U-17] Italia U17 vs Tajikistan U17
+https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
+
+#EXTINF:-1 tvg-id="ednm9wh59kp0ryo" tvg-name="Brasil U17 vs Mozambique U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 20:00 WIB] [Piala Dunia U-17] Brasil U17 vs Mozambique U17
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+
+#EXTINF:-1 tvg-id="4jwq2ghgk45pm0v" tvg-name="Belgia U17 vs Arab Saudi U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 20:30 WIB] [Piala Dunia U-17] Belgia U17 vs Arab Saudi U17
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
+
+#EXTINF:-1 tvg-id="vjxm8ghkg47gr6o" tvg-name="Irlandia U17 vs Pantai Gading U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 21:30 WIB] [Piala Dunia U-17] Irlandia U17 vs Pantai Gading U17
+https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
+
+#EXTINF:-1 tvg-id="y0or5jh94lw3qwz" tvg-name="Meksiko U17 vs Argentina U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 22:00 WIB] [Piala Dunia U-17] Meksiko U17 vs Argentina U17
+https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
+
+#EXTINF:-1 tvg-id="l7oqdehj6nxjr51" tvg-name="Chili U17 vs Maroko U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 22:30 WIB] [Piala Dunia U-17] Chili U17 vs Maroko U17
+https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
+
+#EXTINF:-1 tvg-id="pxwrxlhl1g0pryk" tvg-name="Spanyol U17 vs Uzbekistan U17" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yvl7oqdehwr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[30/11 22:30 WIB] [Piala Dunia U-17] Spanyol U17 vs Uzbekistan U17
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
+
+#EXTINF:-1 tvg-id="dn1m1ghld463moe" tvg-name="Lecce vs Atalanta" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 00:30 WIB] [Serie A Italia] Lecce vs Atalanta
+https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=383b88ab2df5bcec2da7228408003020&wsABSTime=1796040387
