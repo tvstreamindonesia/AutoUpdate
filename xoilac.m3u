@@ -14,25 +14,6 @@
 # ==============================================================================
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="1l4rjnh9p67wm7v" tvg-name="Cagliari vs AC Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Cagliari vs AC Milan (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
-
-#EXTINF:-1 tvg-id="3glrw7hn8jzgqdy" tvg-name="Carshalton Athletic FC vs Whyteleafe" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeh4wr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeh4wr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Carshalton Athletic FC vs Whyteleafe (LIVE - Babak 2)
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
-
-#EXTINF:-1 tvg-id="y0or5jh8k1owqwz" tvg-name="Espanyol vs Getafe" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Espanyol vs Getafe (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
-
-#EXTINF:-1 tvg-id="6ypq3nhvywg3md7" tvg-name="Casa Pia AC vs Sporting Braga" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Casa Pia AC vs Sporting Braga (LIVE - Turun Minum)
-https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
-
-#EXTINF:-1 tvg-id="8yomo4h1lv9gq0j" tvg-name="Benfica vs FC Famalicao" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Benfica vs FC Famalicao (LIVE - Turun Minum)
-https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
-
-########################################################
 ## [LIVESPORTS808] SEPAK BOLA & BADMINTON LIVE
 ########################################################
 
@@ -65,20 +46,14 @@ https://ddy2-cf.sbbol1011play.sbs/auth%3D0ad70f61ad56353e1b62b103a7722a468edcc2c
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="k82rekh29vdgrep" tvg-name="Waterhouse FC vs Molynes United" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 05:05 WIB] [Premier League] Waterhouse FC vs Molynes United
-https://live1.quickscoreboardz.com/live/channel35.m3u8?wsSecret=9999f320b4c413a3245a1930c9a9e292&wsABSTime=1796116940
-
-#EXTINF:-1 tvg-id="dn1m1gh9e4dxmoe" tvg-name="Arnett Gardens vs Chapelton" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 08:00 WIB] [Premier League] Arnett Gardens vs Chapelton
-https://live1.quickscoreboardz.com/live/channel38.m3u8?wsSecret=3117bd916453893b51274808bbe7a76c&wsABSTime=1796116941
+#EXTINF:-1 tvg-id="dn1m1ghl5o2kmoe" tvg-name="Kashiwa Reysol vs Công An Hà Nội" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] [AFC Champions League Elite] Kashiwa Reysol vs Công An Hà Nội
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="dj2ryohlwd4lq1z" tvg-name="Pohang Steelers vs Shanghai Port" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] [AFC Champions League Elite] Pohang Steelers vs Shanghai Port
 https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
 
 #EXTINF:-1 tvg-id="dj2ryohlwdelq1z" tvg-name="Vissel Kobe vs Newcastle Jets" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] [AFC Champions League Elite] Vissel Kobe vs Newcastle Jets
 https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
-
-#EXTINF:-1 tvg-id="dn1m1ghl5o2kmoe" tvg-name="Kashiwa Reysol vs Công An Hà Nội" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 17:00 WIB] [AFC Champions League Elite] Kashiwa Reysol vs Công An Hà Nội
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="965mkyhkjgoer1g" tvg-name="Beijing Guoan vs Ratchaburi" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[01/12 19:15 WIB] [AFC Champions League Elite] Beijing Guoan vs Ratchaburi
 https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
