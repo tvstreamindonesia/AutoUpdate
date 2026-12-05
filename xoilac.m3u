@@ -17,17 +17,32 @@
 ## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
 ########################################################
 
-#EXTINF:-1 tvg-id="23xmvkh6n1k9qg8" tvg-name="Java United F.C. vs PSIM Yogyakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Java United F.C. vs PSIM Yogyakarta (LIVE - Turun Minum)
+#EXTINF:-1 tvg-id="vjxm8gheo4z0r6o" tvg-name="Napoli vs Lecce" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Napoli vs Lecce (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
+
+#EXTINF:-1 tvg-id="6ypq3nhvdwx0md7" tvg-name="AS Monaco vs Angers" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",AS Monaco vs Angers (LIVE - Babak 2)
 https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
 
-#EXTINF:-1 tvg-id="n54qllhnog89qvy" tvg-name="Garudayaksa FC vs Borneo FC Samarinda" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Garudayaksa FC vs Borneo FC Samarinda (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
+#EXTINF:-1 tvg-id="dj2ryohl3gwwq1z" tvg-name="RC Lens vs Le Havre FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",RC Lens vs Le Havre FC (LIVE - Babak 2)
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
 
-#EXTINF:-1 tvg-id="vjxm8gheo6xvr6o" tvg-name="Chelsea vs Liverpool" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Chelsea vs Liverpool (LIVE - Babak 1)
-https://live2.streamhaulcdn.com/livecdn/channel-1.flv?auth_key=3000001796475865-0-0-e4ea6d2f0fadfd885890c8df3998124d
+#EXTINF:-1 tvg-id="pxwrxlhywjd1ryk" tvg-name="Paris FC vs Le Mans" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Paris FC vs Le Mans (LIVE - Babak 2)
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
 
-#EXTINF:-1 tvg-id="zp5rzghg916vq82" tvg-name="Racing Santander vs Dep. La Coruna" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Racing Santander vs Dep. La Coruna (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
+#EXTINF:-1 tvg-id="vjxm8gheo8y8r6o" tvg-name="Strasbourg vs Lorient" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Strasbourg vs Lorient (LIVE - Babak 2)
+https://live2.jorvakstreamcache.com/live/channel16.m3u8
+
+#EXTINF:-1 tvg-id="y0or5jh8k1zwqwz" tvg-name="Barcelona vs RC Celta" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Barcelona vs RC Celta (LIVE - Turun Minum)
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+
+#EXTINF:-1 tvg-id="6ypq3nhvdoljmd7" tvg-name="Brentford vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Brentford vs Manchester City (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="23xmvkh6zgxxqg8" tvg-name="Fortuna Sittard vs PEC Zwolle" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeheyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeheyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Fortuna Sittard vs PEC Zwolle (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
+
+#EXTINF:-1 tvg-id="23xmvkh61kw1qg8" tvg-name="Sporting Braga vs FC Arouca" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Sporting Braga vs FC Arouca (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
 
 ########################################################
 ## [LIVESPORTS808] SEPAK BOLA & BADMINTON LIVE
@@ -62,44 +77,11 @@ https://ddy2-cf.sbbol1011play.sbs/auth%3D0ad70f61ad56353e1b62b103a7722a468edcc2c
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="8yomo4h1j7wgq0j" tvg-name="Monza vs Como" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 21:00 WIB] [Serie A Italia] Monza vs Como
-https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
+#EXTINF:-1 tvg-id="zp5rzghglvpwq82" tvg-name="Persebaya vs Persib Bandung" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 15:30 WIB] [Liga 1 Indonesia] Persebaya vs Persib Bandung
+https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
 
-#EXTINF:-1 tvg-id="dn1m1ghlzojymoe" tvg-name="RB Leipzig vs Mainz 05" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 21:30 WIB] [Bundesliga] RB Leipzig vs Mainz 05
-https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
+#EXTINF:-1 tvg-id="y39mp1h678g3moj" tvg-name="Deltras Sidoarjo vs Persipura Jayapura" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 15:30 WIB] [Liga 2 Indonesia] Deltras Sidoarjo vs Persipura Jayapura
+https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=e6e7e27c704903560f52ae7680b1e1bc&wsABSTime=1796548624
 
-#EXTINF:-1 tvg-id="l5ergph46519r8k" tvg-name="Bayer Leverkusen vs B. Monchengladbach" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 21:30 WIB] [Bundesliga] Bayer Leverkusen vs B. Monchengladbach
-https://live3979.zundrixmediapipeline.com/live/channel3.m3u8
-
-#EXTINF:-1 tvg-id="l7oqdehgkep7r51" tvg-name="SC Freiburg vs TSG Hoffenheim" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 21:30 WIB] [Bundesliga] SC Freiburg vs TSG Hoffenheim
-https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
-
-#EXTINF:-1 tvg-id="n54qllhn6ko1qvy" tvg-name="Union Berlin vs Hamburger SV" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 21:30 WIB] [Bundesliga] Union Berlin vs Hamburger SV
-https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
-
-#EXTINF:-1 tvg-id="x7lm7phje515m2w" tvg-name="Augsburg vs FC Köln" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 21:30 WIB] [Bundesliga] Augsburg vs FC Köln
-https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
-
-#EXTINF:-1 tvg-id="ednm9whwl4e6ryo" tvg-name="Manchester United vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 22:00 WIB] [Premier League] Manchester United vs Coventry City
-https://live2.streamhaulcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796475879-0-0-482c4a1aafe8c9c2158327cb592a3eb3
-
-#EXTINF:-1 tvg-id="2y8m4zh5d9zyql0" tvg-name="AFC Bournemouth vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 22:00 WIB] [Premier League] AFC Bournemouth vs Hull City
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=c1bd82e207e6f3a61b45644c882de648&wsABSTime=1796519081
-
-#EXTINF:-1 tvg-id="zp5rzghge91xq82" tvg-name="Leeds United vs Ipswich Town" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 22:00 WIB] [Premier League] Leeds United vs Ipswich Town
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=b18a6e1ad34a9fdd80a5f2d7ff77181b&wsABSTime=1796519082
-
-#EXTINF:-1 tvg-id="dj2ryohl30n0q1z" tvg-name="Aston Villa vs Crystal Palace" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 22:00 WIB] [Premier League] Aston Villa vs Crystal Palace
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
-
-#EXTINF:-1 tvg-id="1l4rjnh90ej7m7v" tvg-name="Rayo Vallecano vs Levante" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 22:15 WIB] [La Liga] Rayo Vallecano vs Levante
-https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
-
-#EXTINF:-1 tvg-id="4jwq2ghnd01pm0v" tvg-name="Willem II vs Feyenoord" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeheyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeheyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 22:30 WIB] [Eredivisie] Willem II vs Feyenoord
-https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
-
-#EXTINF:-1 tvg-id="ednm9whwyv61ryo" tvg-name="CD Nacional vs Benfica" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 22:30 WIB] [Primeira Liga Portugal] CD Nacional vs Benfica
-https://live3979.zundrixmediapipeline.com/live/channel7.m3u8
-
-#EXTINF:-1 tvg-id="2y8m4zh5d82lql0" tvg-name="LOSC Lille vs AJ Auxerre" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/yl5ergphnzr8k0o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 23:15 WIB] [Ligue 1] LOSC Lille vs AJ Auxerre
-https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
+#EXTINF:-1 tvg-id="pxwrxlhydwn7ryk" tvg-name="Semen Padang vs Persikad Depok" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[06/12 15:30 WIB] [Liga 2 Indonesia] Semen Padang vs Persikad Depok
+https://live1.quickscoreboardz.com/live/channel7.m3u8?wsSecret=552d65cf7721ce5eb358b13b69556102&wsABSTime=1796548625
