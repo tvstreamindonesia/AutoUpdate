@@ -46,17 +46,14 @@ https://ddy2-cf.sbbol1011play.sbs/auth%3D0ad70f61ad56353e1b62b103a7722a468edcc2c
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="8yomo4hyk063q0j" tvg-name="North Village Rams vs Devonshire Colts" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kdj2ryoh1lpq1zp/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kdj2ryoh1lpq1zp/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 08:00 WIB] [Premier League] North Village Rams vs Devonshire Colts
-https://live1.quickscoreboardz.com/live/channel34.m3u8?wsSecret=11e505735940da95db0d37e8992a7afa&wsABSTime=1796468128
-
 #EXTINF:-1 tvg-id="y0or5jh82y30qwz" tvg-name="Persijap Jepara vs Arema FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 15:30 WIB] [Liga 1 Indonesia] Persijap Jepara vs Arema FC
 https://live3979.zundrixmediapipeline.com/live/channel16.m3u8
 
 #EXTINF:-1 tvg-id="8yomo4hye2o9q0j" tvg-name="Fortis FC vs Dhaka Wanderers" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kdj2ryohyzgq1zp/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kdj2ryohyzgq1zp/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 15:30 WIB] [Premier League] Fortis FC vs Dhaka Wanderers
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=5fe4f69b2a590d21413129c972a0e931&wsABSTime=1796468131
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=e0ff125dd4e906c3739ceced5b1549f2&wsABSTime=1796486414
 
 #EXTINF:-1 tvg-id="dj2ryoh7vj02q1z" tvg-name="Abahani Limited vs Bashundhara Kings" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kdj2ryohyzgq1zp/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kdj2ryohyzgq1zp/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 15:30 WIB] [Premier League] Abahani Limited vs Bashundhara Kings
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=2945d755cf619c8452b36b8d9d09f422&wsABSTime=1796468132
+https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=552d264f3721ede38cf21ed8e5a67ff1&wsABSTime=1796486415
 
 #EXTINF:-1 tvg-id="23xmvkh6n1k9qg8" tvg-name="Java United F.C. vs PSIM Yogyakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 19:00 WIB] [Liga 1 Indonesia] Java United F.C. vs PSIM Yogyakarta
 https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
@@ -66,3 +63,6 @@ https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
 
 #EXTINF:-1 tvg-id="vjxm8gheo6xvr6o" tvg-name="Chelsea vs Liverpool" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 19:30 WIB] [Premier League] Chelsea vs Liverpool
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="zp5rzghg916vq82" tvg-name="Racing Santander vs Dep. La Coruna" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[05/12 20:00 WIB] [La Liga] Racing Santander vs Dep. La Coruna
+https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
