@@ -14,13 +14,6 @@
 # ==============================================================================
 
 ########################################################
-## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
-########################################################
-
-#EXTINF:-1 tvg-id="l5ergphk3ojjr8k" tvg-name="Molynes United vs Humble Lions" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Molynes United vs Humble Lions (LIVE - Turun Minum)
-https://live2.jorvakstreamcache.com/live/channel16.m3u8
-
-########################################################
 ## [LIVESPORTS808] SEPAK BOLA & BADMINTON LIVE
 ########################################################
 
@@ -53,23 +46,17 @@ https://ddy2-cf.sbbol1011play.sbs/auth%3D0ad70f61ad56353e1b62b103a7722a468edcc2c
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="8yomo4hyk7jwq0j" tvg-name="Racing United vs Cavalier FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhev6qvy9/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 08:00 WIB] [Premier League] Racing United vs Cavalier FC
-https://live3979.zundrixmediapipeline.com/live/channel21.m3u8
-
 #EXTINF:-1 tvg-id="4jwq2ghn3yxem0v" tvg-name="PSM Makassar vs Persik Kediri" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 15:30 WIB] [Liga 1 Indonesia] PSM Makassar vs Persik Kediri
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="dn1m1ghl6dy3moe" tvg-name="Persiba Balikpapan vs Persis Solo FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 15:30 WIB] [Liga 2 Indonesia] Persiba Balikpapan vs Persis Solo FC
-https://live1.quickscoreboardz.com/live/channel7.m3u8?wsSecret=42f6b8cc10d58a56b57702752b8f72ba&wsABSTime=1796728622
+https://live1.quickscoreboardz.com/live/channel7.m3u8?wsSecret=3ca77c77721591b6cf9af200760b6ac3&wsABSTime=1796761435
 
 #EXTINF:-1 tvg-id="965mkyhk6de8r1g" tvg-name="Madura United vs Bali United" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 19:00 WIB] [Liga 1 Indonesia] Madura United vs Bali United
 https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
 
 #EXTINF:-1 tvg-id="ednm9whw3yvwryo" tvg-name="Isenmulang Kalteng vs Persija Jakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 19:00 WIB] [Liga 1 Indonesia] Isenmulang Kalteng vs Persija Jakarta
 https://live3979.zundrixmediapipeline.com/live/channel19.m3u8
-
-#EXTINF:-1 tvg-id="vjxm8ghkv7ggr6o" tvg-name="Al Nejmeh SC vs Shabab Sahel SC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p3glrw7hwylqdyj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/p3glrw7hwylqdyj/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 19:15 WIB] [Premier League] Al Nejmeh SC vs Shabab Sahel SC
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=406057f1eda485092ec32c02fbd03682&wsABSTime=1796728626
 
 #EXTINF:-1 tvg-id="l7oqdehjy52nr51" tvg-name="Kazma vs Al-Ettifaq" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghl0q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghl0q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 21:00 WIB] [UEFA Champions League] Kazma vs Al-Ettifaq
 https://live3979.zundrixmediapipeline.com/live/channel10.m3u8
@@ -81,16 +68,19 @@ https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel9.m3u8
 
 #EXTINF:-1 tvg-id="1l4rjnh98337m7v" tvg-name="Al-Gharafa Sports Club vs Al Nassr" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 23:00 WIB] [AFC Champions League Elite] Al-Gharafa Sports Club vs Al Nassr
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
 
 #EXTINF:-1 tvg-id="965mkyhkjg3xr1g" tvg-name="Al Hussein SC vs Al Seeb SC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh7pdmd7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh7pdmd7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 23:00 WIB] [Kompetisi Resmi AFC] Al Hussein SC vs Al Seeb SC
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
 #EXTINF:-1 tvg-id="dn1m1ghl5on5moe" tvg-name="Al Shorta vs East Bengal" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh7pdmd7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh7pdmd7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[08/12 23:00 WIB] [Kompetisi Resmi AFC] Al Shorta vs East Bengal
-https://live1920.myloventransitcdn.com/livecdn/channel-1.m3u8?auth_key=3000001796685429-0-0-dbb86129411e92bb48ffd02809071415
+https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
+
+#EXTINF:-1 tvg-id="vjxm8ghkv7ggr6o" tvg-name="Al Nejmeh SC vs Shabab Sahel SC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p3glrw7hwylqdyj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/p3glrw7hwylqdyj/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:00 WIB] [Premier League] Al Nejmeh SC vs Shabab Sahel SC
+https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=0aee0a60fe47fc75c29c0c794e517f93&wsABSTime=1796761444
 
 #EXTINF:-1 tvg-id="8yomo4h1wl60q0j" tvg-name="Viking vs Feyenoord" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h7wq0j6l/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h7wq0j6l/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:45 WIB] [UEFA Champions League] Viking vs Feyenoord
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=fb13bd9b82ef1936285caa86ec881782&wsABSTime=1796728630
+https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=ece23a7624a2d7214daa74c0a3e1f170&wsABSTime=1796761445
 
 #EXTINF:-1 tvg-id="x7lm7phjly27m2w" tvg-name="Villarreal vs Sabah FK" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h7wq0j6l/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h7wq0j6l/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 00:45 WIB] [UEFA Champions League] Villarreal vs Sabah FK
 https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
@@ -111,10 +101,10 @@ https://live3979.zundrixmediapipeline.com/live/channel3.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="vjxm8ghend3yr6o" tvg-name="Bayern Munich vs SK Slavia Praha" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h7wq0j6l/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h7wq0j6l/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] [UEFA Champions League] Bayern Munich vs SK Slavia Praha
-https://live1.quickscoreboardz.com/live/channel19.m3u8?wsSecret=d266a33695adfaed0c40360684b98df8&wsABSTime=1796728637
+https://live1.quickscoreboardz.com/live/channel19.m3u8?wsSecret=12354ed60a669a0abf1641211780fc81&wsABSTime=1796761457
 
 #EXTINF:-1 tvg-id="y39mp1h6xgzdmoj" tvg-name="Manchester United vs RB Leipzig" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h7wq0j6l/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h7wq0j6l/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] [UEFA Champions League] Manchester United vs RB Leipzig
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=d02320a9a39c679871653976a587bb4f&wsABSTime=1796728638
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=868a1e586b3ae66c4d3f78fcca92b4b3&wsABSTime=1796761458
 
 #EXTINF:-1 tvg-id="zp5rzghgnv4pq82" tvg-name="AS Roma vs Sporting CP" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h7wq0j6l/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h7wq0j6l/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[09/12 03:00 WIB] [UEFA Champions League] AS Roma vs Sporting CP
-https://live1.quickscoreboardz.com/live/channel12.m3u8?wsSecret=7f8c9d272b5896f8bde605d4e6132e31&wsABSTime=1796728640
+https://live1.quickscoreboardz.com/live/channel12.m3u8?wsSecret=df28321d67ff673d31650dc091f58626&wsABSTime=1796761460
