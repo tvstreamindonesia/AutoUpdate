@@ -14,6 +14,22 @@
 # ==============================================================================
 
 ########################################################
+## [LIVE] PERTANDINGAN SEDANG BERLANGSUNG
+########################################################
+
+#EXTINF:-1 tvg-id="1l4rjnh9p68wm7v" tvg-name="Juventus vs Monza" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Juventus vs Monza (LIVE - Babak 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-16.flv?auth_key=3000001797284261-0-0-75438938cc2f157f6de3d42e40002cb7
+
+#EXTINF:-1 tvg-id="y0or5jh8dk04qwz" tvg-name="Hull City vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Hull City vs Tottenham (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="dn1m1ghlz12nmoe" tvg-name="Espanyol vs RC Celta" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Espanyol vs RC Celta (LIVE - Babak 2)
+https://live3909.quarnexedgedelivery.com/livecdn/channel-18.flv?auth_key=3000001797284271-0-0-bd33a2bb00e3dd7139c48043850f6f27
+
+#EXTINF:-1 tvg-id="dn1m1ghly373moe" tvg-name="Benfica vs Sporting Braga" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",Benfica vs Sporting Braga (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
+
+########################################################
 ## [LIVESPORTS808] SEPAK BOLA & BADMINTON LIVE
 ########################################################
 
@@ -46,44 +62,11 @@ https://ddy2-cf.sbbol1011play.sbs/auth%3D0ad70f61ad56353e1b62b103a7722a468edcc2c
 ## [JADWAL] PERTANDINGAN MENDATANG
 ########################################################
 
-#EXTINF:-1 tvg-id="pxwrxlhl1xl0ryk" tvg-name="PIFA Sports vs State Bank of India" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhx26qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhx26qvy9/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[14/12 13:30 WIB] [Premier League] PIFA Sports vs State Bank of India
-https://live1.quickscoreboardz.com/live/channel30.m3u8?wsSecret=1aea1cb64a5bfa53c09a7b6a201682c0&wsABSTime=1797266215
+#EXTINF:-1 tvg-id="965mkyh8l042r1g" tvg-name="Shabab Sahel SC vs Akhaa Ahli Aley" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p3glrw7hwylqdyj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/p3glrw7hwylqdyj/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[15/12 19:15 WIB] [Premier League] Shabab Sahel SC vs Akhaa Ahli Aley
+https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=0bd56a4ef1c6a38cc54dbf44c1670720&wsABSTime=1797327477
 
-#EXTINF:-1 tvg-id="6ypq3nhvjyl5md7" tvg-name="Persita vs Bhayangkara Presisi" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[14/12 15:30 WIB] [Liga 1 Indonesia] Persita vs Bhayangkara Presisi
-https://live3979.zundrixmediapipeline.com/live/channel15.m3u8
+#EXTINF:-1 tvg-id="318q66hx9ogjqo9" tvg-name="Aston Villa U21 vs Borussia Dortmund II" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p4jwq2ghvwnm0ve/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/p4jwq2ghvwnm0ve/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 02:00 WIB] [Premier League] Aston Villa U21 vs Borussia Dortmund II
+https://live1.quickscoreboardz.com/live/channel9.m3u8?wsSecret=9086013bc087c4632ace493849a2a6b9&wsABSTime=1797327478
 
-#EXTINF:-1 tvg-id="pxwrxlhyk8z9ryk" tvg-name="PSIM Yogyakarta vs Arema FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[14/12 15:30 WIB] [Liga 1 Indonesia] PSIM Yogyakarta vs Arema FC
-https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
-
-#EXTINF:-1 tvg-id="3glrw7hnv2zyqdy" tvg-name="Persib Bandung vs PSS Sleman" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[14/12 19:00 WIB] [Liga 1 Indonesia] Persib Bandung vs PSS Sleman
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
-
-#EXTINF:-1 tvg-id="vjxm8ghezdppr6o" tvg-name="Persik Kediri vs Persijap Jepara" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[14/12 19:00 WIB] [Liga 1 Indonesia] Persik Kediri vs Persijap Jepara
-https://live3979.zundrixmediapipeline.com/live/channel3.m3u8
-
-#EXTINF:-1 tvg-id="y39mp1hdve5zmoj" tvg-name="Tripoli Sporting Club vs Al Nejmeh SC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/p3glrw7hwylqdyj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/p3glrw7hwylqdyj/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[14/12 19:15 WIB] [Premier League] Tripoli Sporting Club vs Al Nejmeh SC
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=14ae18eb578f529f10e7ffb954a8cf0e&wsABSTime=1797266222
-
-#EXTINF:-1 tvg-id="y0or5jh9xkpnqwz" tvg-name="Ethiopian Insurance vs Hadiya Hossana" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhexdqwzv/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhexdqwzv/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[14/12 19:30 WIB] [Premier League] Ethiopian Insurance vs Hadiya Hossana
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=07553c9279af377c3f21e934c306b436&wsABSTime=1797266224
-
-#EXTINF:-1 tvg-id="y39mp1h6x845moj" tvg-name="Kataka FC vs Ntugasaze FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghgy0r6od/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghgy0r6od/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[14/12 20:00 WIB] [Premier League] Kataka FC vs Ntugasaze FC
-https://live1.quickscoreboardz.com/live/channel10.m3u8?wsSecret=ea7bd2b215fd19e7a0c73652d20ac8c8&wsABSTime=1797266225
-
-#EXTINF:-1 tvg-id="l7oqdehgvzxjr51" tvg-name="Shooting Stars SC vs Niger Tornadoes FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9k82rekhv1zrepz/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9k82rekhv1zrepz/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[14/12 22:00 WIB] [Premier League] Shooting Stars SC vs Niger Tornadoes FC
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=02b18849837390db96b07bc51e36fd30&wsABSTime=1797266226
-
-#EXTINF:-1 tvg-id="4wyrn4h618gvq86" tvg-name="Atalanta vs Genoa" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[15/12 00:30 WIB] [Serie A Italia] Atalanta vs Genoa
-https://live1.quickscoreboardz.com/live/channel2.m3u8?wsSecret=0b3ce2e341624488ed5e6ce8e4036d16&wsABSTime=1797266220
-
-#EXTINF:-1 tvg-id="1l4rjnh9p68wm7v" tvg-name="Juventus vs Monza" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[15/12 02:45 WIB] [Serie A Italia] Juventus vs Monza
-https://live1.quickscoreboardz.com/live/channel15.m3u8?wsSecret=44102090abcc31f91e8ae742e5fd5308&wsABSTime=1797266228
-
-#EXTINF:-1 tvg-id="y0or5jh8dk04qwz" tvg-name="Hull City vs Tottenham" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[15/12 03:00 WIB] [Premier League] Hull City vs Tottenham
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="dn1m1ghlz12nmoe" tvg-name="Espanyol vs RC Celta" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[15/12 03:00 WIB] [La Liga] Espanyol vs RC Celta
-https://live1.quickscoreboardz.com/live/channel6.m3u8?wsSecret=19cee8499e917096f315a34704d5a4a3&wsABSTime=1797266232
-
-#EXTINF:-1 tvg-id="dn1m1ghly373moe" tvg-name="Benfica vs Sporting Braga" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[15/12 03:15 WIB] [Primeira Liga Portugal] Benfica vs Sporting Braga
-https://live3979.zundrixmediapipeline.com/live/channel8.m3u8
+#EXTINF:-1 tvg-id="x7lm7phj1y9pm2w" tvg-name="Persija Jakarta vs Madura United" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="LIVE EVENT" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 15:30 WIB] [Liga 1 Indonesia] Persija Jakarta vs Madura United
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797284279-0-0-6a52023b8422705a84588191d3afd15d
