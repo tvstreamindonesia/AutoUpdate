@@ -14,6 +14,15 @@
 # ==============================================================================
 
 ########################################################
+## ⚽ SEPAK BOLA SEDANG LIVE
+########################################################
+
+#EXTINF:-1 tvg-id="ls808_3047069" tvg-name="[Arab Saudi: Liga Profesional Saudi] Al Hazem vs Al Qadsiah" tvg-logo="http://zq.titan007.com/Image/league_match/images/1j5wfrw6e12.png" logo="http://zq.titan007.com/Image/league_match/images/1j5wfrw6e12.png" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",(LIVE - Turun Minum [1-3]) [Arab Saudi: Liga Profesional Saudi] Al Hazem vs Al Qadsiah
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDQ3MDY5Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://xyznt2-bp.eodgenev3.sbs/auth%3D4e04413124345bb914b6c2b8f6a933759f34923294f6eecefd1ea8969705fe1d91cf258658c601a9989fe76f18a1261b032fc94431ff0de043db9151449485c8ecf0b2b5458998e059174e6a7febde9267c2ec48b1a3089af28897227559ac432d2390066de74a992c6b4156c937d6b6f7c4dffad97423e0a1c8a932d38871319b2be05d4574300fb032f70541bf5de96e38daf0c4f1b0e8361b9c57b8f49801%26cid%3DS3oOmB-LdsycyiIjFH3aN261215%26_v%3D2%26_r%3Djqq4Vp%26_vis%3Dfa5b4bd7fb8f47109b69775dc7a9a727abb3708f476979a9e532932e396e1f21%26_vvs%3D35f9736dd95fa72befe09dcca616b6bfbf5866864fc7f22d80fc2b9b719af894%26_vas%3Daf1683592639c5314a22fb57a04aeb1d951a0da63a3b8e721cefd59a837f9275/app/c460430.m3u8
+
+########################################################
 ## 📅 JADWAL SEPAK BOLA MENDATANG (WIB)
 ########################################################
 
@@ -27,33 +36,30 @@ https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="y0or5jh94gd7qwz" tvg-name="Real Zaragoza vs Barcelona" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 03:00 WIB] [Copa del Rey] Real Zaragoza vs Barcelona
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=97f16a2a1b6c2464c283bdd0f8ea7006&wsABSTime=1797375253
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=ccd3aa11783625afd19c58cf39568ecd&wsABSTime=1797392586
 
 #EXTINF:-1 tvg-id="y39mp1h67odpmoj" tvg-name="Bologna vs Palermo" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9k82rekho4repzj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9k82rekho4repzj/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 03:00 WIB] [Coppa Italia] Bologna vs Palermo
 https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
 
 #EXTINF:-1 tvg-id="4jwq2ghgk7jxm0v" tvg-name="Antequera CF vs Villarreal" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 03:00 WIB] [Copa del Rey] Antequera CF vs Villarreal
-https://live1.quickscoreboardz.com/live/channel19.m3u8?wsSecret=38718e8135f4d174b9d480aa272cb678&wsABSTime=1797375253
+https://live1.quickscoreboardz.com/live/channel19.m3u8?wsSecret=fe2565b9ee6521df4d6242cd55289c6b&wsABSTime=1797392586
 
 #EXTINF:-1 tvg-id="1l4rjnhn1k0zm7v" tvg-name="FC Cartagena vs Sevilla" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 03:00 WIB] [Copa del Rey] FC Cartagena vs Sevilla
 https://live3979.zundrixmediapipeline.com/live/channel11.m3u8
 
 #EXTINF:-1 tvg-id="x7lm7phj1y9pm2w" tvg-name="Persija Jakarta vs Madura United" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 15:30 WIB] [Liga 1 Indonesia] Persija Jakarta vs Madura United
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797332054-0-0-27e70ca2d73a236c51a9dddde8739d2a
+https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
 
 #EXTINF:-1 tvg-id="2y8m4zh5l5epql0" tvg-name="Hồ Chí Minh vs Kuching City FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 18:00 WIB] [ASEAN Club Championship (Shopee Cup)] Hồ Chí Minh vs Kuching City FC
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797332054-0-0-27e70ca2d73a236c51a9dddde8739d2a
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="y0or5jh9xln2qwz" tvg-name="Manila Digger FC vs Buriram United" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 18:00 WIB] [ASEAN Club Championship (Shopee Cup)] Manila Digger FC vs Buriram United
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797332055-0-0-ea8bc4ba304d7f71f721fe5b5e059933
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
 
 #EXTINF:-1 tvg-id="965mkyhk9pjzr1g" tvg-name="Borneo FC Samarinda vs Ratchaburi" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/l965mkyh2pwr1ge/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 19:00 WIB] [ASEAN Club Championship (Shopee Cup)] Borneo FC Samarinda vs Ratchaburi
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797332054-0-0-27e70ca2d73a236c51a9dddde8739d2a
+https://live3979.zundrixmediapipeline.com/live/channel5.m3u8
 
 #EXTINF:-1 tvg-id="l7oqdehjnw45r51" tvg-name="PSG vs Mamelodi Sundowns" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kjw2r09h26krz84/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kjw2r09h26krz84/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 23:00 WIB] [FIFA Intercontinental Cup] PSG vs Mamelodi Sundowns
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797332054-0-0-27e70ca2d73a236c51a9dddde8739d2a
-
-#EXTINF:-1 tvg-id="ls808_up_3047069" tvg-name="[Arab Saudi: Liga Profesional Saudi] Al Hazem vs Al Qadsiah" tvg-logo="http://zq.titan007.com/Image/league_match/images/1j5wfrw6e12.png" logo="http://zq.titan007.com/Image/league_match/images/1j5wfrw6e12.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[15/12 21:50 WIB] [Arab Saudi: Liga Profesional Saudi] Al Hazem vs Al Qadsiah
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="ls808_up_3047066" tvg-name="[Arab Saudi: Liga Profesional Saudi] Al Ahli SC vs Al-Ettifaq" tvg-logo="http://zq.titan007.com/Image/league_match/images/1j5wfrw6e12.png" logo="http://zq.titan007.com/Image/league_match/images/1j5wfrw6e12.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 00:00 WIB] [Arab Saudi: Liga Profesional Saudi] Al Ahli SC vs Al-Ettifaq
@@ -70,7 +76,7 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel25.m3u8
 
 #EXTINF:-1 tvg-id="4wyrn1to389vq86" tvg-name="Valencia vs BC Dubai" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 02:30 WIB] [EuroLeague] Valencia vs BC Dubai
-https://live1.quickscoreboardz.com/live/channel41.m3u8?wsSecret=2e10424ecf7cfb9d5b1015633fe3da02&wsABSTime=1797375253
+https://live1.quickscoreboardz.com/live/channel41.m3u8?wsSecret=426dfc002e0d2e41a973797a6846b81c&wsABSTime=1797392586
 
 #EXTINF:-1 tvg-id="l5ergytl1o0or8k" tvg-name="Real Madrid vs Bayern Munchen" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[16/12 02:45 WIB] [EuroLeague] Real Madrid vs Bayern Munchen
 https://live3979.zundrixmediapipeline.com/live/channel27.m3u8
