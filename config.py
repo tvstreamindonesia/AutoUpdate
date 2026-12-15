@@ -135,7 +135,7 @@ COMPETITION_WHITELIST = [
         "category": "Top European Leagues",
         "competition": "Carabao Cup",
         "pattern": r"(?i)\b(carabao\s*cup|efl\s*cup|english\s*league\s*cup|cúp\s*liên\s*đoàn\s*anh)\b",
-        "exclude": r"(?i)(women|nữ|u\d+)"
+        "exclude": r"(?i)(women|nữ|u\d+|trophy|premier\s*league\s*cup)"
     },
     {
         "category": "Top European Leagues",
@@ -414,14 +414,14 @@ COMPETITION_WHITELIST = [
 ]
 
 # ==============================================================================
-# BASKETBALL & BADMINTON WHITELIST (SPORT: BASKETBALL & BADMINTON)
+# BASKETBALL & BADMINTON WHITELIST (TOP LEAGUES & TOURNAMENTS ONLY)
 # ==============================================================================
 BASKETBALL_WHITELIST = [
     {
         "category": "Bola Basket",
         "competition": "NBA",
         "pattern": r"(?i)\b(nba|national\s*basketball\s*association|nba\s*cup|nba\s*playoffs)\b",
-        "exclude": r"(?i)(g\s*league|2k|esports)"
+        "exclude": r"(?i)(g\s*league|2k|esports|summer\s*league|wnba)"
     },
     {
         "category": "Bola Basket",
@@ -437,14 +437,8 @@ BASKETBALL_WHITELIST = [
     },
     {
         "category": "Bola Basket",
-        "competition": "EuroCup & FIBA",
-        "pattern": r"(?i)\b(eurocup|fiba\s*world\s*cup|fiba\s*asia|fiba\s*europe|fiba\s*champions|fiba|olympic)\b",
-        "exclude": r"(?i)(u\d+)"
-    },
-    {
-        "category": "Bola Basket",
-        "competition": "ASEAN & Asia Basket",
-        "pattern": r"(?i)\b(asean\s*basketball|abl\b|easl|east\s*asia\s*super\s*league|kbl|korean\s*basketball\s*league|cba\b|b\.?\s*league|pba\b|ncaa\b|national\s*collegiate\s*athletic|nbl\b|liga\s*acb|lega\s*a)\b",
-        "exclude": r"(?i)(women|nữ|u\d+)"
+        "competition": "FIBA & Olimpiade Basket",
+        "pattern": r"(?i)\b(fiba\s*world\s*cup|fiba\s*asia\s*cup|eurobasket|fiba\s*americup|olympic\s*basketball|olimpiade\s*basket)\b",
+        "exclude": r"(?i)(u\d+|3x3|women|nữ)"
     },
 ]

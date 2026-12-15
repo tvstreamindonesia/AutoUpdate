@@ -30,7 +30,7 @@ Sistem otomatisasi playlist IPTV (`M3U / M3U8`) yang khusus menyajikan pertandin
 
 - **Sepak Bola**: Premier League, FA Cup, Carabao Cup, La Liga, Copa del Rey, Serie A Italia, Coppa Italia, Bundesliga, DFB-Pokal, Ligue 1, Coupe de France, Eredivisie, Primeira Liga Portugal, UCL, UEL, UECL, UEFA Super Cup, UEFA Nations League, BRI Liga 1, Liga 2 Indonesia, Piala Presiden, Piala Indonesia, Piala AFF, Shopee Cup, SEA Games, MLS, Saudi Pro League, Copa Libertadores, AFC Champions League Elite/Two/ACGL, Asian Cup, FIFA World Cup, Piala Dunia U-17 & U-20, EURO, Copa América, AFCON, CONCACAF Gold Cup, Club World Cup, Intercontinental Cup, Olimpiade.
 - **Badminton**: BWF World Tour (Super 1000/750/500/300), Indonesia Open/Masters, All England, Thomas/Uber/Sudirman Cup, Kejuaraan Dunia, Olimpiade.
-- **Bola Basket**: NBA, NBA Cup & Playoffs, IBL Indonesia, EuroLeague, EuroCup, FIBA World/Asia/Europe Cup, ABL, EASL, KBL, CBA, B.League Japan, PBA, NCAA, NBL, Liga ACB.
+- **Bola Basket**: NBA, NBA Cup & Playoffs, IBL Indonesia, EuroLeague, FIBA World/Asia Cup, EuroBasket, Basket Olimpiade.
 
 ---
 

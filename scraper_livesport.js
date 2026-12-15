@@ -116,20 +116,54 @@ function formatWibTime(epochMs) {
     }
 }
 
+function isTopFootballLeague(leagueName, titleText) {
+    const lg = (leagueName || '').toLowerCase();
+    const title = (titleText || '').toLowerCase();
+
+    // Reject youth/reserve/women club matches & explicit lower divisions / non-top domestic leagues
+    if (/(women|putri|\(w\)|nữ|futsal|esports|u21|u-21|u19|u-19|reserves|\bii\b)/.test(lg + ' ' + title)) {
+        return false;
+    }
+    if (/(thailand|piala\s*fa\s*thai|bangladesh|myanmar|mesir|egypt|kolombia|colombia|league\s*one|league\s*two|championship|premier\s*league\s*cup|efl\s*trophy|la\s*liga\s*2|segunda|serie\s*b|serie\s*c|bundesliga\s*2|2\.\s*bundesliga|ligue\s*2|bahrain|libya|lebanon|jamaica|iraq|syria|kuwait|oman|israel|kenya|ghana|uganda|ethiopia|hong\s*kong|singapore|india|vietnam|austria)/.test(lg)) {
+        return false;
+    }
+
+    // Check top competitions whitelist (supports Indonesian-localized names from lang=4 and English names)
+    return /(inggris:\s*liga\s*primer|english\s*premier\s*league|\bpremier\s*league\b|\bepl\b|inggris:\s*piala\s*fa|\bfa\s*cup\b|carabao\s*cup|piala\s*efl|efl\s*cup|\bla\s*liga\b|spanyol:\s*la\s*liga|copa\s*del\s*rey|\bserie\s*a\b|italia:\s*serie\s*a|coppa\s*italia|\bbundesliga\b|dfb[\s-]*pokal|\bligue\s*1\b|coupe\s*de\s*france|\beredivisie\b|primeira\s*liga|liga\s*portugal|champions\s*league|liga\s*champions|europa\s*league|liga\s*eropa|conference\s*league|liga\s*konferensi|uefa\s*super\s*cup|piala\s*super\s*uefa|nations\s*league|liga\s*1\s*indonesia|bri\s*liga\s*1|indonesia:\s*liga\s*1|liga\s*2\s*indonesia|piala\s*presiden|piala\s*indonesia|piala\s*aff|asean\s*championship|asean\s*club\s*championship|shopee\s*cup|sea\s*games|major\s*league\s*soccer|\bmls\b|saudi\s*pro\s*league|liga\s*profesional\s*saudi|copa\s*libertadores|afc\s*champions|liga\s*champions\s*afc|asian\s*cup|piala\s*asia|afc\s*u23|world\s*cup|piala\s*dunia|uefa\s*euro|\beuro\s*20\d\d|copa\s*am[eé]rica|africa\s*cup|piala\s*afrika|afcon|gold\s*cup|intercontinental\s*cup|piala\s*dunia\s*antarklub|olimpiade|olympic)/.test(lg);
+}
+
+function isTopBasketballLeague(leagueName, titleText) {
+    const lg = (leagueName || '').toLowerCase();
+    const title = (titleText || '').toLowerCase();
+    if (/(ncaa|g\s*league|wnba|2k|esports|u\d+|women|putri|3x3|cba\b|kbl\b|b\.?\s*league|pba\b)/.test(lg + ' ' + title)) {
+        return false;
+    }
+    return /(\bnba\b|nba\s*cup|nba\s*playoffs|national\s*basketball\s*association|euroleague|euro\s*league|ibl\s*indonesia|indonesian\s*basketball\s*league|fiba\s*world\s*cup|fiba\s*asia|eurobasket|fiba\s*americup|piala\s*dunia\s*basket|piala\s*asia\s*basket|olympic|olimpiade)/.test(lg);
+}
+
 function classifySport(matchType, leagueName, titleText) {
     const combined = `${leagueName || ''} ${titleText || ''}`.toLowerCase();
+    const titleLow = (titleText || '').toLowerCase();
 
     // Only allow Football (1), Basketball (2), and Badminton (under 99/others)
     if (matchType === 1) {
-        if (combined.includes('indonesia') && !combined.includes('indonesia open')) {
+        const isTimnasId = /\bindonesia\b|\b(idn|ina)\b/.test(titleLow) && !/(indonesia:\s*liga|bri\s*liga)/.test(combined);
+        if (isTimnasId) {
             return { sport: 'Timnas Indonesia', groupTitle: '⭐ TIMNAS INDONESIA', upcomingGroup: '⭐ TIMNAS INDONESIA', category: 'football' };
+        }
+        if (!isTopFootballLeague(leagueName, titleText)) {
+            return null;
         }
         return { sport: 'Sepak Bola', groupTitle: '⚽ LIVE SEPAK BOLA', upcomingGroup: '📅 JADWAL SEPAK BOLA', category: 'football' };
     }
 
     if (matchType === 2) {
-        if (combined.includes('indonesia')) {
+        const isTimnasBasketId = /\bindonesia\b|\b(idn|ina)\b/.test(titleLow) && !/(ibl|liga)/.test(combined);
+        if (isTimnasBasketId) {
             return { sport: 'Timnas Basket Indonesia', groupTitle: '⭐ TIMNAS INDONESIA', upcomingGroup: '⭐ TIMNAS INDONESIA', category: 'basketball' };
+        }
+        if (!isTopBasketballLeague(leagueName, titleText)) {
+            return null;
         }
         return { sport: 'Bola Basket', groupTitle: '🏀 LIVE BASKET', upcomingGroup: '📅 JADWAL BASKET', category: 'basketball' };
     }
@@ -539,9 +573,9 @@ async function main() {
 
     await browser.close().catch(() => {});
 
-    // Preserve only RECENT cache if temporary network hiccup yields 0 active matches
-    if (capturedMatches.length === 0 && isCacheFresh(OUTPUT_FILE)) {
-        console.log('[PERINGATAN] 0 siaran baru tertangkap, mempertahankan cache fresh (< 90 menit) di livesports.m3u.');
+    // Preserve recent cache ONLY if API/DOM scraping failed to fetch any schedule
+    if (!apiResult && capturedMatches.length === 0 && isCacheFresh(OUTPUT_FILE)) {
+        console.log('[PERINGATAN] Gagal mengambil jadwal, mempertahankan cache fresh (< 90 menit) di livesports.m3u.');
         return;
     }
 
