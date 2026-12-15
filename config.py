@@ -11,10 +11,8 @@ BASE_DIR = os.path.dirname(os.path.abspath(__file__))
 # Output playlist file names and paths
 OUTPUT_FILE = os.path.join(BASE_DIR, "xoilac.m3u")
 LIVE_ONLY_FILE = os.path.join(BASE_DIR, "live_only.m3u")
-SPORTS_TV_FILE = os.path.join(BASE_DIR, "sports_tv.m3u")
 LIVESPORTS_FILE = os.path.join(BASE_DIR, "livesports.m3u")
 LIVESPORTS_DATA_FILE = os.path.join(BASE_DIR, "livesports_data.json")
-TV_CACHE_FILE = os.path.join(BASE_DIR, "tv_channels_cache.json")
 
 # Timezone setting for kick-off display (UTC+7 / WIB)
 TIMEZONE_NAME = "Asia/Jakarta"
@@ -66,14 +64,10 @@ DATA_SOURCES = [
 ]
 
 # Stream verification & concurrency
-RESOLVE_MAX_WORKERS = 8          # Parallel stream resolver threads for Xoilac
-ENABLE_247_TV_CHANNELS = True    # Include verified 24/7 Indonesian TV & Global Sports channels
-TV_VERIFY_MAX_WORKERS = 25       # Parallel threads for verifying 24/7 TV streams
-TV_MAX_ID_CHANNELS = 35          # Max Indonesian TV channels in master playlist
-TV_MAX_SPORTS_CHANNELS = 35      # Max Global Sports TV channels in master playlist
+RESOLVE_MAX_WORKERS = 10         # Parallel stream resolver threads for Xoilac
 
 # Fallback stream when an upcoming match does not yet have an active live stream
-DEFAULT_STANDBY_STREAM = "https://live2.jorvakstreamcache.com/live/channel16.m3u8"
+DEFAULT_STANDBY_STREAM = "https://live3979.zundrixmediapipeline.com/live/channel1.m3u8"
 
 # Maximum time (seconds) to verify stream connectivity
 STREAM_CHECK_TIMEOUT = 3.0
@@ -417,4 +411,40 @@ COMPETITION_WHITELIST = [
         "pattern": r"(?i)\b(olimpiade\s*sepak\s*bola|olympic\s*games\s*football|olympic\s*football|\bolympic\b)\b",
         "exclude": None
     }
+]
+
+# ==============================================================================
+# BASKETBALL & BADMINTON WHITELIST (SPORT: BASKETBALL & BADMINTON)
+# ==============================================================================
+BASKETBALL_WHITELIST = [
+    {
+        "category": "Bola Basket",
+        "competition": "NBA",
+        "pattern": r"(?i)\b(nba|national\s*basketball\s*association|nba\s*cup|nba\s*playoffs)\b",
+        "exclude": r"(?i)(g\s*league|2k|esports)"
+    },
+    {
+        "category": "Bola Basket",
+        "competition": "IBL Indonesia",
+        "pattern": r"(?i)\b(ibl\s*indonesia|indonesian\s*basketball\s*league|\bibl\b)\b",
+        "exclude": None
+    },
+    {
+        "category": "Bola Basket",
+        "competition": "EuroLeague",
+        "pattern": r"(?i)\b(euroleague|euro\s*league|turkish\s*airlines\s*euroleague)\b",
+        "exclude": r"(?i)(women|nữ|u\d+)"
+    },
+    {
+        "category": "Bola Basket",
+        "competition": "EuroCup & FIBA",
+        "pattern": r"(?i)\b(eurocup|fiba\s*world\s*cup|fiba\s*asia|fiba\s*europe|fiba\s*champions|fiba|olympic)\b",
+        "exclude": r"(?i)(u\d+)"
+    },
+    {
+        "category": "Bola Basket",
+        "competition": "ASEAN & Asia Basket",
+        "pattern": r"(?i)\b(asean\s*basketball|abl\b|easl|east\s*asia\s*super\s*league|kbl|korean\s*basketball\s*league|cba\b|b\.?\s*league|pba\b|ncaa\b|national\s*collegiate\s*athletic|nbl\b|liga\s*acb|lega\s*a)\b",
+        "exclude": r"(?i)(women|nữ|u\d+)"
+    },
 ]

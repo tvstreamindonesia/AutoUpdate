@@ -18,6 +18,7 @@ from config import (
     DATA_SOURCES,
     DEFAULT_HEADERS,
     COMPETITION_WHITELIST,
+    BASKETBALL_WHITELIST,
     DEFAULT_STANDBY_STREAM,
     CHECK_STREAM_ONLINE,
     STREAM_CHECK_TIMEOUT,
@@ -148,6 +149,7 @@ VIETNAMESE_TO_INDONESIAN_MAP = {
     "ivory coast": "Pantai Gading",
     "côte d'ivoire": "Pantai Gading",
     "colombia": "Kolombia",
+    "new mexico": "New Mexico",
     "mexico": "Meksiko",
     "costa rica": "Kosta Rika",
     "chile": "Chili",
@@ -234,9 +236,9 @@ class MatchScraper:
         except Exception:
             self.tz = datetime.timezone(datetime.timedelta(hours=TIMEZONE_OFFSET_HOURS))
 
-    def filter_competition(self, league_name: str, home_team: str, away_team: str) -> Tuple[Optional[str], Optional[str]]:
+    def filter_competition(self, league_name: str, home_team: str, away_team: str, sport: str = "football") -> Tuple[Optional[str], Optional[str]]:
         """
-        Filters matches against the user-defined whitelist.
+        Filters matches against the user-defined whitelist for football, badminton, and basketball.
         Returns:
             (category, competition_display_name) or (None, None) if not whitelisted.
         """
@@ -245,8 +247,17 @@ class MatchScraper:
         a_clean = (away_team or "").strip()
         h_low = h_clean.lower()
         a_low = a_clean.lower()
+        sport_low = (sport or "football").lower()
 
-        # Priority Check: Timnas Indonesia (Senior, U-23, U-20, U-17, Putri)
+        if sport_low not in ("football", "badminton", "basketball"):
+            return None, None
+
+        # Badminton: accept all BWF / tournament / court matches
+        if sport_low == "badminton":
+            comp = translate_to_indonesian(league_clean) if league_clean else "Badminton BWF"
+            return "Badminton", comp
+
+        # Priority Check: Timnas Indonesia (Sepak Bola & Basket)
         is_indonesia = (
             "indonesia" in h_low or "indonesia" in a_low or
             re.search(r"\b(idn|ina)\b", h_low) or re.search(r"\b(idn|ina)\b", a_low)
@@ -256,6 +267,9 @@ class MatchScraper:
             team_low = team_str.lower()
             league_low = (league_clean or "").lower()
             is_wc = any(w in league_low for w in ["world cup", "piala dunia", "thế giới"])
+
+            if sport_low == "basketball":
+                return "Timnas Indonesia", "Timnas Basket Indonesia"
 
             if "u-17" in team_low or "u17" in team_low or "u-17" in league_low or "u17" in league_low:
                 if is_wc:
@@ -278,7 +292,16 @@ class MatchScraper:
                     comp = "Timnas Indonesia Senior"
             return "Timnas Indonesia", comp
 
-        # Check against Whitelist Competitions
+        # Basketball Whitelist
+        if sport_low == "basketball":
+            for rule in BASKETBALL_WHITELIST:
+                if re.search(rule["pattern"], league_clean):
+                    if rule.get("exclude") and re.search(rule["exclude"], league_clean):
+                        continue
+                    return rule["category"], rule["competition"]
+            return None, None
+
+        # Check against Football Whitelist Competitions
         combined_teams = f"{h_clean} {a_clean}"
         is_youth_or_reserve_team = bool(
             re.search(r"(?i)\b(u-?1[5-9]|u-?2[0-3]|ii|b\s*team|reserves?)\b", combined_teams)
@@ -328,7 +351,7 @@ class MatchScraper:
 
     def fetch_all_matches(self) -> List[Dict]:
         """
-        Scrapes all raw football match cards across data source endpoints.
+        Scrapes football, badminton, and basketball match cards across data source endpoints.
         Automatically adapts if Xoilac rotates its domain name.
         """
         raw_items = []
@@ -341,82 +364,102 @@ class MatchScraper:
 
             source_headers = dict(self.session.headers)
             source_headers["Referer"] = base_url + "/"
+            ajax_headers = dict(source_headers)
+            ajax_headers["X-Requested-With"] = "XMLHttpRequest"
 
-            # 1. Fetch Homepage
+            # 1. Fetch Homepage (Football, Badminton, Basketball)
             try:
                 r = self.session.get(base_url + source.get("home_path", "/"), headers=source_headers, timeout=10)
                 r.encoding = "utf-8"
                 if r.status_code == 200:
                     soup = BeautifulSoup(r.text, "html.parser")
-                    items = soup.select(".main-grid-match.match-football-item, .main-grid-match[data-sport='football']")
+                    items = soup.select(
+                        ".main-grid-match[data-sport='football'], "
+                        ".main-grid-match[data-sport='badminton'], "
+                        ".main-grid-match[data-sport='basketball'], "
+                        ".main-grid-match.match-football-item"
+                    )
                     for it in items:
                         fid = it.get("data-fid") or it.get("id")
+                        sp = (it.get("data-sport") or "football").lower()
+                        if sp not in ("football", "badminton", "basketball"):
+                            continue
                         if fid and fid not in seen_fids:
                             seen_fids.add(fid)
-                            raw_items.append((it, base_url))
+                            raw_items.append((it, base_url, sp))
             except Exception as e:
                 logger.warning(f"Error fetching home from {base_url}: {e}")
 
-            # 2. Fetch Hot Matches Filter
-            try:
-                hot_url = base_url + source.get("hot_path", "/sport/football/filter/hot")
-                ajax_headers = dict(source_headers)
-                ajax_headers["X-Requested-With"] = "XMLHttpRequest"
-                r = self.session.get(hot_url, headers=ajax_headers, timeout=10)
-                r.encoding = "utf-8"
-                if r.status_code == 200:
-                    data = r.json()
-                    htmls = data.get("data", {}).get("htmls", [])
-                    for h in htmls:
-                        soup = BeautifulSoup(h, "html.parser")
-                        it = soup.select_one(".main-grid-match")
-                        if it:
-                            fid = it.get("data-fid") or it.get("id")
-                            if fid and fid not in seen_fids:
-                                seen_fids.add(fid)
-                                raw_items.append((it, base_url))
-            except Exception as e:
-                logger.warning(f"Error fetching hot matches from {base_url}: {e}")
+            # 2. Fetch Hot & Load-More for each of the 3 target sports
+            sport_pages = {
+                "football": source.get("max_pages", 4),
+                "basketball": 3,
+                "badminton": 2,
+            }
 
-            # 3. Fetch Load-More Pages for upcoming fixtures
-            max_pages = source.get("max_pages", 3)
-            for p in range(1, max_pages + 1):
+            for sp, pages_count in sport_pages.items():
+                # Hot filter
                 try:
-                    lm_path = source.get("load_more_path", "/sport/football/load-more/home/page/{page}/per/50").format(page=p)
-                    r = self.session.get(base_url + lm_path, headers=ajax_headers, timeout=10)
-                    r.encoding = "utf-8"
+                    hot_url = f"{base_url}/sport/{sp}/filter/hot"
+                    r = self.session.get(hot_url, headers=ajax_headers, timeout=8)
                     if r.status_code == 200:
+                        r.encoding = "utf-8"
+                        data = r.json()
+                        for h in data.get("data", {}).get("htmls", []):
+                            soup = BeautifulSoup(h, "html.parser")
+                            it = soup.select_one(".main-grid-match")
+                            if it:
+                                fid = it.get("data-fid") or it.get("id")
+                                if fid and fid not in seen_fids:
+                                    seen_fids.add(fid)
+                                    raw_items.append((it, base_url, sp))
+                except Exception as e:
+                    logger.debug(f"Hot filter skipped for {sp} on {base_url}: {e}")
+
+                # Load-more pages
+                for p in range(1, pages_count + 1):
+                    try:
+                        lm_url = f"{base_url}/sport/{sp}/load-more/home/page/{p}/per/50"
+                        r = self.session.get(lm_url, headers=ajax_headers, timeout=8)
+                        if r.status_code != 200:
+                            break
+                        r.encoding = "utf-8"
                         res = r.json()
                         html = res.get("data", {}).get("html", "")
+                        if not html:
+                            break
                         soup = BeautifulSoup(f"<div>{html}</div>", "html.parser")
                         for it in soup.select(".main-grid-match"):
                             fid = it.get("data-fid") or it.get("id")
                             if fid and fid not in seen_fids:
                                 seen_fids.add(fid)
-                                raw_items.append((it, base_url))
-                except Exception as e:
-                    logger.warning(f"Error loading page {p} from {base_url}: {e}")
-                    break
+                                raw_items.append((it, base_url, sp))
+                    except Exception as e:
+                        logger.debug(f"Load-more skipped for {sp} p={p} on {base_url}: {e}")
+                        break
 
             if raw_items:
                 break  # Stop if primary source yielded matches
 
         # Parse collected items
         parsed_matches = []
-        for item, base_url in raw_items:
-            parsed = self._parse_match_element(item, base_url)
+        for item, base_url, sp_hint in raw_items:
+            parsed = self._parse_match_element(item, base_url, sport_hint=sp_hint)
             if parsed:
                 parsed_matches.append(parsed)
 
         return parsed_matches
 
-    def _parse_match_element(self, item, base_url: str) -> Optional[Dict]:
+    def _parse_match_element(self, item, base_url: str, sport_hint: str = "football") -> Optional[Dict]:
         """
         Parses a single HTML match card element into structured data.
         """
         try:
             fid = item.get("data-fid") or item.get("id") or ""
             classes = item.get("class", [])
+            sport = (item.get("data-sport") or sport_hint or "football").lower()
+            if sport not in ("football", "badminton", "basketball"):
+                return None
 
             # Teams
             home_el = item.select_one(".gmd-home_team p")
@@ -536,9 +579,9 @@ class MatchScraper:
             away_team_id = translate_to_indonesian(away_name)
 
             # Whitelist match check
-            category, comp_name = self.filter_competition(league_name, home_team_id, away_team_id)
+            category, comp_name = self.filter_competition(league_name, home_team_id, away_team_id, sport=sport)
             if not category:
-                category, comp_name = self.filter_competition(league_name, home_name, away_name)
+                category, comp_name = self.filter_competition(league_name, home_name, away_name, sport=sport)
             if not category:
                 return None  # Excluded by whitelist
 
@@ -546,6 +589,7 @@ class MatchScraper:
 
             return {
                 "match_id": fid or f"{home_team_id}_vs_{away_team_id}".replace(" ", "_"),
+                "sport": sport,
                 "home_team": home_team_id,
                 "away_team": away_team_id,
                 "home_logo": home_logo,

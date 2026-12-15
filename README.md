@@ -1,66 +1,44 @@
-# Playlist Otomatis Super Lengkap — Olahraga Dunia & TV 24/7 (100% Gratis)
+# Playlist Live Event Otomatis — Sepak Bola, Badminton & Bola Basket
 
-Sistem otomatisasi playlist IPTV profesional (`M3U / M3U8`) yang berjalan otomatis **24/7 setiap 15 menit** di GitHub Actions maupun server lokal, menggabungkan pertandingan olahraga **LIVE**, jadwal resmi WIB, dan saluran **TV Nasional Indonesia & TV Olahraga Dunia** yang sudah terverifikasi aktif.
+Sistem otomatisasi playlist IPTV (`M3U / M3U8`) yang khusus menyajikan pertandingan olahraga **LIVE** dan **UPCOMING (Jadwal Mendatang WIB)** untuk 3 cabang olahraga utama: **Sepak Bola**, **Badminton**, dan **Bola Basket**. Berjalan otomatis setiap **15 menit** di GitHub Actions.
 
 ---
 
-## 1. Daftar File Playlist yang Dihasilkan Otomatis
+## 1. Daftar File Playlist
 
-Gunakan tautan **GitHub Raw URL** sesuai kebutuhan Anda di **TiviMate, OTT Navigator, Televizo, IPTV Smarters, Kodi, atau VLC**:
-
-| File Playlist | Fungsi | URL GitHub Raw |
+| File Playlist | Kegunaan | URL GitHub Raw |
 | :--- | :--- | :--- |
-| **`xoilac.m3u`** | **Master All-in-One (Rekomendasi Utama)**: Gabungan Timnas Indonesia, Sepak Bola Live, Badminton Live, Basket & Voli Live, Motorsport, Jadwal WIB, TV Nasional ID & TV Olahraga 24/7 + `custom_channels.m3u` | `https://raw.githubusercontent.com/tvstreamindonesia/AutoUpdate/main/xoilac.m3u` |
-| **`live_only.m3u`** | **Khusus Siaran SEDANG LIVE Sekarang**: Hanya pertandingan yang sedang tayang saat ini | `https://raw.githubusercontent.com/tvstreamindonesia/AutoUpdate/main/live_only.m3u` |
-| **`livesports.m3u`** | **LiveSports808 Multi-Sport**: Sepak Bola, Badminton, Basket, Voli, Tenis & Motorsport lengkap dengan token `HTTP-Referer` & `User-Agent` | `https://raw.githubusercontent.com/tvstreamindonesia/AutoUpdate/main/livesports.m3u` |
-| **`sports_tv.m3u`** | **TV Nasional & TV Olahraga 24/7**: Saluran TV Indonesia dan Sports TV dunia yang lolos verifikasi stream `.m3u8` | `https://raw.githubusercontent.com/tvstreamindonesia/AutoUpdate/main/sports_tv.m3u` |
+| **`xoilac.m3u`** *(Utama)* | **Live Event (Live & Upcoming)**: Gabungan lengkap Sepak Bola, Badminton, dan Bola Basket (Live sekarang + Jadwal WIB hari ini & besok) | `https://raw.githubusercontent.com/tvstreamindonesia/AutoUpdate/main/xoilac.m3u` |
+| **`live_only.m3u`** | **Khusus Sedang LIVE Sekarang**: Hanya pertandingan Sepak Bola, Badminton & Basket yang sedang berlangsung saat ini | `https://raw.githubusercontent.com/tvstreamindonesia/AutoUpdate/main/live_only.m3u` |
+| **`livesports.m3u`** | **LiveSports808 (Live & Upcoming)**: Siaran Sepak Bola, Badminton & Basket dari LiveSports808 lengkap dengan token `HTTP-Referer` & `User-Agent` | `https://raw.githubusercontent.com/tvstreamindonesia/AutoUpdate/main/livesports.m3u` |
 
 ---
 
-## 2. Kategori Grup Rapi di Smart TV Player
+## 2. Kategori Grup di Smart TV Player
 
-Di dalam playlist master (`xoilac.m3u`), siaran otomatis dikelompokkan berdasarkan prioritas:
-1. **`⭐ TIMNAS INDONESIA`** — Prioritas teratas (Senior, U-23, U-20, U-17, Timnas Putri)
-2. **`⚽ LIVE SEPAK BOLA`** — Gabungan siaran langsung dari jaringan Xoilac/Vebo & LiveSports808
-3. **`🏸 BADMINTON LIVE`** — BWF World Tour, Masters, Thomas/Uber/Sudirman Cup
-4. **`🏀 BASKET & VOLI LIVE`** — NBA, EuroLeague, NCAA, Korean V-League, Proliga, VNL
-5. **`🏎️ MOTORSPORT & LAINNYA`** — MotoGP, Formula 1, Tenis ATP/WTA, UFC/Tinju
-6. **`📅 JADWAL SEPAK BOLA`** — Jadwal pertandingan hari ini & besok (WIB) lengkap dengan logo liga
-7. **`📺 TV NASIONAL INDONESIA`** — Saluran TV Indonesia aktif 24/7 (terverifikasi HTTP 200 `#EXTM3U`)
-8. **`🏆 TV OLAHRAGA DUNIA`** — Saluran TV Olahraga Internasional aktif 24/7 (terverifikasi HTTP 200 `#EXTM3U`)
+1. **`⭐ TIMNAS INDONESIA`** — Prioritas tertinggi (Sepak Bola & Basket)
+2. **`⚽ LIVE SEPAK BOLA`** — Pertandingan sepak bola yang sedang berlangsung
+3. **`🏸 LIVE BADMINTON`** — Pertandingan bulu tangkis (BWF, Masters, Open, Cup) yang sedang live
+4. **`🏀 LIVE BASKET`** — Pertandingan bola basket (NBA, EuroLeague, FIBA, IBL, KBL, CBA, NCAA) yang sedang live
+5. **`📅 JADWAL SEPAK BOLA`** — Jadwal sepak bola mendatang (WIB)
+6. **`📅 JADWAL BADMINTON`** — Jadwal badminton mendatang (WIB)
+7. **`📅 JADWAL BASKET`** — Jadwal bola basket mendatang (WIB)
 
 ---
 
-## 3. Cakupan Kompetisi Sepak Bola (Whitelist Ketat)
+## 3. Cakupan Kompetisi
 
-Filter regex dilengkapi aturan eksklusi ketat agar liga asing/U-21 tidak salah masuk ke liga utama:
-- **Top European Leagues & Cups**: Premier League (Inggris), FA Cup, Carabao Cup, La Liga, Copa del Rey, Serie A Italia, Coppa Italia, Bundesliga, DFB-Pokal, Ligue 1, Coupe de France, Eredivisie, Primeira Liga Portugal
-- **Kompetisi Eropa**: UEFA Champions League, UEFA Europa League, UEFA Conference League, UEFA Super Cup, UEFA Nations League
-- **Liga Indonesia & ASEAN**: BRI Liga 1 / Super League Indonesia, Pegadaian Liga 2, Piala Presiden, Piala Indonesia, Piala AFF (ASEAN Championship), ASEAN Club Championship (Shopee Cup), SEA Games
-- **Liga Top Dunia**: Major League Soccer (MLS), Saudi Pro League, Copa Libertadores
-- **Kompetisi Asia**: AFC Champions League Elite, ACL Two, AFC Challenge League, AFC Asian Cup & Kualifikasi, AFC U23 Asian Cup
-- **Turnamen Bergengsi**: FIFA World Cup & Kualifikasi, Piala Dunia U-17 & U-20, EURO, Copa América, AFCON, Gold Cup, FIFA Club World Cup, Olimpiade
+- **Sepak Bola**: Premier League, FA Cup, Carabao Cup, La Liga, Copa del Rey, Serie A Italia, Coppa Italia, Bundesliga, DFB-Pokal, Ligue 1, Coupe de France, Eredivisie, Primeira Liga Portugal, UCL, UEL, UECL, UEFA Super Cup, UEFA Nations League, BRI Liga 1, Liga 2 Indonesia, Piala Presiden, Piala Indonesia, Piala AFF, Shopee Cup, SEA Games, MLS, Saudi Pro League, Copa Libertadores, AFC Champions League Elite/Two/ACGL, Asian Cup, FIFA World Cup, Piala Dunia U-17 & U-20, EURO, Copa América, AFCON, CONCACAF Gold Cup, Club World Cup, Intercontinental Cup, Olimpiade.
+- **Badminton**: BWF World Tour (Super 1000/750/500/300), Indonesia Open/Masters, All England, Thomas/Uber/Sudirman Cup, Kejuaraan Dunia, Olimpiade.
+- **Bola Basket**: NBA, NBA Cup & Playoffs, IBL Indonesia, EuroLeague, EuroCup, FIBA World/Asia/Europe Cup, ABL, EASL, KBL, CBA, B.League Japan, PBA, NCAA, NBL, Liga ACB.
 
 ---
 
-## 4. Fitur Teknis Unggulan
-
-- **Pembaruan Paralel Super Cepat**: Resolusi stream Xoilac (`ThreadPoolExecutor`), ekstraksi Chrome DevTools/Puppeteer paralel (`scraper_livesport.js`), dan verifikasi 24/7 TV (`tv_channels.py`).
-- **Normalisasi Bahasa Indonesia**: Nama negara, tahapan turnamen (*Babak 32 Besar*, *Semifinal*, *Final*), dan status live (*Babak 1*, *Turun Minum*, *Babak 2*, *Babak Tambahan*, *Adu Penalti*) otomatis diterjemahkan ke Bahasa Indonesia.
-- **Perlindungan Token & Anti-403**: Menyertakan `#EXTVLCOPT:http-referrer` dan `#EXTVLCOPT:http-user-agent`, serta membuang otomatis token kedaluwarsa (>2 jam).
-- **Dashboard Web Server Lokal (`server.py`)**: Akses `http://IP-KOMPUTER:8080/` untuk melihat status jumlah channel serta menyalin link ke Smart TV di jaringan Wi-Fi lokal.
-
----
-
-## 5. Menjalankan di Komputer Lokal
+## 4. Menjalankan Secara Lokal
 
 ```bash
 pip install -r requirements.txt
 npm install
 node scraper_livesport.js
 python main.py --serve
-```
-Atau jalankan mode auto-refresh setiap 5 menit:
-```bash
-python main.py --watch --serve --interval 300 --port 8080
 ```

@@ -27,6 +27,7 @@ const DEFAULT_PLAYER_HOST = 'https://ppdd20.playaindg12.xyz';
 const DEFAULT_REFERER_SITE = 'https://www.tigoals245.com/';
 const DEFAULT_USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36';
 const DEFAULT_LOGO = 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=100067608762978';
+const DEFAULT_STANDBY_STREAM = 'https://live3979.zundrixmediapipeline.com/live/channel1.m3u8';
 
 const OUTPUT_FILE = path.join(__dirname, 'livesports.m3u');
 const DATA_JSON_FILE = path.join(__dirname, 'livesports_data.json');
@@ -101,40 +102,48 @@ function translateToIndonesian(text) {
     return res;
 }
 
+function formatWibTime(epochMs) {
+    if (!epochMs || Number.isNaN(epochMs)) return '';
+    try {
+        const wib = new Date(epochMs + 7 * 3600 * 1000);
+        const dd = String(wib.getUTCDate()).padStart(2, '0');
+        const mm = String(wib.getUTCMonth() + 1).padStart(2, '0');
+        const hh = String(wib.getUTCHours()).padStart(2, '0');
+        const min = String(wib.getUTCMinutes()).padStart(2, '0');
+        return `${dd}/${mm} ${hh}:${min} WIB`;
+    } catch (e) {
+        return '';
+    }
+}
+
 function classifySport(matchType, leagueName, titleText) {
     const combined = `${leagueName || ''} ${titleText || ''}`.toLowerCase();
 
-    if (combined.includes('indonesia') && !combined.includes('indonesia masters') && !combined.includes('indonesia open')) {
-        if (matchType === 1) {
-            return { sport: 'Timnas Indonesia', groupTitle: '⭐ TIMNAS INDONESIA', category: 'football' };
-        }
-    }
-
+    // Only allow Football (1), Basketball (2), and Badminton (under 99/others)
     if (matchType === 1) {
-        return { sport: 'Sepak Bola', groupTitle: '⚽ LIVE SEPAK BOLA', category: 'football' };
+        if (combined.includes('indonesia') && !combined.includes('indonesia open')) {
+            return { sport: 'Timnas Indonesia', groupTitle: '⭐ TIMNAS INDONESIA', upcomingGroup: '⭐ TIMNAS INDONESIA', category: 'football' };
+        }
+        return { sport: 'Sepak Bola', groupTitle: '⚽ LIVE SEPAK BOLA', upcomingGroup: '📅 JADWAL SEPAK BOLA', category: 'football' };
     }
+
     if (matchType === 2) {
-        return { sport: 'Bola Basket', groupTitle: '🏀 BASKET & VOLI LIVE', category: 'basketball' };
+        if (combined.includes('indonesia')) {
+            return { sport: 'Timnas Basket Indonesia', groupTitle: '⭐ TIMNAS INDONESIA', upcomingGroup: '⭐ TIMNAS INDONESIA', category: 'basketball' };
+        }
+        return { sport: 'Bola Basket', groupTitle: '🏀 LIVE BASKET', upcomingGroup: '📅 JADWAL BASKET', category: 'basketball' };
     }
 
-    // matchType === 99 / others -> fine-grained sport classification
-    if (/(badminton|bwf|bulu\s*tangkis|thomas|uber|sudirman|all\s*england|kumamoto\s*masters|indonesia\s*masters|indonesia\s*open|court\s*\d)/.test(combined)) {
-        return { sport: 'Badminton', groupTitle: '🏸 BADMINTON LIVE', category: 'others' };
-    }
-    if (/(volleyball|volley|v-league|vnl|proliga|voli)/.test(combined)) {
-        return { sport: 'Bola Voli', groupTitle: '🏀 BASKET & VOLI LIVE', category: 'others' };
-    }
-    if (/(motogp|formula\s*1|\bf1\b|grand\s*prix|nascar|superbike|wsbk|racing)/.test(combined)) {
-        return { sport: 'Motorsport', groupTitle: '🏎️ MOTORSPORT & LAINNYA', category: 'others' };
-    }
-    if (/(tennis|\batp\b|\bwta\b|wimbledon|roland\s*garros|us\s*open|australian\s*open|davis\s*cup)/.test(combined)) {
-        return { sport: 'Tenis', groupTitle: '🏎️ MOTORSPORT & LAINNYA', category: 'others' };
-    }
-    if (/(\bufc\b|\bmma\b|boxing|tinju|\bwwe\b|one\s*championship)/.test(combined)) {
-        return { sport: 'UFC & Tinju', groupTitle: '🏎️ MOTORSPORT & LAINNYA', category: 'others' };
+    // matchType === 99 / others -> ONLY accept Badminton / Bulu Tangkis
+    if (/(badminton|bwf|bulu\s*tangkis|thomas\s*cup|uber\s*cup|sudirman\s*cup|all\s*england|kumamoto\s*masters|indonesia\s*masters|indonesia\s*open|japan\s*open|korea\s*open|malaysia\s*open|denmark\s*open|french\s*open|singapore\s*open|thailand\s*open|swiss\s*open|china\s*open|world\s*tour\s*finals|court\s*\d)/.test(combined)) {
+        if (/(volleyball|volley|v-league|vnl|proliga|tennis|atp|wta|padel|squash)/.test(combined)) {
+            return null;
+        }
+        return { sport: 'Badminton', groupTitle: '🏸 LIVE BADMINTON', upcomingGroup: '📅 JADWAL BADMINTON', category: 'others' };
     }
 
-    return { sport: 'Olahraga Lainnya', groupTitle: '🏎️ MOTORSPORT & LAINNYA', category: 'others' };
+    // Skip non-target sports (volleyball, tennis, motorsport, UFC, etc.)
+    return null;
 }
 
 function getLiveStageLabel(matchType, state) {
@@ -220,7 +229,10 @@ async function fetchMatchesFromApi() {
         if (!rawTitle) rawTitle = rawLeague || `Match ${matchId}`;
 
         const fullTitle = rawLeague ? `[${rawLeague}] ${rawTitle}` : rawTitle;
-        const { sport, groupTitle, category } = classifySport(matchType, rawLeague, rawTitle);
+        const classified = classifySport(matchType, rawLeague, rawTitle);
+        if (!classified) continue; // Ignore sports outside Football, Badminton, Basketball
+
+        const { sport, groupTitle, upcomingGroup, category } = classified;
         const stageLabel = getLiveStageLabel(matchType, state);
         const score = (m.homeScore !== undefined && m.awayScore !== undefined)
             ? `${m.homeScore}-${m.awayScore}`
@@ -229,6 +241,14 @@ async function fetchMatchesFromApi() {
         const logo = m.leagueLogo || m.homeLogoUrl || DEFAULT_LOGO;
         const safeLogo = logo.startsWith('http://') ? logo : (logo || DEFAULT_LOGO);
         const slug = m.teamLink ? `/${category}/${matchId}-${m.teamLink}.html` : `/${category}/${matchId}.html`;
+        const kickoffMs = Number(m.matchTime_t || 0);
+        const kickoffDisplay = formatWibTime(kickoffMs);
+
+        // Skip upcoming matches beyond 48 hours or in the past (>2h ago)
+        const nowMs = Date.now();
+        if (!isLive && kickoffMs > 0 && (kickoffMs < nowMs - 2 * 3600 * 1000 || kickoffMs > nowMs + 48 * 3600 * 1000)) {
+            continue;
+        }
 
         const item = {
             matchId,
@@ -240,12 +260,14 @@ async function fetchMatchesFromApi() {
             fullTitle,
             sport,
             groupTitle,
+            upcomingGroup,
             category,
             matchType,
             state,
             stageLabel,
             score,
-            kickoffMs: Number(m.matchTime_t || 0),
+            kickoffMs,
+            kickoffDisplay,
             hasChannel,
             logo: safeLogo
         };
@@ -256,6 +278,8 @@ async function fetchMatchesFromApi() {
             upcomingMatches.push(item);
         }
     }
+
+    upcomingMatches.sort((a, b) => (a.kickoffMs || 0) - (b.kickoffMs || 0));
 
     // Prioritize matches that already have confirmed active channels first
     liveMatches.sort((a, b) => Number(b.hasChannel) - Number(a.hasChannel));
@@ -339,19 +363,21 @@ async function scrapeLiveMatchesFromDomFallback(browser) {
         const t = translateToIndonesian(r.tournament);
         const mt = translateToIndonesian(r.matchTitle);
         const fullTitle = t ? `[${t}] ${mt}` : mt;
-        const { sport, groupTitle, category } = classifySport(r.matchType, t, mt);
+        const classified = classifySport(r.matchType, t, mt);
+        if (!classified) return null;
         return {
             ...r,
             tournament: t,
             matchTitle: mt,
             fullTitle,
-            sport,
-            groupTitle,
-            category,
+            sport: classified.sport,
+            groupTitle: classified.groupTitle,
+            upcomingGroup: classified.upcomingGroup,
+            category: classified.category,
             stageLabel: 'LIVE',
             score: ''
         };
-    });
+    }).filter(Boolean);
 }
 
 async function tryExtractFromPlayerUrl(browser, match, pbParam) {
@@ -519,13 +545,12 @@ async function main() {
         return;
     }
 
-    // Sort by sport priority: Timnas Indonesia -> Football -> Badminton -> Basket/Voli -> Others
+    // Sort by sport priority: Timnas Indonesia -> Football -> Badminton -> Basket
     const groupOrder = {
         '⭐ TIMNAS INDONESIA': 0,
         '⚽ LIVE SEPAK BOLA': 1,
-        '🏸 BADMINTON LIVE': 2,
-        '🏀 BASKET & VOLI LIVE': 3,
-        '🏎️ MOTORSPORT & LAINNYA': 4
+        '🏸 LIVE BADMINTON': 2,
+        '🏀 LIVE BASKET': 3
     };
     capturedMatches.sort((a, b) => (groupOrder[a.groupTitle] ?? 9) - (groupOrder[b.groupTitle] ?? 9));
 
@@ -546,12 +571,31 @@ async function main() {
         );
     }
 
+    // Add Upcoming Matches (Sepak Bola, Badminton, Basket)
+    for (const u of upcomingMatches) {
+        const cleanTitle = u.fullTitle.replace(/\n+/g, ' ').replace(/\s+/g, ' ').trim();
+        const timePart = u.kickoffDisplay ? `[${u.kickoffDisplay}] ` : '';
+        const displayName = `${timePart}${cleanTitle}`;
+        const id = `ls808_up_${u.matchId}`;
+        const grp = u.upcomingGroup || '📅 JADWAL SEPAK BOLA';
+        const b64 = Buffer.from(`matchId=${u.matchId}&mtText=${u.category}&siteKey=8tigoals&skptNum=3rd`).toString('base64');
+        const upcomingRef = `${DEFAULT_PLAYER_HOST}/live.html?_pa=${encodeURIComponent(b64)}&_pb=4`;
+
+        playlistEntries.push(
+            `#EXTINF:-1 tvg-id="${id}" tvg-name="${cleanTitle}" tvg-logo="${u.logo}" logo="${u.logo}" group-title="${grp}" tvg-country="ID" tvg-language="Indonesian" catchup="false",${displayName}`,
+            `#EXTVLCOPT:http-referrer=${upcomingRef}`,
+            `#EXTVLCOPT:http-user-agent=${DEFAULT_USER_AGENT}`,
+            DEFAULT_STANDBY_STREAM,
+            ''
+        );
+    }
+
     const fullContentLines = [
         '#EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"',
         '',
         '########################################################',
-        '## LIVESPORTS808 MULTI-SPORT LIVE PLAYLIST',
-        '## Sepak Bola | Badminton | Basket | Voli | Motorsport',
+        '## LIVESPORTS808 LIVE & UPCOMING PLAYLIST',
+        '## Sepak Bola | Badminton | Bola Basket',
         '########################################################',
         ''
     ];
@@ -563,7 +607,7 @@ async function main() {
             `#EXTINF:-1 tvg-id="livesport_standby" tvg-name="Live Sports 808 Info" tvg-logo="${DEFAULT_LOGO}" group-title="⚽ LIVE SEPAK BOLA",Live Sports 808 Standby (Belum Ada Siaran Aktif Saat Ini)`,
             `#EXTVLCOPT:http-referrer=${DEFAULT_PLAYER_HOST}/live.html`,
             `#EXTVLCOPT:http-user-agent=${DEFAULT_USER_AGENT}`,
-            'https://live2.jorvakstreamcache.com/live/channel16.m3u8',
+            DEFAULT_STANDBY_STREAM,
             ''
         );
     }
@@ -576,11 +620,11 @@ async function main() {
         live_count: capturedMatches.length,
         upcoming_count: upcomingMatches.length,
         live_matches: capturedMatches,
-        upcoming_matches: upcomingMatches.slice(0, 40)
+        upcoming_matches: upcomingMatches
     };
     fs.writeFileSync(DATA_JSON_FILE, JSON.stringify(exportPayload, null, 2), 'utf-8');
 
-    console.log(`\n[SUKSES] Menyimpan ${capturedMatches.length} siaran LIVE aktif ke ${OUTPUT_FILE} & ${DATA_JSON_FILE}`);
+    console.log(`\n[SUKSES] Menyimpan ${capturedMatches.length} LIVE & ${upcomingMatches.length} UPCOMING ke ${OUTPUT_FILE} & ${DATA_JSON_FILE}`);
     console.log('============================================================');
 }
 

@@ -1,7 +1,7 @@
 """
-Lightweight Local HTTP Server for Multi-Playlist IPTV System.
-Serves xoilac.m3u, live_only.m3u, livesports.m3u, sports_tv.m3u, /api/status,
-and a modern status web dashboard over LAN with proper CORS and MIME headers.
+Lightweight Local HTTP Server for Live Event IPTV Playlists
+(Sepak Bola, Badminton, Bola Basket — Live & Upcoming).
+Serves xoilac.m3u, live_only.m3u, livesports.m3u, /api/status, and web dashboard.
 """
 
 import os
@@ -45,7 +45,6 @@ def create_handler(playlist_path: str):
         "/playlist.m3u": os.path.basename(playlist_path),
         "/live_only.m3u": "live_only.m3u",
         "/livesports.m3u": "livesports.m3u",
-        "/sports_tv.m3u": "sports_tv.m3u",
     }
 
     class PlaylistHTTPHandler(BaseHTTPRequestHandler):
@@ -77,7 +76,7 @@ def create_handler(playlist_path: str):
             elif clean_path == "/api/status":
                 status_payload = {
                     name: _count_playlist_stats(os.path.join(base_dir, name))
-                    for name in ["xoilac.m3u", "live_only.m3u", "livesports.m3u", "sports_tv.m3u"]
+                    for name in ["xoilac.m3u", "live_only.m3u", "livesports.m3u"]
                 }
                 body = json.dumps(status_payload, ensure_ascii=False, indent=2).encode("utf-8")
                 self.send_response(200)
@@ -104,15 +103,14 @@ def create_handler(playlist_path: str):
                 port = self.server.server_port
                 cards_html = ""
                 items = [
-                    ("xoilac.m3u", "Master All-in-One (Super Lengkap)", "Gabungan semua bola live, jadwal WIB, multi-sport LiveSports808, TV Nasional ID & TV Olahraga 24/7"),
-                    ("live_only.m3u", "Khusus Siaran LIVE Sekarang", "Hanya pertandingan olahraga yang sedang tayang live detik ini"),
-                    ("livesports.m3u", "LiveSports808 Multi-Sport", "Sepak Bola, Badminton, Basket, Voli & Motorsport lengkap dengan Referer & UA"),
-                    ("sports_tv.m3u", "TV Nasional & Olahraga 24/7", "Saluran TV Indonesia dan Sports TV dunia terverifikasi online"),
+                    ("xoilac.m3u", "Playlist Live Event Utama (Live & Upcoming)", "Semua pertandingan Live & Mendatang untuk Sepak Bola, Badminton, dan Bola Basket"),
+                    ("live_only.m3u", "Khusus Siaran LIVE Sekarang", "Hanya pertandingan Sepak Bola, Badminton, dan Basket yang sedang tayang live detik ini"),
+                    ("livesports.m3u", "LiveSports808 (Live & Upcoming)", "Sepak Bola, Badminton, dan Basket dari LiveSports808 lengkap dengan Referer & User-Agent"),
                 ]
                 for fname, title, desc in items:
                     st = _count_playlist_stats(os.path.join(base_dir, fname))
                     url = f"http://{host_ip}:{port}/{fname}"
-                    badge = f"{st['channels']} Channel • {st['size_kb']} KB" if st["exists"] else "Belum tersedia"
+                    badge = f"{st['channels']} Event • {st['size_kb']} KB" if st["exists"] else "Belum tersedia"
                     cards_html += f"""
                     <div class="playlist-card">
                         <div class="pl-head">
@@ -129,7 +127,7 @@ def create_handler(playlist_path: str):
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Playlist Otomatis Super Lengkap Dashboard</title>
+    <title>Playlist Live Event — Sepak Bola, Badminton & Basket</title>
     <style>
         body {{ font-family: system-ui, -apple-system, sans-serif; background: #0b1120; color: #f8fafc; margin: 0; padding: 2rem; }}
         .wrap {{ max-width: 820px; margin: 0 auto; }}
@@ -146,8 +144,8 @@ def create_handler(playlist_path: str):
 </head>
 <body>
     <div class="wrap">
-        <h1>Playlist Otomatis Super Lengkap #1</h1>
-        <p class="sub">Server IPTV lokal aktif di {host_ip}:{port} • Kompatibel dengan TiviMate, OTT Navigator, Televizo & VLC</p>
+        <h1>Playlist Live Event Otomatis</h1>
+        <p class="sub">Sepak Bola • Badminton • Bola Basket (Live & Upcoming) | Host: {host_ip}:{port}</p>
         {cards_html}
     </div>
 </body>
