@@ -8,6 +8,7 @@ import re
 import json
 import datetime
 import logging
+from concurrent.futures import ThreadPoolExecutor, as_completed
 from typing import List, Dict, Optional, Tuple
 import requests
 from bs4 import BeautifulSoup
@@ -22,7 +23,8 @@ from config import (
     STREAM_CHECK_TIMEOUT,
     TIMEZONE_NAME,
     TIMEZONE_OFFSET_HOURS,
-    UPCOMING_DAYS_AHEAD
+    UPCOMING_DAYS_AHEAD,
+    RESOLVE_MAX_WORKERS
 )
 
 logger = logging.getLogger(__name__)
@@ -158,6 +160,34 @@ VIETNAMESE_TO_INDONESIAN_MAP = {
     "yemen": "Yaman",
     "palestine": "Palestina",
     "bắc mariana": "Kepulauan Mariana Utara",
+    "li-băng": "Lebanon",
+    "lebanon": "Lebanon",
+    "li băng": "Lebanon",
+    "libya": "Libya",
+    "bahrain": "Bahrain",
+    "oman": "Oman",
+    "qatar": "Qatar",
+    "iran": "Iran",
+    "uzbekistan": "Uzbekistan",
+    "tajikistan": "Tajikistan",
+    "senegal": "Senegal",
+    "nigeria": "Nigeria",
+    "argentina": "Argentina",
+    "uruguay": "Uruguay",
+    "paraguay": "Paraguay",
+    "peru": "Peru",
+    "venezuela": "Venezuela",
+    "bolivia": "Bolivia",
+    "honduras": "Honduras",
+    "panama": "Panama",
+    "canadian": "Kanada",
+    "canada": "Kanada",
+    "tunis": "Tunisia",
+    "tunisia": "Tunisia",
+    "mali": "Mali",
+    "ghana": "Ghana",
+    "angola": "Angola",
+    "zambia": "Zambia",
     # Tournament / Match words
     "vòng loại": "Kualifikasi",
     "giao hữu quốc tế": "Laga Persahabatan",
@@ -167,7 +197,14 @@ VIETNAMESE_TO_INDONESIAN_MAP = {
     "châu âu": "Eropa",
     "chung kết": "Final",
     "bán kết": "Semifinal",
-    "tứ kết": "Perempat Final"
+    "tứ kết": "Perempat Final",
+    "cúp fa anh": "FA Cup",
+    "cúp liên đoàn anh": "Carabao Cup",
+    "cúp nhà vua tây ban nha": "Copa del Rey",
+    "cúp quốc gia ý": "Coppa Italia",
+    "cúp quốc gia đức": "DFB-Pokal",
+    "cúp quốc gia pháp": "Coupe de France",
+    "siêu cúp": "Piala Super"
 }
 
 _SORTED_TRANSLATION_KEYS = sorted(VIETNAMESE_TO_INDONESIAN_MAP.keys(), key=lambda k: len(k), reverse=True)
@@ -242,9 +279,21 @@ class MatchScraper:
             return "Timnas Indonesia", comp
 
         # Check against Whitelist Competitions
+        combined_teams = f"{h_clean} {a_clean}"
+        is_youth_or_reserve_team = bool(
+            re.search(r"(?i)\b(u-?1[5-9]|u-?2[0-3]|ii|b\s*team|reserves?)\b", combined_teams)
+            or re.search(r"(?i)\s(ii|u\d+)$", h_clean)
+            or re.search(r"(?i)\s(ii|u\d+)$", a_clean)
+        )
+
         for rule in COMPETITION_WHITELIST:
             if re.search(rule["pattern"], league_clean):
                 if rule.get("exclude") and re.search(rule["exclude"], league_clean):
+                    continue
+                # Prevent club U21/U23/Reserve matches from leaking into senior leagues
+                comp_lower = rule["competition"].lower()
+                is_age_comp = any(tag in comp_lower for tag in ["u-17", "u-20", "u23", "u17", "u20", "olimpiade"])
+                if is_youth_or_reserve_team and not is_age_comp:
                     continue
                 return rule["category"], rule["competition"]
 
@@ -262,9 +311,12 @@ class MatchScraper:
             try:
                 r = self.session.get(url, timeout=6, allow_redirects=True)
                 if r.status_code == 200:
-                    # Extract active scheme + host
                     from urllib.parse import urlparse
                     parsed = urlparse(r.url)
+                    host_lower = (parsed.netloc + parsed.path).lower()
+                    if any(blk in host_lower for blk in ["blocked", "internetpositif", "trustpositif", "starlink.com"]):
+                        logger.debug(f"Candidate {url} ISP-blocked ({r.url}), skipping...")
+                        continue
                     active_base = f"{parsed.scheme}://{parsed.netloc}"
                     logger.info(f"[{source.get('name')}] Terhubung ke domain aktif: {active_base}")
                     return active_base
@@ -576,9 +628,35 @@ class MatchScraper:
             headers = {"User-Agent": DEFAULT_HEADERS["User-Agent"]}
             if emb_url:
                 headers["Referer"] = emb_url
-            r = self.session.get(stream_url, headers=headers, stream=True, timeout=STREAM_CHECK_TIMEOUT)
+            r = requests.get(stream_url, headers=headers, stream=True, timeout=STREAM_CHECK_TIMEOUT)
             status = r.status_code
             r.close()
             return status in [200, 206]
         except Exception:
             return False
+
+    def resolve_all_streams_parallel(self, matches: List[Dict], max_workers: int = RESOLVE_MAX_WORKERS) -> List[Dict]:
+        """
+        Resolves stream URLs for all matches concurrently using a ThreadPoolExecutor.
+        """
+        if not matches:
+            return matches
+
+        def _worker(idx_match):
+            idx, m = idx_match
+            streams = self.resolve_streams_for_match(m)
+            return idx, streams
+
+        results = {}
+        with ThreadPoolExecutor(max_workers=max(1, min(max_workers, len(matches)))) as executor:
+            futures = [executor.submit(_worker, (i, m)) for i, m in enumerate(matches)]
+            for future in as_completed(futures):
+                try:
+                    idx, streams = future.result()
+                    results[idx] = streams
+                except Exception as e:
+                    logger.debug(f"Parallel resolve error: {e}")
+
+        for i, m in enumerate(matches):
+            m["streams"] = results.get(i, [])
+        return matches

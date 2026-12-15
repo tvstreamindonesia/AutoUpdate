@@ -1,24 +1,40 @@
 /**
- * LiveSports808 M3U8 Stream Scraper
- * Uses Chrome DevTools Protocol (CDP) / Puppeteer to intercept dynamic HLS manifests
- * and extract valid Referer & User-Agent tokens for IPTV players (TiviMate, OTT Navigator, VLC).
+ * LiveSports808 Multi-Sport M3U8 Stream Scraper (Super Complete Edition)
+ * Uses LiveSports808 JSON APIs + Chrome DevTools Protocol / Puppeteer
+ * with request filtering & parallel tab workers to extract live HLS (.m3u8) streams
+ * complete with HTTP-Referer & HTTP-User-Agent headers (Zero 403).
  *
  * Supported Categories:
- * 1. Sepak Bola (Football) -> Group: LIVE EVENT
- * 2. Badminton / Bulu Tangkis (BWF Kumamoto Masters, etc.) -> Group: BADMINTON LIVE
+ * 1. Timnas Indonesia (Priority #1)
+ * 2. Sepak Bola (Football)
+ * 3. Badminton / Bulu Tangkis (BWF, Masters, Open)
+ * 4. Bola Basket (NBA, EuroLeague, NCAA, IBL)
+ * 5. Bola Voli (Korean V-League, Proliga, VNL)
+ * 6. Motorsport, Tenis, UFC/Tinju & Olahraga Lainnya
  */
 
 const fs = require('fs');
 const path = require('path');
 const puppeteer = require('puppeteer');
 
-const TARGET_HOME = 'https://idn298.livesports808.li';
+const PORTAL_URLS = [
+    'https://www.livesports808.li/',
+    'https://livesports808.li/'
+];
+const SCHEDULES_API = 'https://dapiab.aifvfjuf56juh.cfd/api/merge/schedules?d=idn.livesports808.li&lang=4';
+const CHANNELS_API = 'https://cfapi.aifvfjuf56juh.cfd/gated81744a55617520af659bb1060/api/merge/getMatchChannels?d=idn.livesports808.li';
+const DEFAULT_PLAYER_HOST = 'https://ppdd20.playaindg12.xyz';
+const DEFAULT_REFERER_SITE = 'https://www.tigoals245.com/';
 const DEFAULT_USER_AGENT = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36';
 const DEFAULT_LOGO = 'https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=100067608762978';
+
 const OUTPUT_FILE = path.join(__dirname, 'livesports.m3u');
+const DATA_JSON_FILE = path.join(__dirname, 'livesports_data.json');
+const MAX_CONCURRENT_TABS = 4;
+const CACHE_MAX_AGE_MS = 90 * 60 * 1000; // 90 minutes
 
 const TRANSLATION_MAP = {
-    // Badminton stages & terms
+    "men's/women's": 'Putra/Putri',
     'round of 32': 'Babak 32 Besar',
     'round of 16': 'Babak 16 Besar',
     'round of 8': 'Babak 8 Besar',
@@ -43,7 +59,6 @@ const TRANSLATION_MAP = {
     'court 3': 'Lapangan 3',
     'court 4': 'Lapangan 4',
     'court 5': 'Lapangan 5',
-    // Countries & Teams
     'chinese taipei': 'Taiwan',
     'philippines': 'Filipina',
     'singapore': 'Singapura',
@@ -60,19 +75,25 @@ const TRANSLATION_MAP = {
     'france': 'Prancis',
     'germany': 'Jerman',
     'spain': 'Spanyol',
+    'italy': 'Italia',
+    'netherlands': 'Belanda',
+    'portugal': 'Portugal',
+    'brazil': 'Brasil',
     'india': 'India',
-    // Tournaments
     'international friendly': 'Laga Persahabatan',
+    'friendly': 'Laga Persahabatan',
     'u-17 asian cup': 'Piala Asia U-17',
     'asian cup': 'Piala Asia',
-    'world cup': 'Piala Dunia'
+    'world cup': 'Piala Dunia',
+    'women': 'Putri'
 };
+
+const SORTED_TRANSLATION_ENTRIES = Object.entries(TRANSLATION_MAP).sort((a, b) => b[0].length - a[0].length);
 
 function translateToIndonesian(text) {
     if (!text) return text;
     let res = text;
-    const sorted = Object.entries(TRANSLATION_MAP).sort((a, b) => b[0].length - a[0].length);
-    for (const [k, v] of sorted) {
+    for (const [k, v] of SORTED_TRANSLATION_ENTRIES) {
         const escaped = k.replace(/[-/\\^$*+?.()|[\]{}]/g, '\\$&');
         const reg = new RegExp('\\b' + escaped + '\\b', 'gi');
         res = res.replace(reg, v);
@@ -80,128 +101,289 @@ function translateToIndonesian(text) {
     return res;
 }
 
-async function scrapeLiveMatchesFromHomepage(page) {
-    console.log(`[INFO] Mengakses halaman utama: ${TARGET_HOME}...`);
+function classifySport(matchType, leagueName, titleText) {
+    const combined = `${leagueName || ''} ${titleText || ''}`.toLowerCase();
 
+    if (combined.includes('indonesia') && !combined.includes('indonesia masters') && !combined.includes('indonesia open')) {
+        if (matchType === 1) {
+            return { sport: 'Timnas Indonesia', groupTitle: '⭐ TIMNAS INDONESIA', category: 'football' };
+        }
+    }
+
+    if (matchType === 1) {
+        return { sport: 'Sepak Bola', groupTitle: '⚽ LIVE SEPAK BOLA', category: 'football' };
+    }
+    if (matchType === 2) {
+        return { sport: 'Bola Basket', groupTitle: '🏀 BASKET & VOLI LIVE', category: 'basketball' };
+    }
+
+    // matchType === 99 / others -> fine-grained sport classification
+    if (/(badminton|bwf|bulu\s*tangkis|thomas|uber|sudirman|all\s*england|kumamoto\s*masters|indonesia\s*masters|indonesia\s*open|court\s*\d)/.test(combined)) {
+        return { sport: 'Badminton', groupTitle: '🏸 BADMINTON LIVE', category: 'others' };
+    }
+    if (/(volleyball|volley|v-league|vnl|proliga|voli)/.test(combined)) {
+        return { sport: 'Bola Voli', groupTitle: '🏀 BASKET & VOLI LIVE', category: 'others' };
+    }
+    if (/(motogp|formula\s*1|\bf1\b|grand\s*prix|nascar|superbike|wsbk|racing)/.test(combined)) {
+        return { sport: 'Motorsport', groupTitle: '🏎️ MOTORSPORT & LAINNYA', category: 'others' };
+    }
+    if (/(tennis|\batp\b|\bwta\b|wimbledon|roland\s*garros|us\s*open|australian\s*open|davis\s*cup)/.test(combined)) {
+        return { sport: 'Tenis', groupTitle: '🏎️ MOTORSPORT & LAINNYA', category: 'others' };
+    }
+    if (/(\bufc\b|\bmma\b|boxing|tinju|\bwwe\b|one\s*championship)/.test(combined)) {
+        return { sport: 'UFC & Tinju', groupTitle: '🏎️ MOTORSPORT & LAINNYA', category: 'others' };
+    }
+
+    return { sport: 'Olahraga Lainnya', groupTitle: '🏎️ MOTORSPORT & LAINNYA', category: 'others' };
+}
+
+function getLiveStageLabel(matchType, state) {
+    if (matchType === 1) {
+        switch (state) {
+            case 1: return 'Babak 1';
+            case 2: return 'Turun Minum';
+            case 3: return 'Babak 2';
+            case 4: return 'Babak Tambahan';
+            case 5: return 'Adu Penalti';
+            default: return 'LIVE';
+        }
+    }
+    if (matchType === 2) {
+        switch (state) {
+            case 1: return 'Kuarter 1';
+            case 2: return 'Kuarter 2';
+            case 3: return 'Kuarter 3';
+            case 4: return 'Kuarter 4';
+            case 50: return 'Turun Minum';
+            default: return 'LIVE';
+        }
+    }
+    return 'LIVE';
+}
+
+async function fetchJsonSafe(url) {
+    try {
+        const res = await fetch(url, {
+            headers: {
+                'User-Agent': DEFAULT_USER_AGENT,
+                'Referer': PORTAL_URLS[0],
+                'Accept': 'application/json'
+            },
+            signal: AbortSignal.timeout(12000)
+        });
+        if (!res.ok) return null;
+        return await res.json();
+    } catch (e) {
+        console.log(`[WARN] API fetch gagal (${url}): ${e.message}`);
+        return null;
+    }
+}
+
+async function fetchMatchesFromApi() {
+    console.log('[INFO] Mengambil jadwal & daftar channel aktif dari LiveSports808 API...');
+    const [schedulesData, channelsData] = await Promise.all([
+        fetchJsonSafe(`${SCHEDULES_API}&_t=${Date.now()}`),
+        fetchJsonSafe(CHANNELS_API)
+    ]);
+
+    if (!schedulesData || !Array.isArray(schedulesData.matchList)) {
+        return null;
+    }
+
+    const activeChannelMap = new Map();
+    if (Array.isArray(channelsData)) {
+        channelsData.forEach(c => {
+            if (c && c.matchId) activeChannelMap.set(String(c.matchId), c);
+        });
+    }
+
+    const liveMatches = [];
+    const upcomingMatches = [];
+
+    for (const m of schedulesData.matchList) {
+        const matchId = String(m.matchId || '');
+        if (!matchId) continue;
+
+        const state = Number(m.state || 0);
+        const matchType = Number(m.matchType || 1);
+        const hasChannel = Boolean(m.hasChannel) || activeChannelMap.has(matchId);
+
+        // Finished/postponed check: state < 0 means finished (-1) or postponed (-11..-14)
+        if (state < 0) continue;
+
+        const isLive = state > 0 || hasChannel;
+        const rawLeague = translateToIndonesian(m.leagueEn || '');
+        const home = translateToIndonesian(m.homeName || '');
+        const away = translateToIndonesian(m.awayName || '');
+
+        let rawTitle = away && away !== home ? `${home} vs ${away}` : home;
+        if (!rawTitle) rawTitle = rawLeague || `Match ${matchId}`;
+
+        const fullTitle = rawLeague ? `[${rawLeague}] ${rawTitle}` : rawTitle;
+        const { sport, groupTitle, category } = classifySport(matchType, rawLeague, rawTitle);
+        const stageLabel = getLiveStageLabel(matchType, state);
+        const score = (m.homeScore !== undefined && m.awayScore !== undefined)
+            ? `${m.homeScore}-${m.awayScore}`
+            : '';
+
+        const logo = m.leagueLogo || m.homeLogoUrl || DEFAULT_LOGO;
+        const safeLogo = logo.startsWith('http://') ? logo : (logo || DEFAULT_LOGO);
+        const slug = m.teamLink ? `/${category}/${matchId}-${m.teamLink}.html` : `/${category}/${matchId}.html`;
+
+        const item = {
+            matchId,
+            href: `${DEFAULT_REFERER_SITE.replace(/\/$/, '')}${slug}`,
+            tournament: rawLeague,
+            homeTeam: home,
+            awayTeam: away,
+            matchTitle: rawTitle,
+            fullTitle,
+            sport,
+            groupTitle,
+            category,
+            matchType,
+            state,
+            stageLabel,
+            score,
+            kickoffMs: Number(m.matchTime_t || 0),
+            hasChannel,
+            logo: safeLogo
+        };
+
+        if (isLive) {
+            liveMatches.push(item);
+        } else {
+            upcomingMatches.push(item);
+        }
+    }
+
+    // Prioritize matches that already have confirmed active channels first
+    liveMatches.sort((a, b) => Number(b.hasChannel) - Number(a.hasChannel));
+
+    console.log(`[INFO] API menemukan ${liveMatches.length} laga LIVE (${activeChannelMap.size} dengan channel terkonfirmasi) & ${upcomingMatches.length} jadwal mendatang.`);
+    return { liveMatches, upcomingMatches };
+}
+
+async function scrapeLiveMatchesFromDomFallback(browser) {
+    const page = await browser.newPage();
+    await page.setUserAgent(DEFAULT_USER_AGENT);
     await page.setViewport({ width: 1440, height: 900 });
 
-    await page.setExtraHTTPHeaders({
-        'Accept-Language': 'id-ID,id;q=0.9,en-US;q=0.8,en;q=0.7',
-        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8',
-        'Sec-Ch-Ua': '"Chromium";v="122", "Not(A:Brand";v="24", "Google Chrome";v="122"',
-        'Sec-Ch-Ua-Mobile': '?0',
-        'Sec-Ch-Ua-Platform': '"Windows"'
-    });
-
-    try {
-        await page.goto(TARGET_HOME, { waitUntil: 'domcontentloaded', timeout: 30000 });
-    } catch (e) {
-        console.log(`[WARN] Goto timeout / wait: ${e.message}`);
+    let loaded = false;
+    for (const portal of PORTAL_URLS) {
+        try {
+            console.log(`[FALLBACK] Mencoba akses portal DOM: ${portal}...`);
+            await page.goto(portal, { waitUntil: 'domcontentloaded', timeout: 25000 });
+            await page.waitForSelector('a.match-item, a[href*="/others/"], a[href*="/football/"], a[href*="/basketball/"]', { timeout: 10000 }).catch(() => {});
+            await new Promise(r => setTimeout(r, 2500));
+            loaded = true;
+            break;
+        } catch (e) {
+            console.log(`[WARN] Portal ${portal} gagal: ${e.message}`);
+        }
     }
 
-    // Tunggu elemen pertandingan dirender oleh Nuxt.js
-    try {
-        await page.waitForSelector('a.match-item, a[href*="/others/"], a[href*="/football/"]', { timeout: 12000 });
-    } catch (e) {
-        console.log(`[WARN] Selector timeout, menunggu 4 detik render dinamis...`);
-        await new Promise(r => setTimeout(r, 4000));
+    if (!loaded) {
+        await page.close().catch(() => {});
+        return [];
     }
 
-    await new Promise(r => setTimeout(r, 2000));
-
-    const matches = await page.evaluate((defaultLogo) => {
+    const raw = await page.evaluate((defaultLogo) => {
         const results = [];
         const seen = new Set();
-        const items = document.querySelectorAll('a.match-item, a[href*="/others/"], a[href*="/football/"]');
+        const items = document.querySelectorAll('a.match-item, a[href*="/others/"], a[href*="/football/"], a[href*="/basketball/"]');
 
         items.forEach(el => {
-            const text = (el.innerText || '').trim();
-            const href = el.getAttribute('href');
+            const href = el.getAttribute('href') || '';
             if (!href || seen.has(href)) return;
 
-            const isLive = text.toLowerCase().includes('live') || el.classList.contains('live');
-            if (!isLive) return; // Hanya ambil pertandingan yang benar-benar SEDANG LIVE
+            const text = (el.innerText || '').trim();
+            const isActiveBadge = Boolean(el.querySelector('.live.active, .ongoing'));
+            const isLiveText = /\blive\b|\blangsung\b/i.test(text);
+            if (!isActiveBadge && !isLiveText) return;
 
             seen.add(href);
 
-            const lines = text.split('\n').map(l => l.trim()).filter(Boolean);
-            let tournament = '';
+            const leagueEl = el.querySelector('.league-name');
+            const tournament = leagueEl ? leagueEl.innerText.trim() : '';
+            const homeEl = el.querySelector('.home-team .team-name, .team-home, .home');
+            const awayEl = el.querySelector('.away-team .team-name, .team-away, .away');
             let matchTitle = '';
-
-            if (lines.length >= 2) {
-                tournament = lines[0];
-                const cleanLines = lines.filter(l => !l.toLowerCase().includes('live') && l !== tournament);
-                matchTitle = cleanLines.join(' - ');
+            if (homeEl && awayEl) {
+                matchTitle = `${homeEl.innerText.trim()} vs ${awayEl.innerText.trim()}`;
             } else {
-                matchTitle = text.replace(/\n+/g, ' ');
+                const lines = text.split('\n').map(l => l.trim()).filter(Boolean).filter(l => l !== tournament);
+                matchTitle = lines.join(' - ') || tournament || 'Live Sports Match';
             }
 
-            matchTitle = matchTitle.replace(/\s+/g, ' ').trim();
-            if (!matchTitle) matchTitle = tournament || 'Live Sports Match';
-
-            const hrefLower = href.toLowerCase();
-            const textLower = text.toLowerCase();
-
-            let sport = 'Sepak Bola';
-            let groupTitle = 'LIVE EVENT';
-            let category = 'football';
-
-            if (hrefLower.includes('/others/') || textLower.includes('masters') || textLower.includes('badminton') || textLower.includes('court') || textLower.includes('bwf') || textLower.includes('bulu')) {
-                sport = 'Badminton';
-                groupTitle = 'BADMINTON LIVE';
-                category = 'others';
-            }
-
-            // Ekstrak ID numerik pertandingan jika ada di URL (contoh: /others/8994-round...)
             const idMatch = href.match(/\/(\d+)-/);
             const matchId = idMatch ? idMatch[1] : null;
+            if (!matchId) return;
 
-            // Ekstrak gambar logo jika ada
-            const imgEl = el.querySelector('img');
+            let matchType = 1;
+            if (href.includes('/basketball/')) matchType = 2;
+            else if (href.includes('/others/')) matchType = 99;
+
+            const imgEl = el.querySelector('img.league-logo, img.team-logo, img:not(.icon-live):not([alt="follow"])');
             const logo = imgEl ? (imgEl.src || defaultLogo) : defaultLogo;
 
-            let fullTitle = tournament ? `[${tournament}] ${matchTitle}` : matchTitle;
-            if ((textLower.includes('indonesia') || hrefLower.includes('indonesia')) && (textLower.includes('u-17') || textLower.includes('u17'))) {
-                if (!fullTitle.includes('Timnas Indonesia')) {
-                    fullTitle = `[Timnas Indonesia U-17] ${fullTitle}`;
-                }
-            }
-
-            results.push({
-                matchId,
-                href,
-                tournament,
-                matchTitle,
-                fullTitle,
-                sport,
-                groupTitle,
-                category,
-                logo
-            });
+            results.push({ matchId, href, tournament, matchTitle, matchType, logo });
         });
 
         return results;
     }, DEFAULT_LOGO);
 
-    return matches;
+    await page.close().catch(() => {});
+
+    return raw.map(r => {
+        const t = translateToIndonesian(r.tournament);
+        const mt = translateToIndonesian(r.matchTitle);
+        const fullTitle = t ? `[${t}] ${mt}` : mt;
+        const { sport, groupTitle, category } = classifySport(r.matchType, t, mt);
+        return {
+            ...r,
+            tournament: t,
+            matchTitle: mt,
+            fullTitle,
+            sport,
+            groupTitle,
+            category,
+            stageLabel: 'LIVE',
+            score: ''
+        };
+    });
 }
 
-async function extractStreamForMatch(browser, match) {
+async function tryExtractFromPlayerUrl(browser, match, pbParam) {
     const page = await browser.newPage();
     await page.setUserAgent(DEFAULT_USER_AGENT);
     await page.setViewport({ width: 1280, height: 720 });
 
-    let iframeUrl = '';
-    if (match.matchId) {
-        const b64 = Buffer.from(`matchId=${match.matchId}&mtText=${match.category}&siteKey=8tigoals&skptNum=3rd`).toString('base64');
-        iframeUrl = `https://ppdd20.playaindg12.xyz/live.html?_pa=${encodeURIComponent(b64)}&_pb=4`;
-    }
+    // Block heavy non-essential tracker/ad domains for maximum speed
+    await page.setRequestInterception(true);
+    page.on('request', req => {
+        const u = req.url();
+        const type = req.resourceType();
+        if (
+            type === 'font' ||
+            u.includes('google-analytics') ||
+            u.includes('googletagmanager') ||
+            u.includes('mc.yandex') ||
+            u.includes('hm.baidu') ||
+            u.includes('ads.') ||
+            u.includes('membodiamillitics')
+        ) {
+            req.abort().catch(() => {});
+            return;
+        }
+        req.continue().catch(() => {});
+    });
 
-    const targetUrl = iframeUrl || (match.href.startsWith('http') ? match.href : `https://idn298.livesports808.li${match.href}`);
-    console.log(`   [PLAYER] Target URL: ${targetUrl}`);
+    const b64 = Buffer.from(`matchId=${match.matchId}&mtText=${match.category}&siteKey=8tigoals&skptNum=3rd`).toString('base64');
+    const iframeUrl = `${DEFAULT_PLAYER_HOST}/live.html?_pa=${encodeURIComponent(b64)}&_pb=${pbParam}`;
 
     await page.setExtraHTTPHeaders({
-        'Referer': match.href.startsWith('http') ? match.href : 'https://www.tigoals245.com/'
+        'Referer': match.href && match.href.startsWith('http') ? match.href : DEFAULT_REFERER_SITE
     });
 
     let streamUrl = null;
@@ -209,7 +391,6 @@ async function extractStreamForMatch(browser, match) {
     page.on('request', req => {
         const u = req.url();
         if ((u.includes('.m3u8') || u.includes('/app/c')) && !streamUrl) {
-            console.log(`   -> CAPTURED STREAM: ${u.slice(0, 80)}...`);
             streamUrl = u;
         }
     });
@@ -217,28 +398,16 @@ async function extractStreamForMatch(browser, match) {
     page.on('response', res => {
         const u = res.url();
         if ((u.includes('.m3u8') || u.includes('/app/c')) && !streamUrl) {
-            console.log(`   -> CAPTURED STREAM (RESP): ${u.slice(0, 80)}...`);
             streamUrl = u;
         }
     });
 
     try {
-        await page.goto(targetUrl, { waitUntil: 'domcontentloaded', timeout: 25000 }).catch(e => {
-            console.log(`   [WARN] Goto timeout / wait: ${e.message}`);
-        });
-
-        // Trigger player click & video play
-        try {
-            await page.click('button, .vjs-big-play-button, .play-button, video, #player, .dplayer-video-wrap');
-            await page.evaluate(() => {
-                const v = document.querySelector('video');
-                if (v) v.play().catch(() => {});
-            });
-        } catch (e) {}
+        await page.goto(iframeUrl, { waitUntil: 'domcontentloaded', timeout: 18000 }).catch(() => {});
 
         for (let i = 0; i < 8; i++) {
             if (streamUrl) break;
-            if (i === 3 || i === 5) {
+            if (i === 0 || i === 3 || i === 5) {
                 try {
                     await page.click('button, .vjs-big-play-button, .play-button, video, #player, .dplayer-video-wrap');
                     await page.evaluate(() => {
@@ -250,22 +419,55 @@ async function extractStreamForMatch(browser, match) {
             await new Promise(r => setTimeout(r, 1000));
         }
     } catch (e) {
-        console.log(`   [WARN] Error extracting stream: ${e.message}`);
+        // Ignore timeout/eval noise
     } finally {
         await page.close().catch(() => {});
     }
 
     return {
         streamUrl,
-        referer: iframeUrl || targetUrl,
+        referer: iframeUrl,
         userAgent: DEFAULT_USER_AGENT
     };
 }
 
+async function extractStreamForMatch(browser, match) {
+    let result = await tryExtractFromPlayerUrl(browser, match, 4);
+    if (!result.streamUrl && match.hasChannel) {
+        result = await tryExtractFromPlayerUrl(browser, match, 1);
+    }
+    return result;
+}
+
+async function processInBatches(items, batchSize, fn) {
+    const results = [];
+    for (let i = 0; i < items.length; i += batchSize) {
+        const batch = items.slice(i, i + batchSize);
+        const batchRes = await Promise.all(batch.map(fn));
+        results.push(...batchRes);
+    }
+    return results;
+}
+
+function isCacheFresh(filePath) {
+    if (!fs.existsSync(filePath)) return false;
+    try {
+        const stat = fs.statSync(filePath);
+        const ageMs = Date.now() - stat.mtimeMs;
+        if (ageMs > CACHE_MAX_AGE_MS) return false;
+        const content = fs.readFileSync(filePath, 'utf-8');
+        return content.includes('#EXTINF') && !content.includes('livesport_standby');
+    } catch (e) {
+        return false;
+    }
+}
+
 async function main() {
     console.log('============================================================');
-    console.log('Memulai LiveSports808 Stream Scraper (Chrome DevTools)...');
+    console.log('Memulai LiveSports808 Multi-Sport Scraper...');
     console.log('============================================================');
+
+    let apiResult = await fetchMatchesFromApi();
 
     const browser = await puppeteer.launch({
         headless: 'new',
@@ -275,78 +477,81 @@ async function main() {
             '--disable-dev-shm-usage',
             '--disable-gpu',
             '--autoplay-policy=no-user-gesture-required',
-            '--window-size=1440,900'
+            '--window-size=1280,720'
         ]
     });
 
-    const homePage = await browser.newPage();
-    await homePage.setUserAgent(DEFAULT_USER_AGENT);
+    let liveMatches = apiResult ? apiResult.liveMatches : [];
+    const upcomingMatches = apiResult ? apiResult.upcomingMatches : [];
 
-    const liveMatches = await scrapeLiveMatchesFromHomepage(homePage);
-    await homePage.close().catch(() => {});
-
-    liveMatches.forEach(m => {
-        m.fullTitle = translateToIndonesian(m.fullTitle);
-        m.matchTitle = translateToIndonesian(m.matchTitle);
-        m.tournament = translateToIndonesian(m.tournament);
-    });
-
-    console.log(`[INFO] Ditemukan ${liveMatches.length} pertandingan berstatus LIVE:`);
-    liveMatches.forEach((m, idx) => {
-        console.log(`  ${idx + 1}. [${m.sport}] ${m.fullTitle} (ID: ${m.matchId || 'N/A'})`);
-    });
-
-    const playlistEntries = [];
-
-    for (let i = 0; i < liveMatches.length; i++) {
-        const m = liveMatches[i];
-        console.log(`\n[${i + 1}/${liveMatches.length}] Memproses siaran: ${m.fullTitle}...`);
-
-        let result = await extractStreamForMatch(browser, m);
-
-        // Jika percobaan pertama belum tertangkap, beri kesempatan retry sekali lagi
-        if (!result || !result.streamUrl) {
-            console.log(`   [RETRY] Mencoba kembali untuk ${m.fullTitle}...`);
-            result = await extractStreamForMatch(browser, m);
-        }
-
-        if (result && result.streamUrl) {
-            console.log(`   -> BERHASIL!`);
-            const cleanTitle = m.fullTitle.replace(/\n+/g, ' ').replace(/\s+/g, ' ').trim();
-            const id = 'ls808_' + (m.matchId || Buffer.from(cleanTitle).toString('hex').slice(0, 8));
-
-            playlistEntries.push(
-                `#EXTINF:-1 tvg-id="${id}" tvg-name="${cleanTitle}" tvg-logo="${m.logo}" group-title="${m.groupTitle}",(LIVE) ${cleanTitle}`,
-                `#EXTVLCOPT:http-referrer=${result.referer}`,
-                `#EXTVLCOPT:http-user-agent=${result.userAgent}`,
-                result.streamUrl,
-                ''
-            );
-        } else {
-            console.log(`   -> Gagal menangkap stream manifest.`);
-        }
+    if (!apiResult) {
+        console.log('[INFO] API tidak tersedia, menggunakan Puppeteer DOM fallback...');
+        liveMatches = await scrapeLiveMatchesFromDomFallback(browser);
     }
+
+    console.log(`[INFO] Memproses ${liveMatches.length} pertandingan LIVE (paralel x${MAX_CONCURRENT_TABS}):`);
+    liveMatches.forEach((m, idx) => {
+        console.log(`  ${idx + 1}. [${m.sport}] ${m.fullTitle} (ID: ${m.matchId})`);
+    });
+
+    const capturedMatches = [];
+
+    await processInBatches(liveMatches, MAX_CONCURRENT_TABS, async (m) => {
+        const res = await extractStreamForMatch(browser, m);
+        if (res && res.streamUrl) {
+            console.log(`  [OK] [${m.sport}] ${m.fullTitle}`);
+            capturedMatches.push({
+                ...m,
+                streamUrl: res.streamUrl,
+                referer: res.referer,
+                userAgent: res.userAgent
+            });
+        } else {
+            console.log(`  [SKIP] [${m.sport}] ${m.fullTitle} (stream belum aktif)`);
+        }
+    });
 
     await browser.close().catch(() => {});
 
-    // KETENTUAN PENTING:
-    // Jika scraping menghasilkan 0 entri (misal karena jaringan sementara di runner / Cloudflare),
-    // JANGAN MENIMPA file livesports.m3u jika sudah memiliki siaran aktif!
-    if (playlistEntries.length === 0) {
-        if (fs.existsSync(OUTPUT_FILE)) {
-            const currentContent = fs.readFileSync(OUTPUT_FILE, 'utf-8');
-            if (currentContent.includes('BADMINTON LIVE') || (currentContent.includes('#EXTINF') && !currentContent.includes('livesport_standby'))) {
-                console.log('[PERINGATAN] Scraping mendapatkan 0 siaran baru. Mempertahankan siaran aktif yang ada di livesports.m3u.');
-                return;
-            }
-        }
+    // Preserve only RECENT cache if temporary network hiccup yields 0 active matches
+    if (capturedMatches.length === 0 && isCacheFresh(OUTPUT_FILE)) {
+        console.log('[PERINGATAN] 0 siaran baru tertangkap, mempertahankan cache fresh (< 90 menit) di livesports.m3u.');
+        return;
+    }
+
+    // Sort by sport priority: Timnas Indonesia -> Football -> Badminton -> Basket/Voli -> Others
+    const groupOrder = {
+        '⭐ TIMNAS INDONESIA': 0,
+        '⚽ LIVE SEPAK BOLA': 1,
+        '🏸 BADMINTON LIVE': 2,
+        '🏀 BASKET & VOLI LIVE': 3,
+        '🏎️ MOTORSPORT & LAINNYA': 4
+    };
+    capturedMatches.sort((a, b) => (groupOrder[a.groupTitle] ?? 9) - (groupOrder[b.groupTitle] ?? 9));
+
+    const playlistEntries = [];
+    for (const m of capturedMatches) {
+        const cleanTitle = m.fullTitle.replace(/\n+/g, ' ').replace(/\s+/g, ' ').trim();
+        const scorePart = m.score ? ` [${m.score}]` : '';
+        const stagePart = m.stageLabel && m.stageLabel !== 'LIVE' ? ` - ${m.stageLabel}` : '';
+        const displayName = `(LIVE${stagePart}${scorePart}) ${cleanTitle}`;
+        const id = `ls808_${m.matchId}`;
+
+        playlistEntries.push(
+            `#EXTINF:-1 tvg-id="${id}" tvg-name="${cleanTitle}" tvg-logo="${m.logo}" logo="${m.logo}" group-title="${m.groupTitle}" tvg-country="ID" tvg-language="Indonesian" catchup="false",${displayName}`,
+            `#EXTVLCOPT:http-referrer=${m.referer}`,
+            `#EXTVLCOPT:http-user-agent=${m.userAgent}`,
+            m.streamUrl,
+            ''
+        );
     }
 
     const fullContentLines = [
         '#EXTM3U x-tvg-url="" url-tvg="" tvg-shift="0"',
         '',
         '########################################################',
-        '## LIVESPORTS808 STREAM PLAYLIST (SEPAK BOLA & BADMINTON)',
+        '## LIVESPORTS808 MULTI-SPORT LIVE PLAYLIST',
+        '## Sepak Bola | Badminton | Basket | Voli | Motorsport',
         '########################################################',
         ''
     ];
@@ -354,10 +559,9 @@ async function main() {
     if (playlistEntries.length > 0) {
         fullContentLines.push(...playlistEntries);
     } else {
-        // Fallback saluran siaga hanya jika memang belum ada file sebelumnya
         fullContentLines.push(
-            `#EXTINF:-1 tvg-id="livesport_standby" tvg-name="Live Sport 808 Info" tvg-logo="${DEFAULT_LOGO}" group-title="LIVE EVENT",Live Sports 808 Standby (Belum Ada Siaran Aktif)`,
-            `#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD04OTkxJm10VGV4dD1vdGhlcnMmc2l0ZUtleT04dGlnb2FscyZza3B0TnVtPTNyZA%3D%3D&_pb=4`,
+            `#EXTINF:-1 tvg-id="livesport_standby" tvg-name="Live Sports 808 Info" tvg-logo="${DEFAULT_LOGO}" group-title="⚽ LIVE SEPAK BOLA",Live Sports 808 Standby (Belum Ada Siaran Aktif Saat Ini)`,
+            `#EXTVLCOPT:http-referrer=${DEFAULT_PLAYER_HOST}/live.html`,
             `#EXTVLCOPT:http-user-agent=${DEFAULT_USER_AGENT}`,
             'https://live2.jorvakstreamcache.com/live/channel16.m3u8',
             ''
@@ -365,7 +569,18 @@ async function main() {
     }
 
     fs.writeFileSync(OUTPUT_FILE, fullContentLines.join('\n'), 'utf-8');
-    console.log(`\n[SUKSES] Berhasil menyimpan ${playlistEntries.length / 5} siaran aktif ke ${OUTPUT_FILE}`);
+
+    // Export structured JSON so generator.py can merge all sports & stats seamlessly
+    const exportPayload = {
+        updated_at: new Date().toISOString(),
+        live_count: capturedMatches.length,
+        upcoming_count: upcomingMatches.length,
+        live_matches: capturedMatches,
+        upcoming_matches: upcomingMatches.slice(0, 40)
+    };
+    fs.writeFileSync(DATA_JSON_FILE, JSON.stringify(exportPayload, null, 2), 'utf-8');
+
+    console.log(`\n[SUKSES] Menyimpan ${capturedMatches.length} siaran LIVE aktif ke ${OUTPUT_FILE} & ${DATA_JSON_FILE}`);
     console.log('============================================================');
 }
 

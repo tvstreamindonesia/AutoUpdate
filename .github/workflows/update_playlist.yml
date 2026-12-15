@@ -15,6 +15,7 @@ on:
 jobs:
   update-playlist:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     permissions:
       contents: write
 
@@ -39,11 +40,12 @@ jobs:
           pip install -r requirements.txt
           npm install puppeteer --no-audit --no-fund
 
-      - name: Scrape LiveSports808 (Football & Badminton via Chrome DevTools)
+      - name: Scrape LiveSports808 Multi-Sport (Football, Badminton, Basket, Voli, Motorsport)
+        continue-on-error: true
         run: |
           node scraper_livesport.js || echo "LiveSports808 scraping completed or skipped"
 
-      - name: Scrape Xoilac & Generate Master Playlist
+      - name: Scrape Xoilac, Verify 24/7 TV & Generate Master Playlists
         run: |
           python main.py
 
@@ -51,5 +53,5 @@ jobs:
         run: |
           git config --global user.name "github-actions[bot]"
           git config --global user.email "github-actions[bot]@users.noreply.github.com"
-          git add xoilac.m3u livesports.m3u custom_channels.m3u package.json package-lock.json scraper_livesport.js generator.py config.py || true
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update xoilac.m3u and livesports.m3u [skip ci]" && git push)
+          git add xoilac.m3u livesports.m3u live_only.m3u sports_tv.m3u || true
+          git diff --quiet && git diff --staged --quiet || (git commit -m "Auto-update all playlists [skip ci]" && git push)
