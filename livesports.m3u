@@ -5,7 +5,97 @@
 ## Sepak Bola | Badminton | Bola Basket
 ########################################################
 
-#EXTINF:-1 tvg-id="livesport_standby" tvg-name="Live Sports 808 Info" tvg-logo="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=100067608762978" group-title="⚽ LIVE SEPAK BOLA",Live Sports 808 Standby (Belum Ada Siaran Aktif Saat Ini)
-#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html
+#EXTINF:-1 tvg-id="ls808_up_3062949" tvg-name="[Indonesia: Liga 1] PSM Makassar vs Garudayaksa" tvg-logo="http://zq.titan007.com/Image/league_match/images/1k2xdqpwxv2x.png" logo="http://zq.titan007.com/Image/league_match/images/1k2xdqpwxv2x.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 15:30 WIB] [Indonesia: Liga 1] PSM Makassar vs Garudayaksa
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDYyOTQ5Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3062950" tvg-name="[Indonesia: Liga 1] Dewa United vs Adhyaksa" tvg-logo="http://zq.titan007.com/Image/league_match/images/1k2xdqpwxv2x.png" logo="http://zq.titan007.com/Image/league_match/images/1k2xdqpwxv2x.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 19:00 WIB] [Indonesia: Liga 1] Dewa United vs Adhyaksa
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDYyOTUwJm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3047070" tvg-name="[Arab Saudi: Liga Profesional Saudi] Al-Hilal vs Abha" tvg-logo="http://zq.titan007.com/Image/league_match/images/1j5wfrw6e12.png" logo="http://zq.titan007.com/Image/league_match/images/1j5wfrw6e12.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 23:00 WIB] [Arab Saudi: Liga Profesional Saudi] Al-Hilal vs Abha
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDQ3MDcwJm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073815" tvg-name="[Eropa: Liga Konferensi Eropa] Panathinaikos vs Brighton" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Panathinaikos vs Brighton
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODE1Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073824" tvg-name="[Eropa: Liga Konferensi Eropa] Inter Escaldes vs Aarhus" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Inter Escaldes vs Aarhus
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODI0Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073825" tvg-name="[Eropa: Liga Konferensi Eropa] CSKA Sofia vs Thun" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] CSKA Sofia vs Thun
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODI1Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073832" tvg-name="[Eropa: Liga Konferensi Eropa] Atalanta vs Mjallby" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Atalanta vs Mjallby
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODMyJm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073837" tvg-name="[Eropa: Liga Konferensi Eropa] Braga vs KF Egnatia" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Braga vs KF Egnatia
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODM3Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073839" tvg-name="[Eropa: Liga Konferensi Eropa] Ajax vs Getafe" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Ajax vs Getafe
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODM5Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073847" tvg-name="[Eropa: Liga Konferensi Eropa] Kauno Zalgiris vs Freiburg" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Kauno Zalgiris vs Freiburg
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODQ3Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073849" tvg-name="[Eropa: Liga Konferensi Eropa] Monaco vs Lincoln Red Imps" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Monaco vs Lincoln Red Imps
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODQ5Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073855" tvg-name="[Eropa: Liga Konferensi Eropa] Univ. Craiova vs FC Copenhagen" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Univ. Craiova vs FC Copenhagen
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODU1Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073860" tvg-name="[Eropa: Liga Konferensi Eropa] Midtjylland vs Hajduk Split" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Midtjylland vs Hajduk Split
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODYwJm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073862" tvg-name="[Eropa: Liga Konferensi Eropa] Crvena zvezda vs Trabzonspor" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Crvena zvezda vs Trabzonspor
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODYyJm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073866" tvg-name="[Eropa: Liga Konferensi Eropa] Gent vs Brann" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Gent vs Brann
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODY2Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3073874" tvg-name="[Eropa: Liga Konferensi Eropa] Pafos vs Hearts" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Pafos vs Hearts
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDczODc0Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3075319" tvg-name="[Eropa: Liga Konferensi Eropa] Lugano vs St. Truiden" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Lugano vs St. Truiden
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDc1MzE5Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3075328" tvg-name="[Eropa: Liga Konferensi Eropa] Twente vs Kairat Almaty" tvg-logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" logo="http://zq.titan007.com/Image/league_match/images/163910677112.jpg" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Eropa: Liga Konferensi Eropa] Twente vs Kairat Almaty
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDc1MzI4Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3120499" tvg-name="[Spanyol: Copa del Rey] Real Avila vs Real Madrid" tvg-logo="http://zq.titan007.com/Image/league_match/images/167152744558.png" logo="http://zq.titan007.com/Image/league_match/images/167152744558.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[18/12 03:00 WIB] [Spanyol: Copa del Rey] Real Avila vs Real Madrid
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMTIwNDk5Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
