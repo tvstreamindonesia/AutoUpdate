@@ -4,11 +4,17 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="vjxm8ghkgpozr6o" tvg-name="Reus FC Reddis vs Real Sociedad" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Copa del Rey] Reus FC Reddis vs Real Sociedad (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel24.m3u8
+#EXTINF:-1 tvg-id="318q6nt6egoxmo9" tvg-name="Indiana Pacers vs Golden State Warriors" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Indiana Pacers vs Golden State Warriors (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel29.m3u8
 
-#EXTINF:-1 tvg-id="jw2r09h5nwvkrz8" tvg-name="Girona vs Alavés" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Copa del Rey] Girona vs Alavés (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
+#EXTINF:-1 tvg-id="965mk8t2vo7om1g" tvg-name="Boston Celtics vs Washington Wizards" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Boston Celtics vs Washington Wizards (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
-#EXTINF:-1 tvg-id="2y8m4zhvjz9eql0" tvg-name="Castellon vs Albacete" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Copa del Rey] Castellon vs Albacete (LIVE - Babak 1)
+#EXTINF:-1 tvg-id="dn1m17tpj049moe" tvg-name="Orlando Magic vs Cleveland Cavaliers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Orlando Magic vs Cleveland Cavaliers (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="k82re8t0kxvwrep" tvg-name="Detroit Pistons vs Phoenix Suns" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Detroit Pistons vs Phoenix Suns (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="y39mp4t0l430moj" tvg-name="Charlotte Hornets vs Los Angeles Clippers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Charlotte Hornets vs Los Angeles Clippers (LIVE - Babak 1)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8

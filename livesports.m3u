@@ -5,27 +5,7 @@
 ## Sepak Bola | Badminton | Bola Basket
 ########################################################
 
-#EXTINF:-1 tvg-id="ls808_up_3094532" tvg-name="[Italia: Coppa Italia] Napoli vs Fiorentina" tvg-logo="http://zq.titan007.com/Image/league_match/images/1j4g63hbq22y.png" logo="http://zq.titan007.com/Image/league_match/images/1j4g63hbq22y.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 03:00 WIB] [Italia: Coppa Italia] Napoli vs Fiorentina
-#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMDk0NTMyJm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="ls808_up_3120493" tvg-name="[Spanyol: Copa del Rey] Arosa SC vs Atl. Madrid" tvg-logo="http://zq.titan007.com/Image/league_match/images/167152744558.png" logo="http://zq.titan007.com/Image/league_match/images/167152744558.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 03:00 WIB] [Spanyol: Copa del Rey] Arosa SC vs Atl. Madrid
-#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMTIwNDkzJm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="ls808_up_3120494" tvg-name="[Spanyol: Copa del Rey] Mirandes vs Dep. La Coruna" tvg-logo="http://zq.titan007.com/Image/league_match/images/167152744558.png" logo="http://zq.titan007.com/Image/league_match/images/167152744558.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 03:00 WIB] [Spanyol: Copa del Rey] Mirandes vs Dep. La Coruna
-#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMTIwNDk0Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="ls808_up_3120495" tvg-name="[Spanyol: Copa del Rey] Rayo Majadahonda vs Osasuna" tvg-logo="http://zq.titan007.com/Image/league_match/images/167152744558.png" logo="http://zq.titan007.com/Image/league_match/images/167152744558.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 03:00 WIB] [Spanyol: Copa del Rey] Rayo Majadahonda vs Osasuna
-#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMTIwNDk1Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
-#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="ls808_up_3120496" tvg-name="[Spanyol: Copa del Rey] Sant Andreu vs Valencia" tvg-logo="http://zq.titan007.com/Image/league_match/images/167152744558.png" logo="http://zq.titan007.com/Image/league_match/images/167152744558.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[17/12 03:00 WIB] [Spanyol: Copa del Rey] Sant Andreu vs Valencia
-#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html?_pa=bWF0Y2hJZD0zMTIwNDk2Jm10VGV4dD1mb290YmFsbCZzaXRlS2V5PTh0aWdvYWxzJnNrcHROdW09M3Jk&_pb=4
+#EXTINF:-1 tvg-id="livesport_standby" tvg-name="Live Sports 808 Info" tvg-logo="https://lookaside.fbsbx.com/lookaside/crawler/media/?media_id=100067608762978" group-title="⚽ LIVE SEPAK BOLA",Live Sports 808 Standby (Belum Ada Siaran Aktif Saat Ini)
+#EXTVLCOPT:http-referrer=https://ppdd20.playaindg12.xyz/live.html
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/122.0.0.0 Safari/537.36
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
