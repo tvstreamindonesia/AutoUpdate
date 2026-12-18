@@ -4,11 +4,8 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="jw2r09h5lpy2rz8" tvg-name="Fleetwood Town vs Everton" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gx7lm7phw0m2wdk/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gx7lm7phw0m2wdk/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Carabao Cup] Fleetwood Town vs Everton (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+#EXTINF:-1 tvg-id="3glrwyt38p1kqdy" tvg-name="Philadelphia 76ers vs Dallas Mavericks" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Philadelphia 76ers vs Dallas Mavericks (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel27.m3u8
 
-#EXTINF:-1 tvg-id="x7lm7phxo9dlm2w" tvg-name="Real Avila CF vs Real Madrid" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Copa del Rey] Real Avila CF vs Real Madrid (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="l5ergphk3n6wr8k" tvg-name="Granada vs Athletic Bilbao" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gpxwrxlhzzryk0j/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Copa del Rey] Granada vs Athletic Bilbao (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel18.m3u8
+#EXTINF:-1 tvg-id="pxwrx5tx43gdqyk" tvg-name="Indiana Pacers vs Portland Trail Blazers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Indiana Pacers vs Portland Trail Blazers (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel29.m3u8
