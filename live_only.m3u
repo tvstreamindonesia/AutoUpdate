@@ -4,8 +4,5 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="3glrwyt38p1kqdy" tvg-name="Philadelphia 76ers vs Dallas Mavericks" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Philadelphia 76ers vs Dallas Mavericks (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel27.m3u8
-
-#EXTINF:-1 tvg-id="pxwrx5tx43gdqyk" tvg-name="Indiana Pacers vs Portland Trail Blazers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Indiana Pacers vs Portland Trail Blazers (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel29.m3u8
+#EXTINF:-1 tvg-id="zp5rzgh373z7q82" tvg-name="GMSC vs Mumbai Port Trust" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhx26qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhx26qvy9/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Premier League] GMSC vs Mumbai Port Trust (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
