@@ -4,5 +4,14 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="zp5rzgh373z7q82" tvg-name="GMSC vs Mumbai Port Trust" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhx26qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhx26qvy9/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Premier League] GMSC vs Mumbai Port Trust (LIVE - Babak 2)
+#EXTINF:-1 tvg-id="1l4rjnh9wokjm7v" tvg-name="Bali United vs PSIM Yogyakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Liga 1 Indonesia] Bali United vs PSIM Yogyakarta (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel4.m3u8
+
+#EXTINF:-1 tvg-id="4jwq2ghn3y7em0v" tvg-name="Persita vs Persebaya" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Liga 1 Indonesia] Persita vs Persebaya (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+
+#EXTINF:-1 tvg-id="1l4rjnh9vpgdm7v" tvg-name="Semen Padang vs PSGC Ciamis" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Liga 2 Indonesia] Semen Padang vs PSGC Ciamis (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="4wyrn4hye64vq86" tvg-name="Al Zawraa SC vs Al Shatrah SC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/d23xmvkh42eqg8n/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/d23xmvkh42eqg8n/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[FA Cup] Al Zawraa SC vs Al Shatrah SC (LIVE - Babak 1)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
