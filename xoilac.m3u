@@ -14,63 +14,140 @@
 # ==============================================================================
 
 ########################################################
-## ⚽ SEPAK BOLA SEDANG LIVE
-########################################################
-
-#EXTINF:-1 tvg-id="vjxm8ghe62e1r6o" tvg-name="Bayern Munich vs Werder Bremen" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Bundesliga] Bayern Munich vs Werder Bremen (LIVE - Babak 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.flv?auth_key=3000001797629267-0-0-c4600e493e3a52417760f892f08803fa
-
-#EXTINF:-1 tvg-id="dn1m1ghld4w3moe" tvg-name="Lecce vs Inter Milan" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Serie A Italia] Lecce vs Inter Milan (LIVE - Babak 2)
-https://live3909.quarnexedgedelivery.com/livecdn/channel-15.flv?auth_key=3000001797629262-0-0-cc647bd250c8caa79e4739a12e395629
-
-#EXTINF:-1 tvg-id="dj2ryoh7yn2vq1z" tvg-name="Stade Bordelais vs Lorient" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Coupe de France] Stade Bordelais vs Lorient (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel20.m3u8
-
-#EXTINF:-1 tvg-id="jw2r09h5nwwerz8" tvg-name="Clermont vs Red Star FC 93" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Coupe de France] Clermont vs Red Star FC 93 (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel17.m3u8
-
-#EXTINF:-1 tvg-id="l5ergphk3nn9r8k" tvg-name="Bayonne vs Angers" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Coupe de France] Bayonne vs Angers (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel10.m3u8
-
-#EXTINF:-1 tvg-id="8yomo4hyk0zkq0j" tvg-name="Oberlauterbach vs Strasbourg" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Coupe de France] Oberlauterbach vs Strasbourg (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="2y8m4zhvjz13ql0" tvg-name="Versailles 78 vs FC Nantes" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Coupe de France] Versailles 78 vs FC Nantes (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="l7oqdehj6ll7r51" tvg-name="CA Pontarlier vs Saint-Étienne" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Coupe de France] CA Pontarlier vs Saint-Étienne (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
-
-########################################################
 ## 🏀 BOLA BASKET SEDANG LIVE
 ########################################################
 
-#EXTINF:-1 tvg-id="4wyrn1to3zjpq86" tvg-name="Barcelona vs Virtus Bologna" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[EuroLeague] Barcelona vs Virtus Bologna (LIVE - Babak Tambahan)
+#EXTINF:-1 tvg-id="n54ql7tp0ze8rvy" tvg-name="Washington Wizards vs New York Knicks" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Washington Wizards vs New York Knicks (LIVE - Turun Minum)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="x7lm73t367oor2w" tvg-name="Charlotte Hornets vs Oklahoma City Thunder" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Charlotte Hornets vs Oklahoma City Thunder (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="y0or5gtzpo4jqwz" tvg-name="Toronto Raptors vs Golden State Warriors" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Toronto Raptors vs Golden State Warriors (LIVE - Turun Minum)
 https://live3979.zundrixmediapipeline.com/live/channel27.m3u8
+
+#EXTINF:-1 tvg-id="3glrwyt38p1zqdy" tvg-name="Boston Celtics vs Utah Jazz" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Boston Celtics vs Utah Jazz (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="vjxm8xt51wgxq6o" tvg-name="Brooklyn Nets vs Orlando Magic" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Brooklyn Nets vs Orlando Magic (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="x7lm73t367o5r2w" tvg-name="Detroit Pistons vs Cleveland Cavaliers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Detroit Pistons vs Cleveland Cavaliers (LIVE - Babak 1)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 ########################################################
 ## 📅 JADWAL SEPAK BOLA MENDATANG (WIB)
 ########################################################
 
 #EXTINF:-1 tvg-id="2y8m4zh5ldypql0" tvg-name="De Red FC vs Persela Lamongan" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 15:30 WIB] [Liga 2 Indonesia] De Red FC vs Persela Lamongan
-https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=a395cd130805b751671fc0e19556c8fc&wsABSTime=1797672463
+https://live1.quickscoreboardz.com/live/channel4.m3u8?wsSecret=50712725f22f6f20817cee94d62e6701&wsABSTime=1797684467
 
 #EXTINF:-1 tvg-id="8yomo4h1njlgq0j" tvg-name="Deltras Sidoarjo vs Kendal Tornado FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 19:00 WIB] [Liga 2 Indonesia] Deltras Sidoarjo vs Kendal Tornado FC
-https://live1.quickscoreboardz.com/live/channel10.m3u8?wsSecret=219fd97c382dce1c8e4da277d4767938&wsABSTime=1797672463
+https://live1.quickscoreboardz.com/live/channel10.m3u8?wsSecret=33f1580985fee732155caced641a56b9&wsABSTime=1797684467
 
 #EXTINF:-1 tvg-id="4jwq2ghnldwdm0v" tvg-name="Persiku Kudus vs Persikad Depok" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4h2kgq0j6/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 19:00 WIB] [Liga 2 Indonesia] Persiku Kudus vs Persikad Depok
-https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=aefa357f5cb4e3eebabf2e46d37bb1ed&wsABSTime=1797672463
+https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=52a300b8d55222e36a8c19760e2bb591&wsABSTime=1797684467
 
 #EXTINF:-1 tvg-id="n54qllhny699qvy" tvg-name="Brentford vs Newcastle United" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 19:30 WIB] [Premier League] Brentford vs Newcastle United
-https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=f6b37fe5131c57f5f0712c0065ee76ca&wsABSTime=1797672463
+https://live1.quickscoreboardz.com/live/channel5.m3u8?wsSecret=df32c7328f49503bcc9eed639082ce2f&wsABSTime=1797684466
 
 #EXTINF:-1 tvg-id="n54qllhn6d7yqvy" tvg-name="Sevilla vs Racing Santander" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 20:00 WIB] [La Liga] Sevilla vs Racing Santander
-https://live1.quickscoreboardz.com/live/channel19.m3u8?wsSecret=de9d185bdee1ef81dd4a07903a28c181&wsABSTime=1797672463
+https://live1.quickscoreboardz.com/live/channel19.m3u8?wsSecret=1b8f70d688cb50e62ace81c362df628c&wsABSTime=1797684468
 
 #EXTINF:-1 tvg-id="3glrw7hnewv4qdy" tvg-name="Sassuolo vs Parma" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:00 WIB] [Serie A Italia] Sassuolo vs Parma
 https://live3979.zundrixmediapipeline.com/live/channel14.m3u8
 
+#EXTINF:-1 tvg-id="4jwq2ghnj0gvm0v" tvg-name="Bayer Leverkusen vs Eintracht Frankfurt" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:30 WIB] [Bundesliga] Bayer Leverkusen vs Eintracht Frankfurt
+https://live3979.zundrixmediapipeline.com/live/channel2.m3u8
+
+#EXTINF:-1 tvg-id="6ypq3nhvo4kdmd7" tvg-name="SV 07 Elversberg vs Hamburger SV" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:30 WIB] [Bundesliga] SV 07 Elversberg vs Hamburger SV
+https://live3979.zundrixmediapipeline.com/live/channel13.m3u8
+
+#EXTINF:-1 tvg-id="dn1m1ghlzo97moe" tvg-name="Augsburg vs Paderborn 07" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:30 WIB] [Bundesliga] Augsburg vs Paderborn 07
+https://live3979.zundrixmediapipeline.com/live/channel22.m3u8
+
+#EXTINF:-1 tvg-id="vjxm8ghe62k1r6o" tvg-name="Mainz 05 vs FC Köln" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/gy0or5jhg6qwzv3/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:30 WIB] [Bundesliga] Mainz 05 vs FC Köln
+https://live3979.zundrixmediapipeline.com/live/channel12.m3u8
+
+#EXTINF:-1 tvg-id="n54qllh4ejd1qvy" tvg-name="Montpellier vs La Tamponnaise" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:30 WIB] [Coupe de France] Montpellier vs La Tamponnaise
+https://live1.quickscoreboardz.com/live/channel10.m3u8?wsSecret=53c7ac8a3428013f11bf7af4288e1992&wsABSTime=1797684468
+
+#EXTINF:-1 tvg-id="y0or5jh94g1jqwz" tvg-name="St Pryve St Hilaire vs US Orléans" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:30 WIB] [Coupe de France] St Pryve St Hilaire vs US Orléans
+https://live1.quickscoreboardz.com/live/channel11.m3u8?wsSecret=c796755890b0beddec56336df7160822&wsABSTime=1797684468
+
+#EXTINF:-1 tvg-id="3glrw7h41zozqdy" tvg-name="FC Limonest vs FC Annecy" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:30 WIB] [Coupe de France] FC Limonest vs FC Annecy
+https://live1.quickscoreboardz.com/live/channel12.m3u8?wsSecret=e48f81ee0a649d0f17fa8ee9d141e428&wsABSTime=1797684468
+
+#EXTINF:-1 tvg-id="3glrw7hne50yqdy" tvg-name="AFC Bournemouth vs Coventry City" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 22:00 WIB] [Premier League] AFC Bournemouth vs Coventry City
+https://live1.quickscoreboardz.com/live/channel15.m3u8?wsSecret=becb058f43fe152f821823deb9270b3e&wsABSTime=1797684468
+
+#EXTINF:-1 tvg-id="8yomo4h1jox7q0j" tvg-name="Manchester City vs Hull City" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 22:00 WIB] [Premier League] Manchester City vs Hull City
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="dn1m1ghldzkzmoe" tvg-name="Leeds United vs Fulham" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 22:00 WIB] [Premier League] Leeds United vs Fulham
+https://live3979.zundrixmediapipeline.com/live/channel6.m3u8
+
 #EXTINF:-1 tvg-id="ls808_up_3123051" tvg-name="[Amerika Serikat: MLS] Vancouver Whitecaps vs New Inggris" tvg-logo="http://zq.titan007.com/Image/league_match/images/20200709144320.png" logo="http://zq.titan007.com/Image/league_match/images/20200709144320.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 09:00 WIB] [Amerika Serikat: MLS] Vancouver Whitecaps vs New Inggris
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3018903" tvg-name="[Jerman: Bundesliga] Augsburg vs Paderborn" tvg-logo="http://zq.titan007.com/Image/league_match/images/166674997937.png" logo="http://zq.titan007.com/Image/league_match/images/166674997937.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:30 WIB] [Jerman: Bundesliga] Augsburg vs Paderborn
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3018906" tvg-name="[Jerman: Bundesliga] Elversberg vs Hamburger SV" tvg-logo="http://zq.titan007.com/Image/league_match/images/166674997937.png" logo="http://zq.titan007.com/Image/league_match/images/166674997937.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:30 WIB] [Jerman: Bundesliga] Elversberg vs Hamburger SV
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3018908" tvg-name="[Jerman: Bundesliga] Mainz vs Köln" tvg-logo="http://zq.titan007.com/Image/league_match/images/166674997937.png" logo="http://zq.titan007.com/Image/league_match/images/166674997937.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 21:30 WIB] [Jerman: Bundesliga] Mainz vs Köln
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3003999" tvg-name="[Inggris: Liga Primer] Bournemouth vs Coventry" tvg-logo="http://zq.titan007.com/Image/league_match/images/164577482086.png" logo="http://zq.titan007.com/Image/league_match/images/164577482086.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 22:00 WIB] [Inggris: Liga Primer] Bournemouth vs Coventry
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3013811" tvg-name="[Spanyol: LaLiga] Valencia vs Espanyol" tvg-logo="http://zq.titan007.com/Image/league_match/images/1jx44n35b42j.png" logo="http://zq.titan007.com/Image/league_match/images/1jx44n35b42j.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 22:15 WIB] [Spanyol: LaLiga] Valencia vs Espanyol
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_2996243" tvg-name="[Belanda: Eredivisie] Excelsior vs AZ Alkmaar" tvg-logo="http://zq.titan007.com/Image/league_match/images/20210531104733.png" logo="http://zq.titan007.com/Image/league_match/images/20210531104733.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 22:30 WIB] [Belanda: Eredivisie] Excelsior vs AZ Alkmaar
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3116870" tvg-name="[Afrika: Liga Champions CAF] Zamalek vs Young Africans" tvg-logo="http://zq.titan007.com/Image/league_match/images/20190418071701.png" logo="http://zq.titan007.com/Image/league_match/images/20190418071701.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 23:00 WIB] [Afrika: Liga Champions CAF] Zamalek vs Young Africans
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3116871" tvg-name="[Afrika: Liga Champions CAF] Club Africain vs MC Alger" tvg-logo="http://zq.titan007.com/Image/league_match/images/20190418071701.png" logo="http://zq.titan007.com/Image/league_match/images/20190418071701.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 23:00 WIB] [Afrika: Liga Champions CAF] Club Africain vs MC Alger
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_2993905" tvg-name="[Italia: Serie A] AC Milan vs Como" tvg-logo="http://zq.titan007.com/Image/league_match/images/166674813339.png" logo="http://zq.titan007.com/Image/league_match/images/166674813339.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:00 WIB] [Italia: Serie A] AC Milan vs Como
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3004005" tvg-name="[Inggris: Liga Primer] Liverpool vs Tottenham" tvg-logo="http://zq.titan007.com/Image/league_match/images/164577482086.png" logo="http://zq.titan007.com/Image/league_match/images/164577482086.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] [Inggris: Liga Primer] Liverpool vs Tottenham
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3013808" tvg-name="[Spanyol: LaLiga] Osasuna vs Villarreal" tvg-logo="http://zq.titan007.com/Image/league_match/images/1jx44n35b42j.png" logo="http://zq.titan007.com/Image/league_match/images/1jx44n35b42j.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] [Spanyol: LaLiga] Osasuna vs Villarreal
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3018909" tvg-name="[Jerman: Bundesliga] RB Leipzig vs Dortmund" tvg-logo="http://zq.titan007.com/Image/league_match/images/166674997937.png" logo="http://zq.titan007.com/Image/league_match/images/166674997937.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:30 WIB] [Jerman: Bundesliga] RB Leipzig vs Dortmund
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_2996248" tvg-name="[Belanda: Eredivisie] Sittard vs Sparta Rotterdam" tvg-logo="http://zq.titan007.com/Image/league_match/images/20210531104733.png" logo="http://zq.titan007.com/Image/league_match/images/20210531104733.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 00:45 WIB] [Belanda: Eredivisie] Sittard vs Sparta Rotterdam
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3023557" tvg-name="[Portugal: Liga Portugal] Alverca vs Gil Vicente" tvg-logo="http://zq.titan007.com/Image/league_match/images/1j5w1nhx8v10.png" logo="http://zq.titan007.com/Image/league_match/images/1j5w1nhx8v10.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 01:00 WIB] [Portugal: Liga Portugal] Alverca vs Gil Vicente
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3116882" tvg-name="[Afrika: Liga Champions CAF] Berkane vs Simba" tvg-logo="http://zq.titan007.com/Image/league_match/images/20190418071701.png" logo="http://zq.titan007.com/Image/league_match/images/20190418071701.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 02:00 WIB] [Afrika: Liga Champions CAF] Berkane vs Simba
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3116894" tvg-name="[Afrika: Liga Champions CAF] Maghreb Fez vs Horoya" tvg-logo="http://zq.titan007.com/Image/league_match/images/20190418071701.png" logo="http://zq.titan007.com/Image/league_match/images/20190418071701.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 02:00 WIB] [Afrika: Liga Champions CAF] Maghreb Fez vs Horoya
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_2993906" tvg-name="[Italia: Serie A] AS Roma vs Juventus" tvg-logo="http://zq.titan007.com/Image/league_match/images/166674813339.png" logo="http://zq.titan007.com/Image/league_match/images/166674813339.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 02:45 WIB] [Italia: Serie A] AS Roma vs Juventus
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_2996250" tvg-name="[Belanda: Eredivisie] Utrecht vs Heerenveen" tvg-logo="http://zq.titan007.com/Image/league_match/images/20210531104733.png" logo="http://zq.titan007.com/Image/league_match/images/20210531104733.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:00 WIB] [Belanda: Eredivisie] Utrecht vs Heerenveen
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3013806" tvg-name="[Spanyol: LaLiga] Barcelona vs Real Sociedad" tvg-logo="http://zq.titan007.com/Image/league_match/images/1jx44n35b42j.png" logo="http://zq.titan007.com/Image/league_match/images/1jx44n35b42j.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:00 WIB] [Spanyol: LaLiga] Barcelona vs Real Sociedad
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+
+#EXTINF:-1 tvg-id="ls808_up_3023558" tvg-name="[Portugal: Liga Portugal] Arouca vs Casa Pia" tvg-logo="http://zq.titan007.com/Image/league_match/images/1j5w1nhx8v10.png" logo="http://zq.titan007.com/Image/league_match/images/1j5w1nhx8v10.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 03:30 WIB] [Portugal: Liga Portugal] Arouca vs Casa Pia
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 ########################################################
@@ -87,38 +164,20 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 ## 📅 JADWAL BOLA BASKET MENDATANG (WIB)
 ########################################################
 
-#EXTINF:-1 tvg-id="n54ql7tp0ze8rvy" tvg-name="Washington Wizards vs New York Knicks" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 07:00 WIB] [NBA] Washington Wizards vs New York Knicks
-https://live1.quickscoreboardz.com/live/channel40.m3u8?wsSecret=45652e84596e0e67b33eb7d28081bde5&wsABSTime=1797672460
-
-#EXTINF:-1 tvg-id="x7lm73t367oor2w" tvg-name="Charlotte Hornets vs Oklahoma City Thunder" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 07:00 WIB] [NBA] Charlotte Hornets vs Oklahoma City Thunder
-https://live1.quickscoreboardz.com/live/channel41.m3u8?wsSecret=52030b1f468c0bab4aacc8a92b1755cd&wsABSTime=1797672460
-
-#EXTINF:-1 tvg-id="y0or5gtzpo4jqwz" tvg-name="Toronto Raptors vs Golden State Warriors" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 07:00 WIB] [NBA] Toronto Raptors vs Golden State Warriors
-https://live3979.zundrixmediapipeline.com/live/channel27.m3u8
-
-#EXTINF:-1 tvg-id="3glrwyt38p1zqdy" tvg-name="Boston Celtics vs Utah Jazz" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 07:30 WIB] [NBA] Boston Celtics vs Utah Jazz
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797629262-0-0-ac1e3842d9fc0c8c86aa5cafecf0b6bd
-
-#EXTINF:-1 tvg-id="vjxm8xt51wgxq6o" tvg-name="Brooklyn Nets vs Orlando Magic" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 07:30 WIB] [NBA] Brooklyn Nets vs Orlando Magic
-https://live1.quickscoreboardz.com/live/channel43.m3u8?wsSecret=ee9fdd63b3ad8def210a99dfb6ae795b&wsABSTime=1797672462
-
-#EXTINF:-1 tvg-id="x7lm73t367o5r2w" tvg-name="Detroit Pistons vs Cleveland Cavaliers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 07:30 WIB] [NBA] Detroit Pistons vs Cleveland Cavaliers
-https://live1.quickscoreboardz.com/live/channel44.m3u8?wsSecret=1203eedb7472db9df03829dda9b367e6&wsABSTime=1797672462
-
 #EXTINF:-1 tvg-id="1l4rjztj7l14m7v" tvg-name="New Orleans Pelicans vs Sacramento Kings" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 08:00 WIB] [NBA] New Orleans Pelicans vs Sacramento Kings
-https://live1.quickscoreboardz.com/live/channel45.m3u8?wsSecret=9cf155653b485ca74d5ca46e9485006d&wsABSTime=1797672463
+https://live1.quickscoreboardz.com/live/channel45.m3u8?wsSecret=6251061ed720767db7dc6b6c4aa0ff7a&wsABSTime=1797684466
 
 #EXTINF:-1 tvg-id="23xmv1tp50o0mg8" tvg-name="Milwaukee Bucks vs Phoenix Suns" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 08:00 WIB] [NBA] Milwaukee Bucks vs Phoenix Suns
 https://live3979.zundrixmediapipeline.com/live/channel25.m3u8
 
 #EXTINF:-1 tvg-id="4jwq25tz29knq0v" tvg-name="San Antonio Spurs vs Chicago Bulls" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 08:00 WIB] [NBA] San Antonio Spurs vs Chicago Bulls
-https://live1.quickscoreboardz.com/live/channel47.m3u8?wsSecret=f09f59ae34b00cd28e25de3d354df2a5&wsABSTime=1797672463
+https://live1.quickscoreboardz.com/live/channel47.m3u8?wsSecret=536c54ae7043797bfdc08b763be127d8&wsABSTime=1797684466
 
 #EXTINF:-1 tvg-id="n54ql7tp0ze1rvy" tvg-name="Memphis Grizzlies vs Houston Rockets" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 08:00 WIB] [NBA] Memphis Grizzlies vs Houston Rockets
-https://live1.quickscoreboardz.com/live/channel48.m3u8?wsSecret=982c27e74555250f793d6de344bc55c3&wsABSTime=1797672463
+https://live1.quickscoreboardz.com/live/channel48.m3u8?wsSecret=f0e2e19ce9da7fac7b7409698dbf2836&wsABSTime=1797684466
 
 #EXTINF:-1 tvg-id="y0or5gtzpo4eqwz" tvg-name="Miami Heat vs Los Angeles Clippers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 08:00 WIB] [NBA] Miami Heat vs Los Angeles Clippers
-https://live1.quickscoreboardz.com/live/channel49.m3u8?wsSecret=0aac8ab3ac91366b552530c23d4a48e4&wsABSTime=1797672463
+https://live1.quickscoreboardz.com/live/channel49.m3u8?wsSecret=c90178a0e8d626ca9802cdf39953c357&wsABSTime=1797684466
 
 #EXTINF:-1 tvg-id="zp5rzkt6kw76r82" tvg-name="Minnesota Timberwolves vs Los Angeles Lakers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[19/12 08:00 WIB] [NBA] Minnesota Timberwolves vs Los Angeles Lakers
 https://live3979.zundrixmediapipeline.com/live/channel29.m3u8
@@ -130,7 +189,7 @@ https://live3979.zundrixmediapipeline.com/live/channel29.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel25.m3u8
 
 #EXTINF:-1 tvg-id="y39mp4t0l45emoj" tvg-name="Dallas Mavericks vs Chicago Bulls" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 08:00 WIB] [NBA] Dallas Mavericks vs Chicago Bulls
-https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797629264-0-0-c5b60bd8f04ae1c81849b572b197287d
+https://live3909.quarnexedgedelivery.com/livecdn/channel-1.m3u8?auth_key=3000001797641269-0-0-596a09ccf5a48e16a1d43a04c8b80a07
 
 #EXTINF:-1 tvg-id="k82re8t0kx9drep" tvg-name="Denver Nuggets vs Los Angeles Lakers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[20/12 09:00 WIB] [NBA] Denver Nuggets vs Los Angeles Lakers
 https://live3979.zundrixmediapipeline.com/live/channel29.m3u8
