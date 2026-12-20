@@ -4,23 +4,8 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="pxwrxlhyw22pryk" tvg-name="PSV Eindhoven vs PEC Zwolle" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeheyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdeheyr510j/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Eredivisie] PSV Eindhoven vs PEC Zwolle (LIVE - Babak 2)
-https://live200.kravonstreamdelivery.com/live/channel11.m3u8
+#EXTINF:-1 tvg-id="jw2r02t6z0neqz8" tvg-name="Miami Heat vs Sacramento Kings" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Miami Heat vs Sacramento Kings (LIVE - Babak 2)
+https://live1080.nyxelledgepipeline.com/live/channel27.m3u8
 
-#EXTINF:-1 tvg-id="x7lm7phjdkl2m2w" tvg-name="Atalanta vs Napoli" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/4zp5rzghp5q82w1/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Serie A Italia] Atalanta vs Napoli (LIVE - Turun Minum)
-https://live200.kravonstreamdelivery.com/live/channel15.m3u8
-
-#EXTINF:-1 tvg-id="pxwrxlhyov55ryk" tvg-name="Dep. La Coruna vs Real Madrid" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[La Liga] Dep. La Coruna vs Real Madrid (LIVE - Babak 1)
-https://live200.kravonstreamdelivery.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="pxwrxlhl1z2jryk" tvg-name="RC Lens vs Reipertswiller" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nh1wmd7oj/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Coupe de France] RC Lens vs Reipertswiller (LIVE - Babak 1)
-https://live200.kravonstreamdelivery.com/live/channel6.m3u8
-
-#EXTINF:-1 tvg-id="318q6nt6eg0pmo9" tvg-name="Brooklyn Nets vs Washington Wizards" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Brooklyn Nets vs Washington Wizards (LIVE - Babak 2)
-https://live200.kravonstreamdelivery.com/live/channel27.m3u8
-
-#EXTINF:-1 tvg-id="23xmvkh61k91qg8" tvg-name="Santa Clara vs Vitoria Guimaraes" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Primeira Liga Portugal] Santa Clara vs Vitoria Guimaraes (LIVE - Babak 1)
-https://live200.kravonstreamdelivery.com/live/channel23.m3u8
-
-#EXTINF:-1 tvg-id="dn1m17tpj0eymoe" tvg-name="Toronto Raptors vs Houston Rockets" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Toronto Raptors vs Houston Rockets (LIVE - Babak 1)
-https://live2686.quazrixlivedelivery.com/livecdn/channel-61.flv?auth_key=3000001797799446-0-0-413ee1f372d12e856c5ed74e6b4717ac
+#EXTINF:-1 tvg-id="l5ergytl1839r8k" tvg-name="Cleveland Cavaliers vs Utah Jazz" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Cleveland Cavaliers vs Utah Jazz (LIVE - Babak 2)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
