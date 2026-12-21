@@ -4,5 +4,5 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="6ypq3kt79nzzmd7" tvg-name="Los Angeles Clippers vs Indiana Pacers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Los Angeles Clippers vs Indiana Pacers (LIVE - Babak 1)
-https://live1080.nyxelledgepipeline.com/live/channel25.m3u8
+#EXTINF:-1 tvg-id="live_standby" tvg-name="Standby Info" group-title="⚽ LIVE SEPAK BOLA",Belum Ada Siaran Live Aktif Saat Ini (Auto-Update tiap 15 Menit)
+https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
