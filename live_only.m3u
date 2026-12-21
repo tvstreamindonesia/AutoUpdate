@@ -4,5 +4,11 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="live_standby" tvg-name="Standby Info" group-title="⚽ LIVE SEPAK BOLA",Belum Ada Siaran Live Aktif Saat Ini (Auto-Update tiap 15 Menit)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 tvg-id="n54qllhng816qvy" tvg-name="Rio Ave vs Benfica" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Primeira Liga Portugal] Rio Ave vs Benfica (LIVE - Babak 2)
+https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
+
+#EXTINF:-1 tvg-id="318q66hxdpndqo9" tvg-name="Chelsea vs Aston Villa" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Premier League] Chelsea vs Aston Villa (LIVE - Babak 1)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001797883510-0-0-926b97032c0c8e8cc19c0d20e4d1f4fc
+
+#EXTINF:-1 tvg-id="8yomo4h1oz34q0j" tvg-name="Athletic Bilbao vs Real Betis" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/vl7oqdehlyr510j/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[La Liga] Athletic Bilbao vs Real Betis (LIVE - Babak 1)
+https://live1080.nyxelledgepipeline.com/live/channel2.m3u8
