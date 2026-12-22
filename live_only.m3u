@@ -4,20 +4,14 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="vjxm8xt51wjxq6o" tvg-name="Orlando Magic vs Sacramento Kings" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Orlando Magic vs Sacramento Kings (LIVE - Babak Tambahan)
+#EXTINF:-1 tvg-id="318q66h80p18qo9" tvg-name="Mumbai Port Trust vs RCF" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhx26qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllhx26qvy9/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Premier League] Mumbai Port Trust vs RCF (LIVE - Babak 2)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
-#EXTINF:-1 tvg-id="x7lm73t36705r2w" tvg-name="Brooklyn Nets vs Portland Trail Blazers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Brooklyn Nets vs Portland Trail Blazers (LIVE - Babak Tambahan)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 tvg-id="318q66hx5yjdqo9" tvg-name="Java United F.C. vs PSS Sleman" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Liga 1 Indonesia] Java United F.C. vs PSS Sleman (LIVE - Babak 1)
+https://live1080.nyxelledgepipeline.com/live/channel6.m3u8
 
-#EXTINF:-1 tvg-id="y0or5gtzpoejqwz" tvg-name="Miami Heat vs Chicago Bulls" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Miami Heat vs Chicago Bulls (LIVE - Babak Tambahan)
-https://live1080.nyxelledgepipeline.com/live/channel27.m3u8
+#EXTINF:-1 tvg-id="dn1m1ghlwy8zmoe" tvg-name="PSIM Yogyakarta vs Garudayaksa FC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Liga 1 Indonesia] PSIM Yogyakarta vs Garudayaksa FC (LIVE - Babak 1)
+https://live1080.nyxelledgepipeline.com/live/channel19.m3u8
 
-#EXTINF:-1 tvg-id="23xmv1tp50d0mg8" tvg-name="New Orleans Pelicans vs Memphis Grizzlies" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] New Orleans Pelicans vs Memphis Grizzlies (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="n54ql7tp0zx1rvy" tvg-name="Minnesota Timberwolves vs Phoenix Suns" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Minnesota Timberwolves vs Phoenix Suns (LIVE - Babak 2)
-https://live1080.nyxelledgepipeline.com/live/channel25.m3u8
-
-#EXTINF:-1 tvg-id="zp5rzkt6kwz6r82" tvg-name="San Antonio Spurs vs Milwaukee Bucks" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] San Antonio Spurs vs Milwaukee Bucks (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 tvg-id="k82rekhg7p3jrep" tvg-name="Dewa United FC vs Bali United" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Liga 1 Indonesia] Dewa United FC vs Bali United (LIVE - Babak 1)
+https://live1080.nyxelledgepipeline.com/live/channel18.m3u8
