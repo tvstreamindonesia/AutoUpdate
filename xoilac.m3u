@@ -14,16 +14,6 @@
 # ==============================================================================
 
 ########################################################
-## 🏀 BOLA BASKET SEDANG LIVE
-########################################################
-
-#EXTINF:-1 tvg-id="ednm9kt2n0z5ryo" tvg-name="Washington Wizards vs Toronto Raptors" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Washington Wizards vs Toronto Raptors (LIVE - Babak Tambahan)
-https://live1080.nyxelledgepipeline.com/live/channel25.m3u8
-
-#EXTINF:-1 tvg-id="965mk8t2vo3wm1g" tvg-name="Oklahoma City Thunder vs Detroit Pistons" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Oklahoma City Thunder vs Detroit Pistons (LIVE - Babak 2)
-https://live1080.nyxelledgepipeline.com/live/channel27.m3u8
-
-########################################################
 ## 📅 JADWAL SEPAK BOLA MENDATANG (WIB)
 ########################################################
 
@@ -43,29 +33,26 @@ https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 ## 📅 JADWAL BOLA BASKET MENDATANG (WIB)
 ########################################################
 
-#EXTINF:-1 tvg-id="y39mp4t0l4jemoj" tvg-name="Golden State Warriors vs Dallas Mavericks" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 10:30 WIB] [NBA] Golden State Warriors vs Dallas Mavericks
-https://live1080.nyxelledgepipeline.com/live/channel29.m3u8
-
 #EXTINF:-1 tvg-id="y0or5gtzpl3dqwz" tvg-name="BC Dubai vs Panathinaikos AKTOR B.C." tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[23/12 23:00 WIB] [EuroLeague] BC Dubai vs Panathinaikos AKTOR B.C.
 https://live1080.nyxelledgepipeline.com/live/channel25.m3u8
 
 #EXTINF:-1 tvg-id="zp5rzkt6kynwr82" tvg-name="Zalgiris Kaunas vs Valencia" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 01:00 WIB] [EuroLeague] Zalgiris Kaunas vs Valencia
-https://live1.zelvarmediatransit.com/live/channel45.m3u8?wsSecret=aded21e7945c84166ec21d11fc9f976d&wsABSTime=1798033484
+https://live1.zelvarmediatransit.com/live/channel45.m3u8?wsSecret=a48e85336e5b39fa3185564c482f1a0f&wsABSTime=1798055570
 
 #EXTINF:-1 tvg-id="1l4rjztj7621m7v" tvg-name="Crvena Zvezda vs Baskonia Vitoria" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 02:00 WIB] [EuroLeague] Crvena Zvezda vs Baskonia Vitoria
-https://live1.zelvarmediatransit.com/live/channel46.m3u8?wsSecret=c5fabf37646478bbb40ac87fa8145e78&wsABSTime=1798033484
+https://live1.zelvarmediatransit.com/live/channel46.m3u8?wsSecret=6777620fe36dec6a59d5d2725d7fffcf&wsABSTime=1798055570
 
 #EXTINF:-1 tvg-id="318q6nt6eo4vmo9" tvg-name="Maccabi Tel Aviv vs Anadolu Efes1976" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 02:05 WIB] [EuroLeague] Maccabi Tel Aviv vs Anadolu Efes1976
-https://live1.zelvarmediatransit.com/live/channel40.m3u8?wsSecret=0b3ae2d5409aa0a89afcc7aa292f23ea&wsABSTime=1798033484
+https://live1.zelvarmediatransit.com/live/channel40.m3u8?wsSecret=5455e4d41464e2044e51e119622706b5&wsABSTime=1798055570
 
 #EXTINF:-1 tvg-id="l5ergytl1091r8k" tvg-name="Olimpia Milano vs Paris" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 02:30 WIB] [EuroLeague] Olimpia Milano vs Paris
-https://live1.zelvarmediatransit.com/live/channel41.m3u8?wsSecret=2dac0eb50e3b9dde7f065cd122781d98&wsABSTime=1798033484
+https://live1.zelvarmediatransit.com/live/channel41.m3u8?wsSecret=65e7fcbb6f07d5cd078050d4fb338ef9&wsABSTime=1798055570
 
 #EXTINF:-1 tvg-id="318q6nt6egvpmo9" tvg-name="Orlando Magic vs Charlotte Hornets" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 07:00 WIB] [NBA] Orlando Magic vs Charlotte Hornets
-https://live1.zelvarmediatransit.com/live/channel41.m3u8?wsSecret=2dac0eb50e3b9dde7f065cd122781d98&wsABSTime=1798033484
+https://live1.zelvarmediatransit.com/live/channel41.m3u8?wsSecret=65e7fcbb6f07d5cd078050d4fb338ef9&wsABSTime=1798055570
 
 #EXTINF:-1 tvg-id="dn1m17tpj0nymoe" tvg-name="Washington Wizards vs Cleveland Cavaliers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 07:00 WIB] [NBA] Washington Wizards vs Cleveland Cavaliers
-https://live1.zelvarmediatransit.com/live/channel42.m3u8?wsSecret=fac276be0fdb19526ece9554e5a25ff0&wsABSTime=1798033484
+https://live1.zelvarmediatransit.com/live/channel42.m3u8?wsSecret=48414bf4591103e5cfff7bce16b2429d&wsABSTime=1798055570
 
 #EXTINF:-1 tvg-id="k82re8t0kxydrep" tvg-name="Atlanta Hawks vs Detroit Pistons" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 07:00 WIB] [NBA] Atlanta Hawks vs Detroit Pistons
 https://live1080.nyxelledgepipeline.com/live/channel25.m3u8
@@ -74,28 +61,28 @@ https://live1080.nyxelledgepipeline.com/live/channel25.m3u8
 https://live1080.nyxelledgepipeline.com/live/channel27.m3u8
 
 #EXTINF:-1 tvg-id="dj2ry7teoxgvr1z" tvg-name="Philadelphia 76ers vs Houston Rockets" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 07:30 WIB] [NBA] Philadelphia 76ers vs Houston Rockets
-https://live1.zelvarmediatransit.com/live/channel45.m3u8?wsSecret=df467853e6f8f66ac8653a4e678eae1f&wsABSTime=1798033485
+https://live1.zelvarmediatransit.com/live/channel45.m3u8?wsSecret=a48e85336e5b39fa3185564c482f1a0f&wsABSTime=1798055570
 
 #EXTINF:-1 tvg-id="jw2r02t6z0xeqz8" tvg-name="Miami Heat vs Chicago Bulls" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 07:30 WIB] [NBA] Miami Heat vs Chicago Bulls
 https://live1080.nyxelledgepipeline.com/live/channel31.m3u8
 
 #EXTINF:-1 tvg-id="l5ergytl18v9r8k" tvg-name="Brooklyn Nets vs San Antonio Spurs" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 07:30 WIB] [NBA] Brooklyn Nets vs San Antonio Spurs
-https://live1.zelvarmediatransit.com/live/channel47.m3u8?wsSecret=782aef48f938a8f28f040f23efcf92e2&wsABSTime=1798033485
+https://live1.zelvarmediatransit.com/live/channel47.m3u8?wsSecret=ef1044ea2d9c4f41335d3a475f462595&wsABSTime=1798055571
 
 #EXTINF:-1 tvg-id="l7oqd4t8p347q51" tvg-name="New York Knicks vs Utah Jazz" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 07:30 WIB] [NBA] New York Knicks vs Utah Jazz
-https://live1.zelvarmediatransit.com/live/channel48.m3u8?wsSecret=02e306252484c1cd6eff520010076702&wsABSTime=1798033485
+https://live1.zelvarmediatransit.com/live/channel48.m3u8?wsSecret=91b5ea14dd4c2c0ea96948809b931491&wsABSTime=1798055571
 
 #EXTINF:-1 tvg-id="2y8m4ptwop83ml0" tvg-name="Memphis Grizzlies vs Toronto Raptors" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 08:00 WIB] [NBA] Memphis Grizzlies vs Toronto Raptors
-https://live1.zelvarmediatransit.com/live/channel49.m3u8?wsSecret=3a166d627d2c637f32013d41232d6e8f&wsABSTime=1798033485
+https://live1.zelvarmediatransit.com/live/channel49.m3u8?wsSecret=3075d35f2dd2ccd86d82ce7d319a6dff&wsABSTime=1798055571
 
 #EXTINF:-1 tvg-id="6ypq3kt79nwzmd7" tvg-name="New Orleans Pelicans vs Oklahoma City Thunder" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 08:00 WIB] [NBA] New Orleans Pelicans vs Oklahoma City Thunder
-https://live1.zelvarmediatransit.com/live/channel50.m3u8?wsSecret=7dde047e375d81c6219e895d87972da0&wsABSTime=1798033485
+https://live1.zelvarmediatransit.com/live/channel50.m3u8?wsSecret=5b09f0f96c63b5e2186e4624f9d25e9a&wsABSTime=1798055571
 
 #EXTINF:-1 tvg-id="8yomovtgp4vkq0j" tvg-name="Milwaukee Bucks vs Minnesota Timberwolves" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 08:00 WIB] [NBA] Milwaukee Bucks vs Minnesota Timberwolves
 https://live1080.nyxelledgepipeline.com/live/channel29.m3u8
 
 #EXTINF:-1 tvg-id="pxwrx5tx43jjqyk" tvg-name="Phoenix Suns vs Indiana Pacers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 09:00 WIB] [NBA] Phoenix Suns vs Indiana Pacers
-https://live1.zelvarmediatransit.com/live/channel40.m3u8?wsSecret=63afdb419d90f82a95634d032799e18e&wsABSTime=1798033485
+https://live1.zelvarmediatransit.com/live/channel40.m3u8?wsSecret=f0630294e03d19de3e0b841e57e168d8&wsABSTime=1798055571
 
 #EXTINF:-1 tvg-id="3glrwyt38pyzqdy" tvg-name="Los Angeles Lakers vs Denver Nuggets" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 10:00 WIB] [NBA] Los Angeles Lakers vs Denver Nuggets
 https://live1080.nyxelledgepipeline.com/live/channel27.m3u8
