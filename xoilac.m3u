@@ -14,41 +14,11 @@
 # ==============================================================================
 
 ########################################################
-## 🏀 BOLA BASKET SEDANG LIVE
+## 🏸 BADMINTON / BULU TANGKIS SEDANG LIVE
 ########################################################
 
-#EXTINF:-1 tvg-id="318q6nt6egvpmo9" tvg-name="Orlando Magic vs Charlotte Hornets" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Orlando Magic vs Charlotte Hornets (LIVE - Babak 2)
+#EXTINF:-1 tvg-id="ypq3nlspn060md7" tvg-name="Hunan Yuhui vs Liaoning" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/pxwrxl4sg8ywryk/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/pxwrxl4sg8ywryk/image/small" group-title="🏸 LIVE BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[China Badminton Super League] Hunan Yuhui vs Liaoning (LIVE - Turun Minum)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="dn1m17tpj0nymoe" tvg-name="Washington Wizards vs Cleveland Cavaliers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Washington Wizards vs Cleveland Cavaliers (LIVE - Babak 2)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="k82re8t0kxydrep" tvg-name="Atlanta Hawks vs Detroit Pistons" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Atlanta Hawks vs Detroit Pistons (LIVE - Babak 2)
-https://live1080.nyxelledgepipeline.com/live/channel25.m3u8
-
-#EXTINF:-1 tvg-id="4wyrn1to3ld3q86" tvg-name="Boston Celtics vs Portland Trail Blazers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Boston Celtics vs Portland Trail Blazers (LIVE - Babak 1)
-https://live1080.nyxelledgepipeline.com/live/channel27.m3u8
-
-#EXTINF:-1 tvg-id="dj2ry7teoxgvr1z" tvg-name="Philadelphia 76ers vs Houston Rockets" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Philadelphia 76ers vs Houston Rockets (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="jw2r02t6z0xeqz8" tvg-name="Miami Heat vs Chicago Bulls" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Miami Heat vs Chicago Bulls (LIVE - Babak 1)
-https://live1080.nyxelledgepipeline.com/live/channel31.m3u8
-
-#EXTINF:-1 tvg-id="l5ergytl18v9r8k" tvg-name="Brooklyn Nets vs San Antonio Spurs" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Brooklyn Nets vs San Antonio Spurs (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="l7oqd4t8p347q51" tvg-name="New York Knicks vs Utah Jazz" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] New York Knicks vs Utah Jazz (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="2y8m4ptwop83ml0" tvg-name="Memphis Grizzlies vs Toronto Raptors" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Memphis Grizzlies vs Toronto Raptors (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="6ypq3kt79nwzmd7" tvg-name="New Orleans Pelicans vs Oklahoma City Thunder" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] New Orleans Pelicans vs Oklahoma City Thunder (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="8yomovtgp4vkq0j" tvg-name="Milwaukee Bucks vs Minnesota Timberwolves" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Milwaukee Bucks vs Minnesota Timberwolves (LIVE - Babak 1)
-https://live1080.nyxelledgepipeline.com/live/channel29.m3u8
 
 ########################################################
 ## 📅 JADWAL SEPAK BOLA MENDATANG (WIB)
@@ -61,17 +31,50 @@ https://live1080.nyxelledgepipeline.com/live/channel5.m3u8
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
 
 ########################################################
-## 📅 JADWAL BOLA BASKET MENDATANG (WIB)
+## 📅 JADWAL BADMINTON MENDATANG (WIB)
 ########################################################
 
-#EXTINF:-1 tvg-id="pxwrx5tx43jjqyk" tvg-name="Phoenix Suns vs Indiana Pacers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 09:00 WIB] [NBA] Phoenix Suns vs Indiana Pacers
-https://live1.zelvarmediatransit.com/live/channel40.m3u8?wsSecret=1be5f913b2cf1d620e53e1f3e0997360&wsABSTime=1798117307
+#EXTINF:-1 tvg-id="3xmvk8sl5966qg8" tvg-name="Wu Tuobin vs Jiang Zhenbang" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/n54qllys2gnlqvy/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/n54qllys2gnlqvy/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 14:00 WIB] [China Badminton Super League, Mixed Doubles] Wu Tuobin vs Jiang Zhenbang
+https://live1.zelvarmediatransit.com/live/channel66.m3u8?wsSecret=68aeb1b0beb41c359818456a9e48bdba&wsABSTime=1798140161
 
-#EXTINF:-1 tvg-id="3glrwyt38pyzqdy" tvg-name="Los Angeles Lakers vs Denver Nuggets" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 10:00 WIB] [NBA] Los Angeles Lakers vs Denver Nuggets
-https://live1080.nyxelledgepipeline.com/live/channel27.m3u8
+#EXTINF:-1 tvg-id="82rek6sjk6gkrep" tvg-name="Tu Yina vs Liu Yuxin" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 15:00 WIB] [China Badminton Super League, Women Singles] Tu Yina vs Liu Yuxin
+https://live1.zelvarmediatransit.com/live/channel60.m3u8?wsSecret=d8d5c254bd051ac03c01e36514e2adae&wsABSTime=1798140161
 
-#EXTINF:-1 tvg-id="vjxm8xt51w8xq6o" tvg-name="Sacramento Kings vs Dallas Mavericks" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 10:00 WIB] [NBA] Sacramento Kings vs Dallas Mavericks
-https://live1080.nyxelledgepipeline.com/live/channel25.m3u8
+#EXTINF:-1 tvg-id="dnm9wlspnxwlryo" tvg-name="Wu Luoyu vs Li Michelle" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 15:00 WIB] [China Badminton Super League, Women Singles] Wu Luoyu vs Li Michelle
+https://live1.zelvarmediatransit.com/live/channel61.m3u8?wsSecret=abf5fd7c0fb9e86e558fb4051aa3e176&wsABSTime=1798140161
 
-#EXTINF:-1 tvg-id="x7lm73t367w5r2w" tvg-name="Los Angeles Clippers vs Golden State Warriors" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 10:30 WIB] [NBA] Los Angeles Clippers vs Golden State Warriors
-https://live1080.nyxelledgepipeline.com/live/channel29.m3u8
+#EXTINF:-1 tvg-id="18q66ks3e2x5qo9" tvg-name="Lin Yi Fan vs Yu Gang Zi" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 15:50 WIB] [China Badminton Super League, Doubles] Lin Yi Fan vs Yu Gang Zi
+https://live1.zelvarmediatransit.com/live/channel62.m3u8?wsSecret=44d731648c214382e91667372b795269&wsABSTime=1798140161
+
+#EXTINF:-1 tvg-id="65mkyjs0v5kxr1g" tvg-name="Liu Yang vs Liang Weikeng" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 15:50 WIB] [China Badminton Super League, Doubles] Liu Yang vs Liang Weikeng
+https://live1.zelvarmediatransit.com/live/channel63.m3u8?wsSecret=0c8e94c4d8ab424da59ed54c00a52ec4&wsABSTime=1798140161
+
+#EXTINF:-1 tvg-id="glrw74sgpwkjqdy" tvg-name="Ruichang Academy vs Zhejiang Jingti" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/pxwrxl4sg8ywryk/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/pxwrxl4sg8ywryk/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 17:30 WIB] [China Badminton Super League] Ruichang Academy vs Zhejiang Jingti
+https://live1.zelvarmediatransit.com/live/channel64.m3u8?wsSecret=41ee8276f7279080b11ace807da7c00b&wsABSTime=1798140161
+
+#EXTINF:-1 tvg-id="jxm8ges7w4v8r6o" tvg-name="Jiangsu Yuchao vs Xiamen Bank" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/pxwrxl4sg8ywryk/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/pxwrxl4sg8ywryk/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 17:30 WIB] [China Badminton Super League] Jiangsu Yuchao vs Xiamen Bank
+https://live1.zelvarmediatransit.com/live/channel65.m3u8?wsSecret=0fa52209fbf98b9257fff09a5eea0b54&wsABSTime=1798140161
+
+#EXTINF:-1 tvg-id="7lm7pos268x7m2w" tvg-name="Liao Hanqi vs Hu Zhean" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/3glrw74sw2n5qdy/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/3glrw74sw2n5qdy/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 18:20 WIB] [China Badminton Super League, Singles] Liao Hanqi vs Hu Zhean
+https://live1.zelvarmediatransit.com/live/channel66.m3u8?wsSecret=68aeb1b0beb41c359818456a9e48bdba&wsABSTime=1798140161
+
+#EXTINF:-1 tvg-id="y8m4znseopjyql0" tvg-name="Liu Yuxuan vs Dong Tian Yao" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/3glrw74sw2n5qdy/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/3glrw74sw2n5qdy/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 18:20 WIB] [China Badminton Super League, Singles] Liu Yuxuan vs Dong Tian Yao
+https://live1.zelvarmediatransit.com/live/channel67.m3u8?wsSecret=89ad61f0ee766673b6af1cd5b8cfde5c&wsABSTime=1798140161
+
+#EXTINF:-1 tvg-id="3xmvk8sl59y6qg8" tvg-name="Zheng Weigang vs Feng Yanzhe" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/n54qllys2gnlqvy/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/n54qllys2gnlqvy/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 19:10 WIB] [China Badminton Super League, Mixed Doubles] Zheng Weigang vs Feng Yanzhe
+https://live1.zelvarmediatransit.com/live/channel60.m3u8?wsSecret=d8d5c254bd051ac03c01e36514e2adae&wsABSTime=1798140161
+
+#EXTINF:-1 tvg-id="j2ryols9o47jq1z" tvg-name="Gao Jiaxuan vs Zhu Yijun" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/n54qllys2gnlqvy/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/n54qllys2gnlqvy/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 19:10 WIB] [China Badminton Super League, Mixed Doubles] Gao Jiaxuan vs Zhu Yijun
+https://live1.zelvarmediatransit.com/live/channel61.m3u8?wsSecret=86d6dd60932f22d8126d1ceebe0aa51e&wsABSTime=1798140162
+
+#EXTINF:-1 tvg-id="y8m4znseoxv8ql0" tvg-name="Wang Zhiyi vs Chen Yinuo" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 20:00 WIB] [China Badminton Super League, Women Singles] Wang Zhiyi vs Chen Yinuo
+https://live1.zelvarmediatransit.com/live/channel62.m3u8?wsSecret=bc0abc4e912e1de093e5c7e813ed78ad&wsABSTime=1798140162
+
+#EXTINF:-1 tvg-id="yomo40s6p4kpq0j" tvg-name="Xu Wenjing vs Putri Kusuma Wardani" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 20:00 WIB] [China Badminton Super League, Women Singles] Xu Wenjing vs Putri Kusuma Wardani
+https://live1.zelvarmediatransit.com/live/channel63.m3u8?wsSecret=c8cced1a2782d003f165fd1f408b1cf9&wsABSTime=1798140162
+
+#EXTINF:-1 tvg-id="yomo40s6pxy0q0j" tvg-name="Li Shifeng vs Wang Chang" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 20:50 WIB] [China Badminton Super League, Doubles] Li Shifeng vs Wang Chang
+https://live1.zelvarmediatransit.com/live/channel64.m3u8?wsSecret=1c5e00e972e9ffe93a4dab1d136b2f74&wsABSTime=1798140162
+
+#EXTINF:-1 tvg-id="ypq3nlsp9n5jmd7" tvg-name="Tu YiChen vs He Jiting" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[24/12 20:50 WIB] [China Badminton Super League, Doubles] Tu YiChen vs He Jiting
+https://live1.zelvarmediatransit.com/live/channel65.m3u8?wsSecret=918298d8f9308d201e3f63c98b560968&wsABSTime=1798140162
