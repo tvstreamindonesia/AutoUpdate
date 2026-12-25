@@ -4,8 +4,5 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="3glrwyt386wdqdy" tvg-name="Boston Celtics vs Miami Heat" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Boston Celtics vs Miami Heat (LIVE - Babak 1)
-https://live1080.nyxelledgepipeline.com/live/channel31.m3u8
-
-#EXTINF:-1 tvg-id="k82rekh29dw8rep" tvg-name="ASC Gendrim vs Nouakchott King" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh8g0qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh8g0qvy9/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Ligue 1] ASC Gendrim vs Nouakchott King (LIVE - Babak 1)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 tvg-id="pxwrx5tx4eg6qyk" tvg-name="Los Angeles Lakers vs Philadelphia 76ers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Los Angeles Lakers vs Philadelphia 76ers (LIVE - Babak Tambahan)
+https://live1080.nyxelledgepipeline.com/live/channel27.m3u8
