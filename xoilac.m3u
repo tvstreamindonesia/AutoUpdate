@@ -14,38 +14,30 @@
 # ==============================================================================
 
 ########################################################
-## 📅 JADWAL SEPAK BOLA MENDATANG (WIB)
+## ⚽ SEPAK BOLA SEDANG LIVE
 ########################################################
 
-#EXTINF:-1 tvg-id="3glrw7hnv2oyqdy" tvg-name="PSS Sleman vs Persija Jakarta" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] [Liga 1 Indonesia] PSS Sleman vs Persija Jakarta
-https://live1080.nyxelledgepipeline.com/live/channel12.m3u8
-
-#EXTINF:-1 tvg-id="6ypq3nhvjy15md7" tvg-name="Garudayaksa FC vs Isenmulang Kalteng" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] [Liga 1 Indonesia] Garudayaksa FC vs Isenmulang Kalteng
-https://live1080.nyxelledgepipeline.com/live/channel22.m3u8
-
-#EXTINF:-1 tvg-id="pxwrxlhyk8v9ryk" tvg-name="Persijap Jepara vs PSM Makassar" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] [Liga 1 Indonesia] Persijap Jepara vs PSM Makassar
-https://live1080.nyxelledgepipeline.com/live/channel3.m3u8
-
-#EXTINF:-1 tvg-id="965mkyhk9x58r1g" tvg-name="Aston Villa vs Leeds United" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:30 WIB] [Premier League] Aston Villa vs Leeds United
-https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=37c812e4f653dc7741ff1ffde1e0e1e0&wsABSTime=1798325777
-
-#EXTINF:-1 tvg-id="dn1m1ghldz0zmoe" tvg-name="Tottenham vs AFC Bournemouth" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] [Premier League] Tottenham vs AFC Bournemouth
+#EXTINF:-1 tvg-id="dn1m1ghldz0zmoe" tvg-name="Tottenham vs AFC Bournemouth" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Premier League] Tottenham vs AFC Bournemouth (LIVE - Babak 2)
 https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
 
-#EXTINF:-1 tvg-id="zp5rzghge9wwq82" tvg-name="Ipswich Town vs Brentford" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] [Premier League] Ipswich Town vs Brentford
+#EXTINF:-1 tvg-id="zp5rzghge9wwq82" tvg-name="Ipswich Town vs Brentford" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Premier League] Ipswich Town vs Brentford (LIVE - Babak 2)
 https://live1080.nyxelledgepipeline.com/live/channel2.m3u8
 
-#EXTINF:-1 tvg-id="2y8m4zh5d9p0ql0" tvg-name="Everton vs Sunderland" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] [Premier League] Everton vs Sunderland
+#EXTINF:-1 tvg-id="jw2r09hkdv3nrz8" tvg-name="Fulham vs Brighton" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Premier League] Fulham vs Brighton (LIVE - Babak 2)
+https://live2.vortexstreamnodecdn.com/livecdn/channel-15.flv?auth_key=3000001798303526-0-0-9711ce611a262b717cf8da88919b7f55
+
+#EXTINF:-1 tvg-id="2y8m4zh5d9p0ql0" tvg-name="Everton vs Sunderland" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Premier League] Everton vs Sunderland (LIVE - Babak 2)
 https://live1080.nyxelledgepipeline.com/live/channel6.m3u8
 
-#EXTINF:-1 tvg-id="jw2r09hkdv3nrz8" tvg-name="Fulham vs Brighton" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] [Premier League] Fulham vs Brighton
-https://live1.zelvarmediatransit.com/live/channel15.m3u8?wsSecret=d64d540c88a9e2eee06a48e5866c8aab&wsABSTime=1798325778
+########################################################
+## 📅 JADWAL SEPAK BOLA MENDATANG (WIB)
+########################################################
 
 #EXTINF:-1 tvg-id="x7lm7phjde7pm2w" tvg-name="Hull City vs Liverpool" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 00:30 WIB] [Premier League] Hull City vs Liverpool
 https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
 
 #EXTINF:-1 tvg-id="2y8m4zhvjd67ql0" tvg-name="F.C. Nouadhibou vs AS Armee" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh8g0qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh8g0qvy9/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 02:50 WIB] [Ligue 1] F.C. Nouadhibou vs AS Armee
-https://live1.zelvarmediatransit.com/live/channel1.m3u8?wsSecret=7f3620b1c923fa1f8d58555adcce297b&wsABSTime=1798325778
+https://live1.zelvarmediatransit.com/live/channel1.m3u8?wsSecret=2f7b938d2a645a296ed1746df2ee8e68&wsABSTime=1798346727
 
 #EXTINF:-1 tvg-id="k82rekhgd4xjrep" tvg-name="Newcastle United vs Manchester City" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 03:00 WIB] [Premier League] Newcastle United vs Manchester City
 https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
@@ -57,56 +49,22 @@ https://live1080.nyxelledgepipeline.com/live/channel21.m3u8
 https://live1080.nyxelledgepipeline.com/live/channel16.m3u8
 
 #EXTINF:-1 tvg-id="x7lm7phxkvg7m2w" tvg-name="juk vs JS Talangai" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/d23xmvkh4g8qg8n/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/d23xmvkh4g8qg8n/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 20:00 WIB] [Premier League] juk vs JS Talangai
-https://live1.zelvarmediatransit.com/live/channel3.m3u8?wsSecret=4fc339ef40052a6b084e57f9fef0214a&wsABSTime=1798325778
+https://live1.zelvarmediatransit.com/live/channel3.m3u8?wsSecret=5c8e27d38c3b92a8394238021d1b609b&wsABSTime=1798346728
 
 #EXTINF:-1 tvg-id="318q66hxdp2dqo9" tvg-name="Coventry City vs Chelsea" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 21:00 WIB] [Premier League] Coventry City vs Chelsea
-https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=13d23f31649567fdb7605ec9d9ab7dc8&wsABSTime=1798325778
+https://live1.zelvarmediatransit.com/live/channel5.m3u8?wsSecret=c20127010add1ea7dd46a2ac24aacfae&wsABSTime=1798346728
 
-#EXTINF:-1 tvg-id="ls808_up_3062968" tvg-name="[Indonesia: Liga 1] Garudayaksa vs Adhyaksa" tvg-logo="http://zq.titan007.com/Image/league_match/images/1k2xdqpwxv2x.png" logo="http://zq.titan007.com/Image/league_match/images/1k2xdqpwxv2x.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] [Indonesia: Liga 1] Garudayaksa vs Adhyaksa
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 tvg-id="dn1m1ghly303moe" tvg-name="Santa Clara vs Estrela Amadora" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/9vjxm8ghx2r6odg/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 22:30 WIB] [Primeira Liga Portugal] Santa Clara vs Estrela Amadora
+https://live1080.nyxelledgepipeline.com/live/channel2.m3u8
 
-#EXTINF:-1 tvg-id="ls808_up_3004015" tvg-name="[Inggris: Liga Primer] Ipswich vs Brentford" tvg-logo="http://zq.titan007.com/Image/league_match/images/164577482086.png" logo="http://zq.titan007.com/Image/league_match/images/164577482086.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] [Inggris: Liga Primer] Ipswich vs Brentford
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 tvg-id="vjxm8ghen22kr6o" tvg-name="Al Nassr vs Al-Wasl SC" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/z8yomo4hg66q0j6/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 23:00 WIB] [AFC Champions League Elite] Al Nassr vs Al-Wasl SC
+https://live1.zelvarmediatransit.com/live/channel11.m3u8?wsSecret=285e7f4c825ef3db00570906a88d2c74&wsABSTime=1798346729
 
-#EXTINF:-1 tvg-id="ls808_up_3004018" tvg-name="[Inggris: Liga Primer] Tottenham vs Bournemouth" tvg-logo="http://zq.titan007.com/Image/league_match/images/164577482086.png" logo="http://zq.titan007.com/Image/league_match/images/164577482086.png" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 22:00 WIB] [Inggris: Liga Primer] Tottenham vs Bournemouth
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
+#EXTINF:-1 tvg-id="vjxm8ghk4w13r6o" tvg-name="East End Lions vs FC Kallon" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kdj2ryoh2vwq1zp/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kdj2ryoh2vwq1zp/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 23:15 WIB] [Premier League] East End Lions vs FC Kallon
+https://live1.zelvarmediatransit.com/live/channel8.m3u8?wsSecret=69be3166d56b5f6ea1fe4b7626606f72&wsABSTime=1798346729
 
-########################################################
-## 📅 JADWAL BADMINTON MENDATANG (WIB)
-########################################################
-
-#EXTINF:-1 tvg-id="xwrxl4s045dvryk" tvg-name="Wang Chang vs Yu Gang Zi" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 13:20 WIB] [China Badminton Super League, Doubles] Wang Chang vs Yu Gang Zi
-https://live1.zelvarmediatransit.com/live/channel61.m3u8?wsSecret=baaa29c8a79b7221d2ba3e7e87b80dea&wsABSTime=1798325777
-
-#EXTINF:-1 tvg-id="glrw74sg87d7qdy" tvg-name="Deng Haoxuan vs Lin Xiangyi" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/n54qllys2gnlqvy/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/n54qllys2gnlqvy/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 17:30 WIB] [China Badminton Super League, Mixed Doubles] Deng Haoxuan vs Lin Xiangyi
-https://live1.zelvarmediatransit.com/live/channel60.m3u8?wsSecret=85a5f00946e612b4ff9baa1c8d2fd2ff&wsABSTime=1798325776
-
-#EXTINF:-1 tvg-id="xwrxl4s045dxryk" tvg-name="Yang Jia Yi vs Huang Di" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/n54qllys2gnlqvy/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/n54qllys2gnlqvy/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 17:30 WIB] [China Badminton Super League, Mixed Doubles] Yang Jia Yi vs Huang Di
-https://live1.zelvarmediatransit.com/live/channel61.m3u8?wsSecret=baaa29c8a79b7221d2ba3e7e87b80dea&wsABSTime=1798325777
-
-#EXTINF:-1 tvg-id="3xmvk8sl587zqg8" tvg-name="Lee Cheuk-yiu vs Weng Hongyang" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/3glrw74sw2n5qdy/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/3glrw74sw2n5qdy/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 18:00 WIB] [China Badminton Super League, Singles] Lee Cheuk-yiu vs Weng Hongyang
-https://live1.zelvarmediatransit.com/live/channel60.m3u8?wsSecret=a7e5e50f211f5d830e9ff639bac3a449&wsABSTime=1798325777
-
-#EXTINF:-1 tvg-id="54qllysw07vwqvy" tvg-name="Gao Boshuai vs Lu Guangzu" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/3glrw74sw2n5qdy/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/3glrw74sw2n5qdy/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 18:00 WIB] [China Badminton Super League, Singles] Gao Boshuai vs Lu Guangzu
-https://live1.zelvarmediatransit.com/live/channel61.m3u8?wsSecret=baaa29c8a79b7221d2ba3e7e87b80dea&wsABSTime=1798325777
-
-#EXTINF:-1 tvg-id="l4rjn4sd74vom7v" tvg-name="Jiang Zhenbang vs Hu Keyuan" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 18:30 WIB] [China Badminton Super League, Doubles] Jiang Zhenbang vs Hu Keyuan
-https://live1.zelvarmediatransit.com/live/channel60.m3u8?wsSecret=a7e5e50f211f5d830e9ff639bac3a449&wsABSTime=1798325777
-
-#EXTINF:-1 tvg-id="p5rzgzsdk589q82" tvg-name="Lin Yi Fan vs Huang Di" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/x7lm7poskyj6m2w/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 18:30 WIB] [China Badminton Super League, Doubles] Lin Yi Fan vs Huang Di
-https://live1.zelvarmediatransit.com/live/channel61.m3u8?wsSecret=baaa29c8a79b7221d2ba3e7e87b80dea&wsABSTime=1798325777
-
-#EXTINF:-1 tvg-id="39mp1eselz77moj" tvg-name="Dai Qinyi vs Putri Kusuma Wardani" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] [China Badminton Super League, Women Singles] Dai Qinyi vs Putri Kusuma Wardani
-https://live1.zelvarmediatransit.com/live/channel60.m3u8?wsSecret=a7e5e50f211f5d830e9ff639bac3a449&wsABSTime=1798325777
-
-#EXTINF:-1 tvg-id="jwq2g9s52el2m0v" tvg-name="Tu Yina vs Sun Liyuan" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/vjxm8ges4dedr6o/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:00 WIB] [China Badminton Super League, Women Singles] Tu Yina vs Sun Liyuan
-https://live1.zelvarmediatransit.com/live/channel61.m3u8?wsSecret=baaa29c8a79b7221d2ba3e7e87b80dea&wsABSTime=1798325777
-
-#EXTINF:-1 tvg-id="65mkyjs0vypjr1g" tvg-name="Wang Yiduo vs Huang Dongping" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/y0or5jzsly82qwz/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/y0or5jzsly82qwz/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:30 WIB] [China Badminton Super League, Women Doubles] Wang Yiduo vs Huang Dongping
-https://live1.zelvarmediatransit.com/live/channel60.m3u8?wsSecret=a7e5e50f211f5d830e9ff639bac3a449&wsABSTime=1798325777
-
-#EXTINF:-1 tvg-id="dnm9wlspn713ryo" tvg-name="Xiang Yu Jin vs Ding Keyun" tvg-logo="https://imgts.sportpulseapiz.com/badminton/competition/y0or5jzsly82qwz/image/small" logo="https://imgts.sportpulseapiz.com/badminton/competition/y0or5jzsly82qwz/image/small" group-title="📅 JADWAL BADMINTON" tvg-country="ID" tvg-language="Indonesian" catchup="false",[26/12 19:30 WIB] [China Badminton Super League, Women Doubles] Xiang Yu Jin vs Ding Keyun
-https://live1.zelvarmediatransit.com/live/channel61.m3u8?wsSecret=baaa29c8a79b7221d2ba3e7e87b80dea&wsABSTime=1798325777
+#EXTINF:-1 tvg-id="ednm9whwl40wryo" tvg-name="Manchester United vs Nottingham Forest" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/jednm9whz0ryox8/image/small" group-title="📅 JADWAL SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 23:30 WIB] [Premier League] Manchester United vs Nottingham Forest
+https://live1080.nyxelledgepipeline.com/live/channel1.m3u8
 
 ########################################################
 ## 📅 JADWAL BOLA BASKET MENDATANG (WIB)
@@ -122,7 +80,7 @@ https://live1080.nyxelledgepipeline.com/live/channel25.m3u8
 https://live1080.nyxelledgepipeline.com/live/channel27.m3u8
 
 #EXTINF:-1 tvg-id="zp5rzkt6kwp6r82" tvg-name="Brooklyn Nets vs New Orleans Pelicans" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 06:00 WIB] [NBA] Brooklyn Nets vs New Orleans Pelicans
-https://live1.zelvarmediatransit.com/live/channel41.m3u8?wsSecret=c37c7401952b6f2aac2d087e6083bada&wsABSTime=1798325778
+https://live1.zelvarmediatransit.com/live/channel41.m3u8?wsSecret=1006261203096aced55e97205d5def6e&wsABSTime=1798346725
 
 #EXTINF:-1 tvg-id="1l4rjztj7lx4m7v" tvg-name="Orlando Magic vs Toronto Raptors" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="📅 JADWAL BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[27/12 07:00 WIB] [NBA] Orlando Magic vs Toronto Raptors
 https://live1080.nyxelledgepipeline.com/live/channel31.m3u8
