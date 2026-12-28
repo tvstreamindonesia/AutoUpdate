@@ -4,11 +4,5 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="jw2r02t6z0jeqz8" tvg-name="Detroit Pistons vs Portland Trail Blazers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Detroit Pistons vs Portland Trail Blazers (LIVE - Babak Tambahan)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="l7oqd4t8p307q51" tvg-name="San Antonio Spurs vs Atlanta Hawks" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] San Antonio Spurs vs Atlanta Hawks (LIVE - Babak Tambahan)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="dj2ry7teoxnvr1z" tvg-name="Denver Nuggets vs Indiana Pacers" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/49vjxm8xt4q6odg/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[NBA] Denver Nuggets vs Indiana Pacers (LIVE - Babak 1)
-https://live1080.nyxelledgepipeline.com/live/channel31.m3u8
+#EXTINF:-1 tvg-id="vjxm8ghezdxpr6o" tvg-name="Arema FC vs Persita" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/56ypq3nhz53md7o/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Liga 1 Indonesia] Arema FC vs Persita (LIVE - Babak 1)
+https://live1080.nyxelledgepipeline.com/live/channel18.m3u8
