@@ -4,8 +4,5 @@
 ## LIVE ONLY PLAYLIST (SEPAK BOLA | BADMINTON | BASKET)
 ########################################################
 
-#EXTINF:-1 tvg-id="318q66h80dwnqo9" tvg-name="Chemal FC vs AS Armee" tvg-logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh8g0qvy9/image/small" logo="https://imgts.sportpulseapiz.com/football/competition/kn54qllh8g0qvy9/image/small" group-title="⚽ LIVE SEPAK BOLA" tvg-country="ID" tvg-language="Indonesian" catchup="false",[Ligue 1] Chemal FC vs AS Armee (LIVE - Turun Minum)
-https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
-
-#EXTINF:-1 tvg-id="4wyrn1to38llq86" tvg-name="Anadolu Efes1976 vs Barcelona" tvg-logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" logo="https://imgts.sportpulseapiz.com/basketball/competition/jednm9ktd5ryox8/image/small" group-title="🏀 LIVE BASKET" tvg-country="ID" tvg-language="Indonesian" catchup="false",[EuroLeague] Anadolu Efes1976 vs Barcelona (LIVE - Babak 2)
+#EXTINF:-1 tvg-id="live_standby" tvg-name="Standby Info" group-title="⚽ LIVE SEPAK BOLA",Belum Ada Siaran Live Aktif Saat Ini (Auto-Update tiap 15 Menit)
 https://live3979.zundrixmediapipeline.com/live/channel1.m3u8
